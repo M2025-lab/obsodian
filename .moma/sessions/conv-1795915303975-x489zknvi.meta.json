@@ -1,0 +1,23 @@
+{
+  "id": "conv-1795915303975-x489zknvi",
+  "providerId": "claude",
+  "title": "生成材料考核域本周周报",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795915303975,
+  "updatedAt": 1795915327064,
+  "lastResponseAt": 1795915305117,
+  "sessionId": "37a84e58-a522-4fe5-b16f-6627679ee248",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "37a84e58-a522-4fe5-b16f-6627679ee248"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

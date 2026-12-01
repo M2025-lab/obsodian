@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796021939029-safalcz4d",
+  "providerId": "claude",
+  "title": "分析站点识别结果关联任务调度 SQL",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796021939029,
+  "updatedAt": 1796023109453,
+  "lastResponseAt": 1796021997495,
+  "sessionId": "7a4b8c86-a79e-41b3-ba2f-ac02da359f93",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "7a4b8c86-a79e-41b3-ba2f-ac02da359f93"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 3610,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 23680,
+    "outputTokens": 4967,
+    "contextWindow": 200000,
+    "contextTokens": 27290,
+    "percentage": 14,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "conv-1795916587567-hvuiwpbx1",
+  "providerId": "claude",
+  "title": "分析 updateTaskUcid 接口的刷数逻辑与库变更",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795916587567,
+  "updatedAt": 1796020144248,
+  "lastResponseAt": 1795917594324,
+  "sessionId": "1959361c-795a-4fd5-93cb-e15bf7b37e7e",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "1959361c-795a-4fd5-93cb-e15bf7b37e7e"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 340,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 55680,
+    "outputTokens": 791,
+    "contextWindow": 200000,
+    "contextTokens": 56020,
+    "percentage": 28,
+    "contextWindowIsAuthoritative": true
+  }
+}

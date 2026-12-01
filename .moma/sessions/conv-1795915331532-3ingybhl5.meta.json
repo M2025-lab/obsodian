@@ -1,0 +1,23 @@
+{
+  "id": "conv-1795915331532-3ingybhl5",
+  "providerId": "claude",
+  "title": "生成周报总结本周工作成果",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795915331532,
+  "updatedAt": 1795915341275,
+  "lastResponseAt": 1795915333263,
+  "sessionId": "571ac4d5-bdf5-4aa3-8cda-025574e9179d",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "571ac4d5-bdf5-4aa3-8cda-025574e9179d"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

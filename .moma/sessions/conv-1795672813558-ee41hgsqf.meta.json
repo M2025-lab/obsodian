@@ -4,8 +4,8 @@
   "title": "编写 agenda 接入 LeonisPersonalPusher 推送接口文档",
   "titleGenerationStatus": "success",
   "createdAt": 1795672813558,
-  "updatedAt": 1795687117285,
-  "lastResponseAt": 1795687117285,
+  "updatedAt": 1796046530273,
+  "lastResponseAt": 1796046530273,
   "sessionId": "a89e2533-7325-41d5-97bc-9833f68b59f6",
   "lastEffectiveModel": "auto",
   "providerState": {
@@ -13,13 +13,13 @@
   },
   "usage": {
     "model": "auto",
-    "inputTokens": 141,
+    "inputTokens": 698,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 48704,
-    "outputTokens": 1103,
+    "cacheReadInputTokens": 128256,
+    "outputTokens": 651,
     "contextWindow": 200000,
-    "contextTokens": 48845,
-    "percentage": 24,
+    "contextTokens": 128954,
+    "percentage": 64,
     "contextWindowIsAuthoritative": true
   }
 }

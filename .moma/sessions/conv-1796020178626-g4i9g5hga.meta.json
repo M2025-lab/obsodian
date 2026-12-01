@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796020178626-g4i9g5hga",
+  "providerId": "claude",
+  "title": "分析订单进度接口返回数据",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796020178626,
+  "updatedAt": 1796021931197,
+  "lastResponseAt": 1796020375025,
+  "sessionId": "19d91cfb-b945-443f-84f5-32ae7d2936e3",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "19d91cfb-b945-443f-84f5-32ae7d2936e3"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 1226,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 65280,
+    "outputTokens": 1370,
+    "contextWindow": 200000,
+    "contextTokens": 66506,
+    "percentage": 33,
+    "contextWindowIsAuthoritative": true
+  }
+}

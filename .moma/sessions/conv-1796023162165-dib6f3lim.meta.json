@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796023162165-dib6f3lim",
+  "providerId": "claude",
+  "title": "排查推送图片到群只推三张大区的问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796023162165,
+  "updatedAt": 1796029800534,
+  "lastResponseAt": 1796025084069,
+  "sessionId": "6b2dd8f2-289d-4cbd-8fe9-96e3e0ba5d31",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "6b2dd8f2-289d-4cbd-8fe9-96e3e0ba5d31"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 741,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 49600,
+    "outputTokens": 11086,
+    "contextWindow": 200000,
+    "contextTokens": 50341,
+    "percentage": 25,
+    "contextWindowIsAuthoritative": true
+  }
+}

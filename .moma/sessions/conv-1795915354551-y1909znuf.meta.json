@@ -1,0 +1,23 @@
+{
+  "id": "conv-1795915354551-y1909znuf",
+  "providerId": "claude",
+  "title": "编写本周工作周报",
+  "titleGenerationStatus": "success",
+  "createdAt": 1795915354551,
+  "updatedAt": 1795915360028,
+  "lastResponseAt": 1795915355175,
+  "sessionId": "e7aaf4b3-ddae-4bdc-b4c0-76b2c4c77e79",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "e7aaf4b3-ddae-4bdc-b4c0-76b2c4c77e79"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}
