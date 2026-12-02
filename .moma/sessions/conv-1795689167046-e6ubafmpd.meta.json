@@ -4,8 +4,8 @@
   "title": "重写 roomie-Agent 自动回复 prompt",
   "titleGenerationStatus": "success",
   "createdAt": 1795689167046,
-  "updatedAt": 1796038987486,
-  "lastResponseAt": 1795693081602,
+  "updatedAt": 1796096609323,
+  "lastResponseAt": 1796096609323,
   "sessionId": "990887ff-a368-44a4-b4f4-0fb884e5c59d",
   "lastEffectiveModel": "auto",
   "providerState": {
@@ -13,13 +13,13 @@
   },
   "usage": {
     "model": "auto",
-    "inputTokens": 533,
+    "inputTokens": 1163,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 152320,
-    "outputTokens": 648,
+    "cacheReadInputTokens": 73664,
+    "outputTokens": 709,
     "contextWindow": 200000,
-    "contextTokens": 152853,
-    "percentage": 76,
+    "contextTokens": 74827,
+    "percentage": 37,
     "contextWindowIsAuthoritative": true
   }
 }

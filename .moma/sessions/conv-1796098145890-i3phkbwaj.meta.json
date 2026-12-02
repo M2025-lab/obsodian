@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796098145890-i3phkbwaj",
+  "providerId": "claude",
+  "title": "核对测试库正单数据统计结果",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796098145890,
+  "updatedAt": 1796098848600,
+  "lastResponseAt": 1796098848600,
+  "sessionId": "754127d0-016c-46cf-992d-a733d33f6ae7",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "754127d0-016c-46cf-992d-a733d33f6ae7"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 70362,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 1920,
+    "outputTokens": 8962,
+    "contextWindow": 200000,
+    "contextTokens": 72282,
+    "percentage": 36,
+    "contextWindowIsAuthoritative": true
+  }
+}

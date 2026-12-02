@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796097822726-59gumx64s",
+  "providerId": "claude",
+  "title": "对比小师傅回复与台账橱木类进展问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796097822726,
+  "updatedAt": 1796129616075,
+  "lastResponseAt": 1796129616075,
+  "sessionId": "a9a520e1-1214-40e5-ba0b-1dc0645aab7c",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "a9a520e1-1214-40e5-ba0b-1dc0645aab7c"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 539,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 43200,
+    "outputTokens": 301,
+    "contextWindow": 200000,
+    "contextTokens": 43739,
+    "percentage": 22,
+    "contextWindowIsAuthoritative": true
+  }
+}

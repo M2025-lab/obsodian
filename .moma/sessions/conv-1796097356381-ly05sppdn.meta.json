@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796097356381-ly05sppdn",
+  "providerId": "claude",
+  "title": "调试 Spring 事件驱动 core 依赖注入报错",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796097356381,
+  "updatedAt": 1796097669810,
+  "lastResponseAt": 1796097490567,
+  "sessionId": "f3cedd30-00e4-44df-8dd2-f678432fb4ed",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "f3cedd30-00e4-44df-8dd2-f678432fb4ed"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 382,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 33152,
+    "outputTokens": 1832,
+    "contextWindow": 200000,
+    "contextTokens": 33534,
+    "percentage": 17,
+    "contextWindowIsAuthoritative": true
+  }
+}
