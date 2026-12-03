@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796207304142-pk2rd5luz",
+  "providerId": "claude",
+  "title": "调试 MsgAnalyzeTrigger#tick 本地不执行",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796207304142,
+  "updatedAt": 1796213718345,
+  "lastResponseAt": 1796212438044,
+  "sessionId": "f26ce1b6-dee3-47b2-b237-8c6c754659a2",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "f26ce1b6-dee3-47b2-b237-8c6c754659a2"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 310,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 94656,
+    "outputTokens": 509,
+    "contextWindow": 200000,
+    "contextTokens": 94966,
+    "percentage": 47,
+    "contextWindowIsAuthoritative": true
+  }
+}

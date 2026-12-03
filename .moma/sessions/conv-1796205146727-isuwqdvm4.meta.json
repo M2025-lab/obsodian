@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796205146727-isuwqdvm4",
+  "providerId": "claude",
+  "title": "编写 MsgAnalyzeTrigger 单元测试",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796205146727,
+  "updatedAt": 1796207279181,
+  "lastResponseAt": 1796207276033,
+  "sessionId": "f712b45f-3c85-40d0-8928-9c48341c46a8",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "f712b45f-3c85-40d0-8928-9c48341c46a8"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 611,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 79168,
+    "outputTokens": 104,
+    "contextWindow": 200000,
+    "contextTokens": 79779,
+    "percentage": 40
+  }
+}

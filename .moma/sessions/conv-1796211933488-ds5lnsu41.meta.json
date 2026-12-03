@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796211933488-ds5lnsu41",
+  "providerId": "claude",
+  "title": "拆分 Java Map.removeIf 定时器判断逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796211933488,
+  "updatedAt": 1796213716794,
+  "lastResponseAt": 1796213714030,
+  "sessionId": "0dc37c64-4e9c-4b28-bd2b-0edbdadc03e1",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "0dc37c64-4e9c-4b28-bd2b-0edbdadc03e1"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 724,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 49088,
+    "outputTokens": 61,
+    "contextWindow": 200000,
+    "contextTokens": 49812,
+    "percentage": 25
+  }
+}

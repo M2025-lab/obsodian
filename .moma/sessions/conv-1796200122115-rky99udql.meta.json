@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796200122115-rky99udql",
+  "providerId": "claude",
+  "title": "排查自动回复链路消息条数限制问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796200122115,
+  "updatedAt": 1796201841993,
+  "lastResponseAt": 1796201828033,
+  "sessionId": "fc4bd31a-9085-4d91-8953-046794d4f35b",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "fc4bd31a-9085-4d91-8953-046794d4f35b"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 703,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71104,
+    "outputTokens": 116,
+    "contextWindow": 200000,
+    "contextTokens": 71807,
+    "percentage": 36
+  }
+}

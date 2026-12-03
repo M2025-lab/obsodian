@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796197478930-lkd234fde",
+  "providerId": "claude",
+  "title": "设计云助理回复风格学习方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796197478930,
+  "updatedAt": 1796200100458,
+  "lastResponseAt": 1796198195071,
+  "sessionId": "47999dae-9ec2-4b63-a397-c46948efa57b",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "47999dae-9ec2-4b63-a397-c46948efa57b"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 311,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 76352,
+    "outputTokens": 444,
+    "contextWindow": 200000,
+    "contextTokens": 76663,
+    "percentage": 38,
+    "contextWindowIsAuthoritative": true
+  }
+}

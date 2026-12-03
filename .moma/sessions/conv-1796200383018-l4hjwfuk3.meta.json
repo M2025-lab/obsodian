@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796200383018-l4hjwfuk3",
+  "providerId": "claude",
+  "title": "调试 MsgAnalyzeTrigger 群消息不分析问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796200383018,
+  "updatedAt": 1796201844102,
+  "lastResponseAt": 1796201826693,
+  "sessionId": "d10f6019-c3a3-4366-84eb-f307d03095bb",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "d10f6019-c3a3-4366-84eb-f307d03095bb"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 1165,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 78080,
+    "outputTokens": 452,
+    "contextWindow": 200000,
+    "contextTokens": 79245,
+    "percentage": 40
+  }
+}

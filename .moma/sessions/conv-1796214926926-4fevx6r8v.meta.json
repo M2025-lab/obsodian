@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796214926926-4fevx6r8v",
+  "providerId": "claude",
+  "title": "优化 buildUserPrompt 提示词上下文说明",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796214926926,
+  "updatedAt": 1796215118682,
+  "lastResponseAt": 1796215115396,
+  "sessionId": "b0eeb462-e683-4a95-9082-562f8bcb15b7",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "b0eeb462-e683-4a95-9082-562f8bcb15b7"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 98,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 31040,
+    "outputTokens": 61,
+    "contextWindow": 200000,
+    "contextTokens": 31138,
+    "percentage": 16
+  }
+}

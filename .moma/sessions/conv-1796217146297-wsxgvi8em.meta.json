@@ -1,0 +1,13 @@
+{
+  "id": "conv-1796217146297-wsxgvi8em",
+  "providerId": "claude",
+  "title": "优化秒级触发分析架构 裁剪分块与拼接逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796217146297,
+  "updatedAt": 1796217150327,
+  "lastResponseAt": 1796217147625,
+  "sessionId": "969351c7-8ff3-4cf2-90da-97e2eabbd6b7",
+  "providerState": {
+    "providerSessionId": "969351c7-8ff3-4cf2-90da-97e2eabbd6b7"
+  }
+}

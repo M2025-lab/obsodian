@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796195527797-hnia6n4pi",
+  "providerId": "claude",
+  "title": "修复 reply 空串回复的兜底逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796195527797,
+  "updatedAt": 1796196087566,
+  "lastResponseAt": 1796196086056,
+  "sessionId": "3e2e91a8-5cb3-43b4-9a3f-b0b554c97fe3",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "3e2e91a8-5cb3-43b4-9a3f-b0b554c97fe3"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 3273,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 45696,
+    "outputTokens": 7234,
+    "contextWindow": 200000,
+    "contextTokens": 48969,
+    "percentage": 24
+  }
+}

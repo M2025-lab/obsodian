@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796217158082-qd9kdf9cb",
+  "providerId": "claude",
+  "title": "优化分析架构以支持秒级触发响应",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796217158082,
+  "updatedAt": 1796220598555,
+  "lastResponseAt": 1796220598555,
+  "sessionId": "fb683986-0fdc-4d8a-aa5c-1c99c651fe08",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "fb683986-0fdc-4d8a-aa5c-1c99c651fe08"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 499,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 120960,
+    "outputTokens": 176,
+    "contextWindow": 200000,
+    "contextTokens": 121459,
+    "percentage": 61,
+    "contextWindowIsAuthoritative": true
+  }
+}

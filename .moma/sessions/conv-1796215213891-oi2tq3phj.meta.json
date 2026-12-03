@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796215213891-oi2tq3phj",
+  "providerId": "claude",
+  "title": "分析 PromptAssembler 构建用户 prompt 的混淆问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796215213891,
+  "updatedAt": 1796217391620,
+  "lastResponseAt": 1796217391620,
+  "sessionId": "e40bf9e7-8711-4a28-8dab-191ef0c0e0cb",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "e40bf9e7-8711-4a28-8dab-191ef0c0e0cb"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 446,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 73600,
+    "outputTokens": 17300,
+    "contextWindow": 200000,
+    "contextTokens": 74046,
+    "percentage": 37,
+    "contextWindowIsAuthoritative": true
+  }
+}

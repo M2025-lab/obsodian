@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796180889560-9pd77j0b0",
+  "providerId": "claude",
+  "title": "设计群消息接入聊天记录由AI直接回复方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796180889560,
+  "updatedAt": 1796194906890,
+  "lastResponseAt": 1796194906890,
+  "sessionId": "959ad1f1-bffd-4d06-b9ad-01cc4ad36d5e",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "959ad1f1-bffd-4d06-b9ad-01cc4ad36d5e"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 1121,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 78016,
+    "outputTokens": 3828,
+    "contextWindow": 200000,
+    "contextTokens": 79137,
+    "percentage": 40,
+    "contextWindowIsAuthoritative": true
+  }
+}

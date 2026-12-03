@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796178584953-95af41lts",
+  "providerId": "claude",
+  "title": "分析两张表的数据差异",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796178584953,
+  "updatedAt": 1796184607591,
+  "lastResponseAt": 1796184607591,
+  "sessionId": "9748d09d-d8f6-41c7-b7f1-5053ca763344",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "9748d09d-d8f6-41c7-b7f1-5053ca763344"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 2223,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 147968,
+    "outputTokens": 3681,
+    "contextWindow": 200000,
+    "contextTokens": 150191,
+    "percentage": 75,
+    "contextWindowIsAuthoritative": true
+  }
+}
