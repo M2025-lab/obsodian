@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796294616383-p00ctb9ep",
+  "providerId": "claude",
+  "title": "评估群消息艾特触发分析改动范围",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796294616383,
+  "updatedAt": 1796297101928,
+  "lastResponseAt": 1796297101928,
+  "sessionId": "6fbb569a-2f21-4155-a0de-56860ca4dc21",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "6fbb569a-2f21-4155-a0de-56860ca4dc21"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 208,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 85696,
+    "outputTokens": 482,
+    "contextWindow": 200000,
+    "contextTokens": 85904,
+    "percentage": 43,
+    "contextWindowIsAuthoritative": true
+  }
+}

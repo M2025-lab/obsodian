@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796279458618-lf6pv227x",
+  "providerId": "claude",
+  "title": "编写 agenda Feign 同步调用接口",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796279458618,
+  "updatedAt": 1796285798258,
+  "lastResponseAt": 1796279520784,
+  "sessionId": "d4a852ab-fdd0-4f96-bc44-db4f30af0a6c",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "d4a852ab-fdd0-4f96-bc44-db4f30af0a6c"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 873,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 37696,
+    "outputTokens": 50,
+    "contextWindow": 200000,
+    "contextTokens": 38569,
+    "percentage": 19
+  }
+}

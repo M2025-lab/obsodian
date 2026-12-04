@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-07-19T00:00:00.000Z" agent="python-drawio-builder" version="24.0.0" type="device">
+  <diagram id="diagram-1" name="Page-1">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="roomie_msg_issue.status 状态机全景" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#202124;fontSize=24;fontStyle=1;align=left" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="600" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="写入通道仅 3 个：insert / mergeInto(selective 跳过 status) / casStatus —— 其余全是读" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#757575;fontSize=16;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="60" y="52" width="600" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="写入通道（谁在写 status）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#546E7A;strokeWidth=2;fontColor=#546E7A;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=6;container=1;recResize=0" vertex="1" parent="1">
+          <mxGeometry x="60" y="90" width="1380" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="① insertSelective&amp;#xa;新 issue 归类&amp;#xa;toModel:460" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#546E7A;strokeColor=#546E7A;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="330" y="130" width="240" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="② mergeInto&amp;#xa;归并刷新&amp;#xa;status 恒 null 跳过" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#546E7A;strokeColor=#546E7A;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="630" y="130" width="240" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="③ casStatus&amp;#xa;受控闸门 from→to&amp;#xa;不中即 no-op" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#546E7A;strokeColor=#546E7A;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="930" y="130" width="240" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="status=0&amp;#xa;待回复" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#1565C0;strokeColor=#1565C0;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="380" width="200" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="status=1&amp;#xa;已解决（终态）" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#00695C;strokeColor=#00695C;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="540" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="status=2&amp;#xa;已回复（终态）" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="280" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="捞取侧（谁在读 status）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontColor=#EF6C00;fontSize=14;fontStyle=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=6;container=1;recResize=0" vertex="1" parent="1">
+          <mxGeometry x="60" y="660" width="1380" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="listPendingAutoReply&amp;#xa;status=0 ∧ 橱木 ∧ 进度类&amp;#xa;∧ issue_time ≥ 24h 窗&amp;#xa;∧ 白名单群" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontColor=#C62828;fontSize=13;fontStyle=1;dashed=1;dashPattern=8 8" vertex="1" parent="1">
+          <mxGeometry x="80" y="700" width="420" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="listRecentUnresolved&amp;#xa;归并候选：不滤 status&amp;#xa;issue_time desc 取前 10&amp;#xa;（1/2 行仍可见带【已解决】标注）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontColor=#EF6C00;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="540" y="700" width="420" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="断链 A：复活行 issue_time=首问时间&amp;#xa;PM 隔天选择 → 出 24h 窗 → 停 0 永不答&amp;#xa;修法：窗列换 gmt_modified（归并即刷新）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;strokeWidth=2;fontColor=#F9A825;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1000" y="700" width="420" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="① 出生 resolved=false" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2;fontColor=#1565C0;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="5" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="① 出生 resolved=true（隔天出窗后无人答，设计如此）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00695C;strokeWidth=2;fontColor=#00695C;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="5" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="③ 0→2&amp;#xa;回复抢答 casStatus:723&amp;#xa;不中=并发方在答，拒绝重入" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#2E7D32;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="8" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="③ 2→0&amp;#xa;回复链异常解锁 :731&amp;#xa;/ 推送全败解锁 :779（无限重试）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C62828;strokeWidth=2;fontColor=#C62828;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="10" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="③ 0→1 归并判解&amp;#xa;mergeInto:160 cas(0→1)&amp;#xa;需模型显式 resolved=true" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00695C;strokeWidth=2;fontColor=#00695C;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="8" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="③ 2→0 归并复活 mergeInto:160&amp;#xa;需模型显式 resolved=false&amp;#xa;缺省→不复活（闸门在 prompt 侧）" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#EF6C00;strokeWidth=2;fontColor=#EF6C00;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="10" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="③ 1→0 归并翻案复活&amp;#xa;mergeInto:160 cas(1→0)&amp;#xa;resolved 错判自愈通道" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#EF6C00;strokeWidth=2;fontColor=#EF6C00;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="9" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="③ 2→1 归并判解&amp;#xa;cas(2→1)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00695C;strokeWidth=2;fontColor=#00695C;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="10" target="9">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

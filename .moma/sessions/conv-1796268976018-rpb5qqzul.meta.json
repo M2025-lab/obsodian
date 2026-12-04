@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796268976018-rpb5qqzul",
+  "providerId": "claude",
+  "title": "分析消息与问题的状态变化链路并绘制闭环图",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796268976018,
+  "updatedAt": 1796269075452,
+  "lastResponseAt": 1796269075452,
+  "sessionId": "12203ac1-1d2c-4e39-9f16-7584461af013",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "12203ac1-1d2c-4e39-9f16-7584461af013"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 12981,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 26816,
+    "outputTokens": 7533,
+    "contextWindow": 200000,
+    "contextTokens": 39797,
+    "percentage": 20,
+    "contextWindowIsAuthoritative": true
+  }
+}

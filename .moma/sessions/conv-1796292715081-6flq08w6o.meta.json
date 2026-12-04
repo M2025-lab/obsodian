@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796292715081-6flq08w6o",
+  "providerId": "claude",
+  "title": "分析群消息连发间隔规律",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796292715081,
+  "updatedAt": 1796293242097,
+  "lastResponseAt": 1796293242097,
+  "sessionId": "567af4a8-d9ac-41e2-9b6f-225fe24ddd1d",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "567af4a8-d9ac-41e2-9b6f-225fe24ddd1d"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 4320,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 48320,
+    "outputTokens": 1119,
+    "contextWindow": 200000,
+    "contextTokens": 52640,
+    "percentage": 26,
+    "contextWindowIsAuthoritative": true
+  }
+}

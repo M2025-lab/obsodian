@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796291862645-iei9lr3ai",
+  "providerId": "claude",
+  "title": "调研群消息自动回复产品的响应延迟与实现方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796291862645,
+  "updatedAt": 1796292694453,
+  "lastResponseAt": 1796291893195,
+  "sessionId": "d7c9a5e2-e09d-4804-9c30-f03a87646845",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "d7c9a5e2-e09d-4804-9c30-f03a87646845"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 359,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 88256,
+    "outputTokens": 2573,
+    "contextWindow": 200000,
+    "contextTokens": 88615,
+    "percentage": 44,
+    "contextWindowIsAuthoritative": true
+  }
+}

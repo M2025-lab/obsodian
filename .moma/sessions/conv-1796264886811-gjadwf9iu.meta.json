@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796264886811-gjadwf9iu",
+  "providerId": "claude",
+  "title": "分析 knownMsgIds 变量在 MsgAnalyzeServiceImpl 中是否冗余",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796264886811,
+  "updatedAt": 1796270643057,
+  "lastResponseAt": 1796270643057,
+  "sessionId": "5aa0ac90-3b3d-47fa-831a-bd8fda9cf12c",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "5aa0ac90-3b3d-47fa-831a-bd8fda9cf12c"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 615,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 108416,
+    "outputTokens": 3352,
+    "contextWindow": 200000,
+    "contextTokens": 109031,
+    "percentage": 55,
+    "contextWindowIsAuthoritative": true
+  }
+}

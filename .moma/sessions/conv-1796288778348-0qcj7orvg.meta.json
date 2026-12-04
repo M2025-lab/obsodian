@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796288778348-0qcj7orvg",
+  "providerId": "claude",
+  "title": "优化防抖静默窗口与按群分配执行器",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796288778348,
+  "updatedAt": 1796293321343,
+  "lastResponseAt": 1796293321343,
+  "sessionId": "85981a6b-5f4b-43b3-a801-3ea0e39977d1",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "85981a6b-5f4b-43b3-a801-3ea0e39977d1"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 877,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 63808,
+    "outputTokens": 977,
+    "contextWindow": 200000,
+    "contextTokens": 64685,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

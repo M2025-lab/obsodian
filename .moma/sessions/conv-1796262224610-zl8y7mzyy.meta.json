@@ -1,0 +1,28 @@
+{
+  "id": "conv-1796262224610-zl8y7mzyy",
+  "providerId": "claude",
+  "title": "补充考核排查原因：纯定软电单不计考核时间",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796262224610,
+  "updatedAt": 1796268921067,
+  "lastResponseAt": 1796265558179,
+  "sessionId": "180c165d-d39e-4851-bfc6-492d713b9876",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "180c165d-d39e-4851-bfc6-492d713b9876",
+    "previousProviderSessionIds": [
+      "09854465-6f81-47b0-9bbe-471f51a89747"
+    ]
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 863,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 92096,
+    "outputTokens": 2390,
+    "contextWindow": 200000,
+    "contextTokens": 92959,
+    "percentage": 46,
+    "contextWindowIsAuthoritative": true
+  }
+}

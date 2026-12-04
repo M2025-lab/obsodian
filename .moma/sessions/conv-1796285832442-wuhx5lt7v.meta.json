@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796285832442-wuhx5lt7v",
+  "providerId": "claude",
+  "title": "梳理调小师傅异步等待改回调的技术方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796285832442,
+  "updatedAt": 1796288730900,
+  "lastResponseAt": 1796285945997,
+  "sessionId": "115a44ac-791a-452a-9f6d-7779b5511d63",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "115a44ac-791a-452a-9f6d-7779b5511d63"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 4825,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 42752,
+    "outputTokens": 989,
+    "contextWindow": 200000,
+    "contextTokens": 47577,
+    "percentage": 24,
+    "contextWindowIsAuthoritative": true
+  }
+}

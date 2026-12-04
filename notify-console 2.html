@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自动通知任务执行台</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --panel: #fff; --border: #e3e6eb; --text: #1f2329; --sub: #8a9099;
+    --primary: #2b6cf6; --primary-dark: #1e56cc; --ok: #12b76a; --warn: #f79009; --err: #f04438;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px 24px 40px; background: var(--bg); color: var(--text);
+    font: 14px/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .sub { color: var(--sub); font-size: 12px; margin-bottom: 16px; }
+  .layout { display: flex; gap: 16px; align-items: flex-start; }
+  .main { flex: 1 1 auto; min-width: 0; }
+  .side { flex: 0 0 340px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
+  .card h2 { font-size: 14px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
+  .card h2 .tag { font-size: 11px; font-weight: 400; color: var(--sub); }
+  textarea { width: 100%; resize: vertical; border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+    font-family: var(--mono); font-size: 13px; line-height: 1.6; color: var(--text); background: #fbfcfd; outline: none; }
+  textarea:focus { border-color: var(--primary); background: #fff; }
+  input[type="text"], input[type="number"] { border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px;
+    font-size: 13px; background: #fff; color: var(--text); outline: none; }
+  input:focus { border-color: var(--primary); }
+  button { border: none; border-radius: 6px; padding: 7px 14px; font-size: 13px; background: var(--primary);
+    color: #fff; cursor: pointer; transition: background .15s; }
+  button:hover:not(:disabled) { background: var(--primary-dark); }
+  button:disabled { background: #c4cede; cursor: not-allowed; }
+  button.ghost { background: #fff; color: var(--text); border: 1px solid var(--border); }
+  button.ghost:hover:not(:disabled) { background: #f0f2f5; }
+  button.danger { background: #fff; color: var(--err); border: 1px solid #f5c2bf; }
+  button.danger:hover:not(:disabled) { background: #fdf2f1; }
+  button.sm { padding: 4px 9px; font-size: 12px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+  .toolbar .spacer { flex: 1 1 auto; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .chip { font-size: 12px; padding: 3px 9px; border-radius: 20px; background: #eef2fa; color: #3d5680; border: 1px solid #dfe6f5; }
+  .chip.ok { background: #e9f8f0; color: #0d8a4f; border-color: #c9ecd9; }
+  .chip.err { background: #fdeceb; color: #c02a1f; border-color: #f7cfcb; }
+  .chip.warn { background: #fff5e6; color: #a86400; border-color: #f8e0bb; }
+  .muted { color: var(--sub); font-size: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 7px 8px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  th { background: #fafbfc; color: var(--sub); font-weight: 500; font-size: 12px; position: sticky; top: 0; z-index: 1; }
+  tbody tr:hover { background: #f8fafd; }
+  tbody tr.done { background: #f4fbf7; }
+  tbody tr.failed { background: #fef6f5; }
+  .idx { color: var(--sub); font-family: var(--mono); font-size: 12px; width: 38px; }
+  .pid { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+  td input.cell { width: 100%; font-family: var(--mono); font-size: 12px; padding: 4px 6px; }
+  .status { font-size: 12px; white-space: nowrap; }
+  .status .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 5px; background: #c4cede; }
+  .status.running .dot { background: var(--primary); }
+  .status.ok .dot { background: var(--ok); }
+  .status.err .dot { background: var(--err); }
+  .status.warn .dot { background: var(--warn); }
+  .table-wrap { max-height: 58vh; overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
+  .empty { padding: 26px 10px; text-align: center; color: var(--sub); font-size: 13px; }
+  .progress { height: 6px; background: #eceff3; border-radius: 4px; overflow: hidden; margin: 8px 0 2px; }
+  .progress > i { display: block; height: 100%; width: 0; background: var(--primary); transition: width .2s; }
+  .summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
+  .summary div { background: #fafbfc; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .summary b { display: block; font-size: 18px; line-height: 1.2; }
+  .summary span { font-size: 11px; color: var(--sub); }
+  .result-line { font-family: var(--mono); font-size: 12px; background: #fbfcfd; border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px; max-height: 220px; overflow: auto; white-space: pre-wrap; word-break: break-all; }
+  .result-line .ok { color: #0d8a4f; }
+  .result-line .err { color: #c02a1f; }
+  .switch { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--sub); cursor: pointer; }
+  .hint { font-size: 12px; color: var(--sub); margin-top: 6px; line-height: 1.7; }
+  .hint code { background: #eef2fa; padding: 1px 5px; border-radius: 4px; font-size: 11px; }
+  details summary { cursor: pointer; font-size: 12px; color: var(--sub); margin-top: 8px; }
+  .mode-warn { margin-top: 10px; font-size: 12px; line-height: 1.7; color: #a86400;
+    background: #fff5e6; border: 1px solid #f8e0bb; border-radius: 8px; padding: 8px 10px; }
+  .mode-warn b { color: #7a4a00; }
+  button.danger-solid { background: var(--err); }
+  button.danger-solid:hover:not(:disabled) { background: #c02a1f; }
+  /* ---- 执行模式：大长方形卡片 ---- */
+  .mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 2px; }
+  .mode-card { position: relative; display: block; cursor: pointer; border: 1.5px solid var(--border);
+    border-radius: 8px; padding: 8px 11px 9px; background: #fbfcfd; transition: border-color .15s, background .15s, box-shadow .15s; }
+  .mode-card:hover { border-color: #b9c8e6; background: #f7f9fe; }
+  .mode-card input[type="radio"] { position: absolute; opacity: 0; pointer-events: none; }
+  .mode-card .mc-title { display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600;
+    color: var(--text); line-height: 1.25; }
+  .mode-card .mc-badge { font-size: 10px; font-weight: 400; padding: 1px 6px; border-radius: 20px;
+    background: #eef2fa; color: #3d5680; border: 1px solid #dfe6f5; }
+  .mode-card .mc-desc { font-size: 11px; color: var(--sub); line-height: 1.6; margin-top: 4px; }
+  .mode-card .mc-desc code { font-family: var(--mono); font-size: 10px; background: #eef2fa;
+    padding: 0 4px; border-radius: 3px; color: #3d5680; }
+  .mode-card.mc-checked { border-color: var(--primary); background: #f2f6ff; box-shadow: 0 0 0 3px rgba(43,108,246,.12); }
+  .mode-card.mc-danger { border-color: #f5c2bf; }
+  .mode-card.mc-danger:hover { border-color: #eda8a3; background: #fef8f8; }
+  .mode-card.mc-danger.mc-checked { border-color: var(--err); background: #fef6f5; box-shadow: 0 0 0 3px rgba(240,68,56,.12); }
+  .mode-card.mc-danger .mc-badge { background: #fdeceb; color: #c02a1f; border-color: #f7cfcb; }
+  @media (max-width: 760px) { .mode-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .layout { flex-direction: column; } .side { flex: 1 1 auto; width: 100%; } }
+</style>
+</head>
+<body>
+
+<h1>自动通知任务执行台</h1>
+<div class="sub">
+  <code id="subPath">POST /api/material/notify/task/auto/execute/dimension</code> ·
+  每一行 = 一条任务（项目ID + 品类 + 任务类型），逐行调用
+</div>
+
+<div class="card" style="padding:9px 14px 11px">
+  <div class="muted" style="margin-bottom:5px">执行模式</div>
+  <div class="mode-grid">
+    <label class="mode-card mc-checked" id="modeCardDimension">
+      <input type="radio" name="execMode" value="dimension" checked>
+      <div class="mc-title">按维度执行 <span class="mc-badge">常规</span></div>
+      <div class="mc-desc">
+        只执行 <code>judge_result=1</code>（可通知）的记录，并经图片≥3张、<code>autoNotify</code> 开关、重启与结果策略校验。日常用。
+      </div>
+    </label>
+    <label class="mode-card mc-danger" id="modeCardForbidden">
+      <input type="radio" name="execMode" value="forbidden">
+      <div class="mc-title">后门执行 <span class="mc-badge">仅产品业务</span></div>
+      <div class="mc-desc">
+        <b>不限 judge_result</b>，绕过图片、开关、重启与结果策略全部校验，直接发通知。需授权。
+      </div>
+    </label>
+  </div>
+  <div class="mode-warn" id="modeWarn" style="display:none">
+    <b>⚠ 后门模式：</b>绕过 <code>judge_result</code> 过滤、<code>images</code> 张数、<code>autoNotify</code> 开关、
+    <code>restart</code> 与 <code>result_strategy</code> 全部校验，只要「项目+品类+任务类型」有识别记录且
+    节点为 <code>node_type=20</code>/<code>process_status=2</code> 就会直接发起通知。
+    <b>可能对「现场已完成需关闭」等记录执行通知类操作，仅限产品业务授权后使用。</b>
+  </div>
+</div>
+
+<div class="layout">
+  <div class="main">
+
+    <div class="card">
+      <h2>任务列表 <span class="tag">每行一条任务，品类/任务类型可单独改</span></h2>
+
+      <div class="toolbar">
+        <span class="muted">批量设置：</span>
+        <input type="text" id="bulkCategory" style="width:150px" placeholder="materialCode">
+        <input type="number" id="bulkTaskType" style="width:90px" placeholder="taskType">
+        <button class="ghost sm" id="btnApplyBulk">应用到全部行</button>
+        <span class="spacer"></span>
+        <button class="ghost sm" id="btnClear">清空任务</button>
+        <button class="ghost sm" id="btnExport">导出结果 JSON</button>
+      </div>
+
+      <div class="chips" id="chips"></div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="idx">#</th>
+              <th style="width:190px">项目ID</th>
+              <th style="width:160px">品类 materialCode</th>
+              <th style="width:110px">任务类型</th>
+              <th style="width:120px">状态</th>
+              <th>结果</th>
+              <th style="width:56px"></th>
+            </tr>
+          </thead>
+          <tbody id="taskBody"></tbody>
+        </table>
+        <div class="empty" id="emptyTip">还没有任务，在右侧粘贴项目 ID 后点「识别并填充」</div>
+      </div>
+
+      <div class="progress"><i id="progressBar"></i></div>
+      <div class="toolbar" style="margin:10px 0 0">
+        <button id="btnRun">开始执行（<span id="runCount">0</span> 条）</button>
+        <button class="ghost" id="btnRunFailed" disabled>重跑失败行</button>
+        <label class="switch"><input type="checkbox" id="chkStopOnError"> 遇错停止</label>
+        <span class="spacer"></span>
+        <span class="muted" id="runTip"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>执行汇总 <span class="tag">candidateCount 候选数 / executedCount 实际成功数</span></h2>
+      <div class="summary">
+        <div><b id="sumTotal">0</b><span>任务总数</span></div>
+        <div><b id="sumOk" style="color:var(--ok)">0</b><span>执行成功</span></div>
+        <div><b id="sumNoCandidate" style="color:var(--warn)">0</b><span>无候选 / 未执行</span></div>
+        <div><b id="sumErr" style="color:var(--err)">0</b><span>调用失败</span></div>
+      </div>
+      <div class="result-line" id="resultBox">（尚未执行）</div>
+      <div class="hint" style="margin-top:8px">最后一次请求（用于核对域名/路径/单号是否一致）：</div>
+      <div class="result-line" id="lastReq">（尚无请求）</div>
+    </div>
+
+  </div>
+
+  <div class="side">
+
+    <div class="card">
+      <h2>项目ID 粘贴框 <span class="tag">一行一个</span></h2>
+      <textarea id="rawInput" rows="14" placeholder="每行一个项目ID，例如：
+123456789012345678
+123456789012345679"></textarea>
+      <div class="row" style="margin-top:10px">
+        <button id="btnParse">识别并填充</button>
+        <button class="ghost" id="btnAppend">追加到现有</button>
+        <button class="ghost" id="btnDedupe">仅去重</button>
+      </div>
+      <details>
+        <summary>识别规则</summary>
+        <div class="hint">
+          按行解析：每行取第一段 ≥6 位连续数字作为项目ID（兼容 <code>ID 备注</code> 这类粘贴内容）；
+          若整行只是标点分隔的数字，则全部拆开；重复ID只保留一次。
+        </div>
+      </details>
+    </div>
+
+    <div class="card">
+      <h2>默认值 <span class="tag">填充新行时使用</span></h2>
+      <div class="row" style="margin-bottom:8px">
+        <span class="muted" style="width:80px">品类</span>
+        <input type="text" id="defaultCategory" style="flex:1" value="029006007">
+      </div>
+      <div class="row">
+        <span class="muted" style="width:80px">任务类型</span>
+        <input type="number" id="defaultTaskType" style="flex:1" value="3">
+      </div>
+      <div class="hint">
+        默认 <code>029006007</code>=金属门、<code>3</code>=复尺。任务类型取值见 TaskTypeEnum：
+        1 测量 / 3 复尺 / 4 下单 / 5 送货 / 6 安装 / 10 设计 / 11 报价变更 …… / 99 供应链。
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>接口地址</h2>
+      <div class="row">
+        <input type="text" id="apiBase" style="flex:1" value="http://i.starlord.home.ke.com">
+      </div>
+      <div class="hint">
+        请求打到 <code>apiBase + /api/material/notify/task/auto/execute/dimension</code>。
+        必须用 <code>http://</code>（该域名 https 证书不匹配）。
+      </div>
+      <div class="row" style="margin-top:8px">
+        <input type="number" id="concurrency" min="1" max="8" value="2" style="width:70px">
+        <span class="muted">并发数（1~8）</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  // 双模式：默认 dimension（行为与改造前完全一致），forbidden 为产品业务后门
+  var API_PATHS = {
+    dimension: '/api/material/notify/task/auto/execute/dimension',
+    forbidden: '/api/material/notify/task/auto/execute/forbidden'
+  };
+  // 两种模式的结果文案不同：后门不看 judge/开关/重启/策略/图片，文案不能说这些
+  var COPY = {
+    dimension: {
+      noCandidate: '无 judge=1 候选记录（未识别 / 已执行 / 图片不足）',
+      noExecuted: function (c) { return '候选 ' + c + ' 条均被跳过（开关 / 重启 / 结果策略 / 图片 / 节点已完成）'; }
+    },
+    forbidden: {
+      noCandidate: '无识别记录（该维度在识别表中没有记录）',
+      noExecuted: function (c) { return '候选 ' + c + ' 条未执行（多为无对应节点 / 非 node_type=20 / 节点已完成 / handleNode 返回 false）'; }
+    }
+  };
+
+  var state = { rows: [], seq: 0, running: false, cancel: false, mode: 'dimension' };
+
+  function apiPath() { return API_PATHS[state.mode] || API_PATHS.dimension; }
+  function copyOf() { return COPY[state.mode] || COPY.dimension; }
+
+  function el(id) { return document.getElementById(id); }
+  function apiUrl() {
+    var base = (el('apiBase').value || '').trim().replace(/\/+$/, '');
+    return base + apiPath();
+  }
+  function escapeHtml(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function setChips(chips) {
+    el('chips').innerHTML = (chips || []).map(function (c) {
+      return '<span class="chip ' + (c.cls || '') + '">' + escapeHtml(c.text) + '</span>';
+    }).join('');
+  }
+
+  // ---------- 项目ID 解析 ----------
+  function parseProjectIds(text) {
+    var out = [], seen = Object.create(null);
+    String(text || '').split(/\r?\n/).forEach(function (line) {
+      var trimmed = line.trim();
+      if (!trimmed) { return; }
+      var groups = trimmed.match(/\d{6,}/g);
+      if (!groups) { return; }
+      var onlyIds = trimmed.replace(/[\d\s,;，；、|]+/g, '') === '';
+      (onlyIds ? groups : [groups[0]]).forEach(function (id) {
+        if (!seen[id]) { seen[id] = true; out.push(id); }
+      });
+    });
+    return out;
+  }
+
+  function chipStats(text) {
+    var lines = String(text || '').split(/\r?\n/).filter(function (l) { return l.trim() !== ''; });
+    var ids = parseProjectIds(text);
+    var chips = [
+      { text: '输入 ' + lines.length + ' 行', cls: '' },
+      { text: '识别到 ' + ids.length + ' 个项目ID', cls: ids.length ? 'ok' : 'warn' }
+    ];
+    if (lines.length > ids.length) { chips.push({ text: (lines.length - ids.length) + ' 行未识别到ID', cls: 'warn' }); }
+    setChips(chips);
+  }
+
+  // ---------- 任务行 ----------
+  function defaultCategory() { return (el('defaultCategory').value || '').trim(); }
+  function defaultTaskType() { return Number(el('defaultTaskType').value || 3); }
+
+  function makeRow(projectOrderId) {
+    return {
+      key: 'r' + (++state.seq),
+      projectOrderId: projectOrderId,
+      materialCode: defaultCategory(),
+      taskType: defaultTaskType(),
+      status: 'idle', statusText: '待执行', message: '', candidateCount: null, executedCount: null
+    };
+  }
+
+  function renderRows() {
+    var body = el('taskBody'), rows = state.rows;
+    el('emptyTip').style.display = rows.length ? 'none' : 'block';
+    body.innerHTML = rows.map(function (r, i) {
+      var trCls = r.status === 'ok' ? 'done' : (r.status === 'error' ? 'failed' : '');
+      var stCls = r.status === 'ok' ? 'ok' : r.status === 'error' ? 'err'
+        : r.status === 'nocand' ? 'warn' : r.status === 'running' ? 'running' : '';
+      return '<tr data-key="' + r.key + '" class="' + trCls + '">' +
+        '<td class="idx">' + (i + 1) + '</td>' +
+        '<td class="pid">' + escapeHtml(r.projectOrderId) + '</td>' +
+        '<td><input class="cell js-cat" data-key="' + r.key + '" value="' + escapeHtml(r.materialCode) + '"></td>' +
+        '<td><input class="cell js-type" data-key="' + r.key + '" type="number" value="' + escapeHtml(r.taskType) + '"></td>' +
+        '<td class="status ' + stCls + '"><span class="dot"></span>' + escapeHtml(r.statusText) + '</td>' +
+        '<td class="muted" style="font-size:12px">' + escapeHtml(r.message || '') + '</td>' +
+        '<td><button class="danger sm js-del" data-key="' + r.key + '">删</button></td>' +
+        '</tr>';
+    }).join('');
+
+    Array.prototype.forEach.call(body.querySelectorAll('.js-cat'), function (inp) {
+      inp.addEventListener('change', function () {
+        updateRow(inp.getAttribute('data-key'), { materialCode: inp.value.trim() });
+      });
+    });
+    Array.prototype.forEach.call(body.querySelectorAll('.js-type'), function (inp) {
+      inp.addEventListener('change', function () {
+        updateRow(inp.getAttribute('data-key'), { taskType: Number(inp.value) });
+      });
+    });
+    Array.prototype.forEach.call(body.querySelectorAll('.js-del'), function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-key');
+        state.rows = state.rows.filter(function (r) { return r.key !== key; });
+        renderRows();
+      });
+    });
+    updateToolbar();
+    renderSummary();
+  }
+
+  function updateRow(key, patch) {
+    state.rows.forEach(function (r) {
+      if (r.key !== key) { return; }
+      Object.keys(patch).forEach(function (k) { r[k] = patch[k]; });
+      if (r.status !== 'running') { r.status = 'idle'; r.statusText = '待执行'; r.message = ''; }
+    });
+    updateToolbar();
+  }
+
+  function setRow(key, patch) {
+    var row = null;
+    state.rows.forEach(function (r) { if (r.key === key) { row = r; } });
+    if (!row) { return; }
+    Object.keys(patch).forEach(function (k) { row[k] = patch[k]; });
+    var tr = el('taskBody').querySelector('tr[data-key="' + key + '"]');
+    if (!tr) { return; }
+    tr.className = row.status === 'ok' ? 'done' : (row.status === 'error' ? 'failed' : '');
+    var st = tr.querySelector('.status');
+    st.className = 'status ' + (row.status === 'ok' ? 'ok' : row.status === 'error' ? 'err'
+      : row.status === 'nocand' ? 'warn' : row.status === 'running' ? 'running' : '');
+    st.innerHTML = '<span class="dot"></span>' + escapeHtml(row.statusText);
+    tr.children[5].textContent = row.message || '';
+  }
+
+  function fillRows(ids, append) {
+    if (!ids.length) { setChips([{ text: '没有识别到项目ID', cls: 'err' }]); return; }
+    if (!append) { state.rows = []; }
+    var exists = Object.create(null);
+    state.rows.forEach(function (r) { exists[r.projectOrderId] = true; });
+    var added = 0;
+    ids.forEach(function (id) {
+      if (exists[id]) { return; }
+      exists[id] = true;
+      state.rows.push(makeRow(id));
+      added++;
+    });
+    renderRows();
+    var chips = [{ text: '已填充 ' + added + ' 条任务', cls: added ? 'ok' : 'warn' }];
+    if (added < ids.length) { chips.push({ text: '跳过 ' + (ids.length - added) + ' 条重复/已在列表中', cls: 'warn' }); }
+    setChips(chips);
+  }
+
+  // ---------- 执行 ----------
+  // 项目ID 必须以字符串发送：18 位单号超过 Number.MAX_SAFE_INTEGER(9007199254740991)，
+  // 经 Number() 会丢末尾精度（123456789012345678 -> 123456789012345680），后端按错ID查必然无候选。
+  // Jackson 支持把 JSON 字符串反序列化为 Java Long，所以传字符串是安全的。
+  function buildPayload(row) {
+    var payload = { projectOrderId: String(row.projectOrderId).trim(), materialCode: row.materialCode };
+    if (row.taskType != null && !isNaN(row.taskType)) { payload.taskType = row.taskType; }
+    return payload;
+  }
+
+  var lastRequest = null;
+  function postExecute(row) {
+    var url = apiUrl();
+    var body = JSON.stringify(buildPayload(row));
+    lastRequest = { url: url, body: body };
+    el('lastReq').textContent = 'URL: ' + url + '\nBODY: ' + body;
+    return fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: body
+    }).then(function (r) {
+      return r.text().then(function (text) {
+        var json = null;
+        try { json = text ? JSON.parse(text) : null; } catch (e) { /* 非 JSON */ }
+        if (!r.ok) { throw new Error('HTTP ' + r.status + ' ' + String(text).slice(0, 200)); }
+        if (!json) { throw new Error('响应不是合法 JSON：' + String(text).slice(0, 200)); }
+        // ResultCodeEnum.SUCCESS.getCode() = 2000，ALL_SUCCESS = 2001；其余按失败处理
+        var code = json.code;
+        var okCode = json.success === true
+          || String(code) === '2000' || String(code) === '2001'
+          || String(code) === '0' || String(code) === '200';
+        if (!okCode) {
+          throw new Error((json.message || json.msg || '业务失败') + '（code=' + code + '）');
+        }
+        return json.data || {};
+      });
+    });
+  }
+
+  var resultLines = [];
+  function appendResult(row, tag, msg) {
+    var time = new Date().toLocaleTimeString();
+    var cls = tag === 'OK' ? 'ok' : tag === 'ERROR' ? 'err' : '';
+    resultLines.push('<span class="' + cls + '">[' + time + '][' + tag + ']</span> ' +
+      escapeHtml(row.projectOrderId) + ' · ' + escapeHtml(row.materialCode) + ' · type=' + escapeHtml(row.taskType) +
+      ' → ' + escapeHtml(msg));
+    var box = el('resultBox');
+    box.innerHTML = resultLines.join('\n');
+    box.scrollTop = box.scrollHeight;
+  }
+
+  function runRows(rows) {
+    if (state.running || !rows.length) { return; }
+    var bad = rows.filter(function (r) { return !/^\d+$/.test(String(r.projectOrderId).trim()) || !r.materialCode; });
+    if (bad.length) { setChips([{ text: '有 ' + bad.length + ' 行项目ID或品类为空/非法，请检查', cls: 'err' }]); return; }
+    // 后门模式：绕过全部业务校验，执行前强制二次确认
+    if (state.mode === 'forbidden') {
+      var okConfirm = confirm('【后门模式】\n\n将绕过 judge_result / 图片 / autoNotify 开关 / 结果策略全部校验，' +
+        '直接对 node_type=20 且未完成的节点发起通知。\n可能对「现场已完成需关闭」等记录执行通知类操作。\n\n' +
+        '确认执行 ' + rows.length + ' 条任务？');
+      if (!okConfirm) { return; }
+    }
+
+    state.running = true;
+    state.cancel = false;
+    el('btnRun').disabled = true;
+    el('btnRunFailed').disabled = true;
+    el('runTip').textContent = '执行中…';
+
+    var total = rows.length, finished = 0, ok = 0, nocand = 0, err = 0;
+    var queue = rows.slice();
+    var concurrency = Math.max(1, Math.min(8, Number(el('concurrency').value) || 1));
+    var stopOnError = el('chkStopOnError').checked;
+
+    function tick() {
+      finished++;
+      el('progressBar').style.width = Math.round(finished / total * 100) + '%';
+      el('runTip').textContent = '进度 ' + finished + '/' + total;
+    }
+
+    function worker() {
+      if (state.cancel) { return Promise.resolve(); }
+      var row = queue.shift();
+      if (!row) { return Promise.resolve(); }
+      setRow(row.key, { status: 'running', statusText: '执行中', message: '' });
+      return postExecute(row).then(function (data) {
+        var cand = data.candidateCount == null ? 0 : data.candidateCount;
+        var exec = data.executedCount == null ? 0 : data.executedCount;
+        var detail = data.autoNotifyTaskDetailList || [];
+        var nodeIds = detail.map(function (d) { return d.taskDispatchNodeId; }).join(',');
+        if (cand === 0) {
+          nocand++;
+          setRow(row.key, { status: 'nocand', statusText: '无候选', candidateCount: cand, executedCount: exec,
+            message: copyOf().noCandidate });
+          appendResult(row, 'WARN', 'candidateCount=0');
+        } else if (exec > 0) {
+          ok++;
+          setRow(row.key, { status: 'ok', statusText: '成功', candidateCount: cand, executedCount: exec,
+            message: '候选 ' + cand + ' / 成功 ' + exec + (nodeIds ? ' / 节点 ' + nodeIds : '') });
+          appendResult(row, 'OK', 'candidateCount=' + cand + ', executedCount=' + exec);
+        } else {
+          nocand++;
+          setRow(row.key, { status: 'nocand', statusText: '未执行', candidateCount: cand, executedCount: exec,
+            message: copyOf().noExecuted(cand) });
+          appendResult(row, 'WARN', 'candidateCount=' + cand + ', executedCount=0');
+        }
+        tick();
+        return worker();
+      }).catch(function (e) {
+        err++;
+        setRow(row.key, { status: 'error', statusText: '失败', message: e.message });
+        appendResult(row, 'ERROR', e.message);
+        if (stopOnError) { state.cancel = true; }
+        tick();
+        return worker();
+      });
+    }
+
+    var workers = [];
+    for (var i = 0; i < Math.min(concurrency, total); i++) { workers.push(worker()); }
+    Promise.all(workers).then(function () {
+      state.running = false;
+      el('btnRun').disabled = false;
+      el('btnRunFailed').disabled = state.rows.filter(function (r) { return r.status === 'error'; }).length === 0;
+      el('runTip').textContent = (state.cancel ? '已中止 · ' : '完成 · ') +
+        '成功 ' + ok + ' / 无候选 ' + nocand + ' / 失败 ' + err;
+      renderSummary();
+    });
+  }
+
+  function renderSummary() {
+    el('sumTotal').textContent = state.rows.length;
+    el('sumOk').textContent = state.rows.filter(function (r) { return r.status === 'ok'; }).length;
+    el('sumNoCandidate').textContent = state.rows.filter(function (r) { return r.status === 'nocand'; }).length;
+    el('sumErr').textContent = state.rows.filter(function (r) { return r.status === 'error'; }).length;
+  }
+
+  function updateToolbar() {
+    el('runCount').textContent = state.rows.length;
+    // 后门模式下按钮文案跟随行数，避免 applyMode 之后又被旧文案覆盖
+    if (state.mode === 'forbidden') {
+      el('btnRun').textContent = '后门执行（' + state.rows.length + ' 条）';
+    }
+    el('btnRun').disabled = state.running || state.rows.length === 0;
+    if (!state.running) {
+      el('btnRunFailed').disabled = state.rows.filter(function (r) { return r.status === 'error'; }).length === 0;
+    }
+  }
+
+  // ---------- 事件 ----------
+  el('rawInput').addEventListener('input', function () { chipStats(el('rawInput').value); });
+
+  el('btnParse').addEventListener('click', function () { fillRows(parseProjectIds(el('rawInput').value), false); });
+  el('btnAppend').addEventListener('click', function () { fillRows(parseProjectIds(el('rawInput').value), true); });
+
+  el('btnDedupe').addEventListener('click', function () {
+    var ids = parseProjectIds(el('rawInput').value);
+    el('rawInput').value = ids.join('\n');
+    chipStats(el('rawInput').value);
+    setChips([{ text: '已合并为 ' + ids.length + ' 个唯一项目ID', cls: 'ok' }]);
+  });
+
+  el('btnApplyBulk').addEventListener('click', function () {
+    var cat = (el('bulkCategory').value || '').trim();
+    var type = el('bulkTaskType').value === '' ? null : Number(el('bulkTaskType').value);
+    if (!cat && type == null) { setChips([{ text: '批量设置的两个框都为空', cls: 'warn' }]); return; }
+    state.rows.forEach(function (r) {
+      if (cat) { r.materialCode = cat; }
+      if (type != null && !isNaN(type)) { r.taskType = type; }
+      if (r.status !== 'running') { r.status = 'idle'; r.statusText = '待执行'; r.message = ''; }
+    });
+    renderRows();
+    setChips([{ text: '已批量应用到 ' + state.rows.length + ' 行', cls: 'ok' }]);
+  });
+
+  el('btnClear').addEventListener('click', function () {
+    if (state.running) { return; }
+    state.rows = [];
+    resultLines = [];
+    el('resultBox').textContent = '（尚未执行）';
+    el('progressBar').style.width = '0';
+    el('runTip').textContent = '';
+    renderRows();
+  });
+
+  el('btnExport').addEventListener('click', function () {
+    var data = state.rows.map(function (r) {
+      return {
+        mode: state.mode,
+        projectOrderId: r.projectOrderId, materialCode: r.materialCode, taskType: r.taskType,
+        status: r.status, statusText: r.statusText,
+        candidateCount: r.candidateCount, executedCount: r.executedCount, message: r.message
+      };
+    });
+    var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'notify-auto-execute-' + new Date().toISOString().replace(/[:.]/g, '-') + '.json';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+
+  el('btnRun').addEventListener('click', function () {
+    runRows(state.rows.filter(function (r) { return r.status !== 'ok'; }));
+  });
+  el('btnRunFailed').addEventListener('click', function () {
+    runRows(state.rows.filter(function (r) { return r.status === 'error'; }));
+  });
+
+  // ---------- 执行模式切换 ----------
+  function applyMode(mode) {
+    state.mode = API_PATHS[mode] ? mode : 'dimension';
+    var isForbidden = state.mode === 'forbidden';
+    // 卡片选中态由 class 控制（radio 视觉隐藏）
+    el('modeCardDimension').classList.toggle('mc-checked', !isForbidden);
+    el('modeCardForbidden').classList.toggle('mc-checked', isForbidden);
+    el('modeWarn').style.display = isForbidden ? 'block' : 'none';
+    el('subPath').textContent = 'POST ' + apiPath();
+    el('btnRun').className = isForbidden ? 'danger-solid' : '';
+    el('btnRun').textContent = isForbidden
+      ? '后门执行（' + state.rows.length + ' 条）'
+      : '开始执行（' + state.rows.length + ' 条）';
+    // 模式变了，之前的执行结果不再具备参考意义
+    state.rows.forEach(function (r) {
+      if (r.status !== 'running') { r.status = 'idle'; r.statusText = '待执行'; r.message = ''; }
+      r.candidateCount = null; r.executedCount = null;
+    });
+    resultLines = [];
+    el('resultBox').textContent = '（尚未执行）';
+    renderRows();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="execMode"]'), function (radio) {
+    radio.addEventListener('change', function () { if (radio.checked) { applyMode(radio.value); } });
+  });
+
+  el('bulkCategory').value = defaultCategory();
+  el('bulkTaskType').value = defaultTaskType();
+  chipStats('');
+})();
+</script>
+</body>
+</html>
