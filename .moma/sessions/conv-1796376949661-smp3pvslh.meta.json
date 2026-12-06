@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796376949661-smp3pvslh",
+  "providerId": "claude",
+  "title": "细化群消息分析prompt的category品类分类",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796376949661,
+  "updatedAt": 1796386738147,
+  "lastResponseAt": 1796386738147,
+  "sessionId": "e1679f56-4a92-4398-b3df-97a80d3ef287",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "e1679f56-4a92-4398-b3df-97a80d3ef287"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 263,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 95936,
+    "outputTokens": 458,
+    "contextWindow": 200000,
+    "contextTokens": 96199,
+    "percentage": 48,
+    "contextWindowIsAuthoritative": true
+  }
+}

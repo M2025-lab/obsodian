@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796375778197-vlkyu01v6",
+  "providerId": "claude",
+  "title": "查找线上问题台账中橱木类相关提问",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796375778197,
+  "updatedAt": 1796376107136,
+  "lastResponseAt": 1796376107136,
+  "sessionId": "43b05bff-9ce6-435e-93fc-92a1e20c963e",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "43b05bff-9ce6-435e-93fc-92a1e20c963e"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 3140,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 70656,
+    "outputTokens": 3480,
+    "contextWindow": 200000,
+    "contextTokens": 73796,
+    "percentage": 37,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -3,8 +3,8 @@
   "providerId": "claude",
   "title": "Fork: 优化防抖静默窗口与按群分配执行器 (#5)",
   "createdAt": 1796297839079,
-  "updatedAt": 1796305513221,
-  "lastResponseAt": 1796305513221,
+  "updatedAt": 1796357411432,
+  "lastResponseAt": 1796351489203,
   "sessionId": "8bb4c42f-8a40-438a-bca2-e766d0d9b0e4",
   "lastEffectiveModel": "auto",
   "providerState": {
@@ -12,13 +12,13 @@
   },
   "usage": {
     "model": "auto",
-    "inputTokens": 408,
+    "inputTokens": 633,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 119936,
-    "outputTokens": 481,
+    "cacheReadInputTokens": 93312,
+    "outputTokens": 539,
     "contextWindow": 200000,
-    "contextTokens": 120344,
-    "percentage": 60,
+    "contextTokens": 93945,
+    "percentage": 47,
     "contextWindowIsAuthoritative": true
   }
 }

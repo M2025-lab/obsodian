@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796376245876-dy9gex88l",
+  "providerId": "claude",
+  "title": "解释 SQL DISTINCT COUNT 查询语义",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796376245876,
+  "updatedAt": 1796377280735,
+  "lastResponseAt": 1796376489035,
+  "sessionId": "b5b85f94-6d51-4f33-be2e-70a1b4fca71f",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "b5b85f94-6d51-4f33-be2e-70a1b4fca71f"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 384,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 26816,
+    "outputTokens": 635,
+    "contextWindow": 200000,
+    "contextTokens": 27200,
+    "percentage": 14,
+    "contextWindowIsAuthoritative": true
+  }
+}

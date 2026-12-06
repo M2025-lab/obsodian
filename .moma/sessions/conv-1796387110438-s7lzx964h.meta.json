@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796387110438-s7lzx964h",
+  "providerId": "claude",
+  "title": "给 roomie_msg_issue 表 agent_message_id 创建索引",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796387110438,
+  "updatedAt": 1796387144942,
+  "lastResponseAt": 1796387144942,
+  "sessionId": "10b67675-808d-4cdf-bcce-af0d5739f289",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "10b67675-808d-4cdf-bcce-af0d5739f289"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 457,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 29312,
+    "outputTokens": 574,
+    "contextWindow": 200000,
+    "contextTokens": 29769,
+    "percentage": 15,
+    "contextWindowIsAuthoritative": true
+  }
+}

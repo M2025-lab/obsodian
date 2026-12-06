@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796375934451-83oyvwoux",
+  "providerId": "claude",
+  "title": "排查考核系统送货考核时间计算异常",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796375934451,
+  "updatedAt": 1796377393273,
+  "lastResponseAt": 1796377393273,
+  "sessionId": "62140c75-2ccf-4f29-b00e-0418c0a3a4be",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "62140c75-2ccf-4f29-b00e-0418c0a3a4be"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 298,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 77760,
+    "outputTokens": 523,
+    "contextWindow": 200000,
+    "contextTokens": 78058,
+    "percentage": 39,
+    "contextWindowIsAuthoritative": true
+  }
+}

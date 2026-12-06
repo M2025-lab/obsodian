@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796373229998-r9hjw83hy",
+  "providerId": "claude",
+  "title": "查询 Workbench 线上日志",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796373229998,
+  "updatedAt": 1796375706310,
+  "lastResponseAt": 1796374549592,
+  "sessionId": "9ca78566-285a-48b4-8ae3-d2c7e8bc0ccf",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "9ca78566-285a-48b4-8ae3-d2c7e8bc0ccf"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 1925,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 105920,
+    "outputTokens": 851,
+    "contextWindow": 200000,
+    "contextTokens": 107845,
+    "percentage": 54,
+    "contextWindowIsAuthoritative": true
+  }
+}

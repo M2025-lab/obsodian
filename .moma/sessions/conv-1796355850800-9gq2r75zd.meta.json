@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796355850800-9gq2r75zd",
+  "providerId": "claude",
+  "title": "修改 markSubmitted 条件更新逻辑为有新值即更新",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796355850800,
+  "updatedAt": 1796375709030,
+  "lastResponseAt": 1796356173858,
+  "sessionId": "9b922860-33fc-4db6-b515-9965ce36b7d7",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "9b922860-33fc-4db6-b515-9965ce36b7d7"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 244,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 37632,
+    "outputTokens": 814,
+    "contextWindow": 200000,
+    "contextTokens": 37876,
+    "percentage": 19,
+    "contextWindowIsAuthoritative": true
+  }
+}
