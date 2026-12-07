@@ -81,7 +81,9 @@
   "savedProviderThinkingBudget": {
     "claude": "off"
   },
-  "lastSelectedModelIdByProvider": {},
+  "lastSelectedModelIdByProvider": {
+    "claude": "GLM-5.3-Flash"
+  },
   "savedProviderPermissionMode": {
     "claude": "yolo"
   },
@@ -172,7 +174,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1796643449996,
+  "lastGrayReleaseCheck": 1796643474725,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -182,7 +184,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1796643450494,
+    "fetchedAt": 1796643474838,
     "fetchedPluginVersion": "0.3.33",
     "envVars": {
       "claude": {
