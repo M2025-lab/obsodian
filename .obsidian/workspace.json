@@ -112,17 +112,73 @@
             }
           },
           {
-            "id": "41acef59a389e863",
+            "id": "5e13ed6a2da8dc81",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.需求/roomie/群消息汇总/未命名.md",
+                "file": "00.需求/roomie/运单状态核对/运单状态核对报告-20261207.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "运单状态核对报告-20261207"
+            }
+          },
+          {
+            "id": "984bb445f444079e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R12-prompt四象限版.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R12-prompt四象限版"
+            }
+          },
+          {
+            "id": "53ada17db42dae92",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R14-prompt三元组护栏版.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R14-prompt三元组护栏版"
+            }
+          },
+          {
+            "id": "6023578111d70f0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R14-归属类型双对失败37问复盘.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R14-归属类型双对失败37问复盘"
+            }
+          },
+          {
+            "id": "88af35ee43b7c2eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/直上下文链路全量评测-R11.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "直上下文链路全量评测-R11"
             }
           },
           {
@@ -137,34 +193,6 @@
               },
               "icon": "lucide-file",
               "title": "周报-20261123-20261129"
-            }
-          },
-          {
-            "id": "9a298a0e76549c8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/未命名.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "未命名"
-            }
-          },
-          {
-            "id": "db22f4a37994e78c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/未命名.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "未命名"
             }
           },
           {
@@ -194,23 +222,9 @@
               "icon": "lucide-file",
               "title": "周报-20261130-20261206"
             }
-          },
-          {
-            "id": "1d13618325a68dbb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261130-20261206.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261130-20261206"
-            }
           }
         ],
-        "currentTab": 13
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -422,7 +436,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 760.0859375
+    "width": 859.13671875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -440,11 +454,21 @@
       "moma:Open Moma": false
     }
   },
-  "active": "1d13618325a68dbb",
+  "active": "41f93bcf89310b95",
   "lastOpenFiles": [
-    "80.日报周报/周报/周报-20261123-20261129.md",
+    "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
+    "00.需求/roomie/群消息汇总/R15-prompt诉求优先版.md",
+    "00.需求/roomie/群消息汇总/R14-prompt三元组护栏版.md",
+    "00.需求/roomie/群消息汇总/R14-归属类型双对失败37问复盘.md",
+    "00.需求/roomie/群消息汇总/R12-prompt四象限版.md",
+    "00.需求/roomie/群消息汇总/R13-prompt三元组归并版.md",
+    "00.需求/roomie/运单状态核对/运单状态核对报告-20261207.md",
     "00.需求/roomie/群消息汇总/未命名.md",
     "80.日报周报/周报/周报-20261130-20261206.md",
+    "00.需求/roomie/群消息汇总/直上下文链路全量评测-R11.md",
+    "00.需求/roomie/群消息汇总/LLM聊天记录分析-测试方案.md",
+    "00.需求/roomie/运单状态核对",
+    "80.日报周报/周报/周报-20261123-20261129.md",
     "00.需求/roomie/群消息汇总/验证集基线-赵公口主材问题台账.md",
     "20.知识沉淀/📚 agenda接入Leonis私聊推送手册.md",
     "00.需求/roomie/starlord-推送日报聚合接口queryPushPools-技术方案.md",
@@ -464,21 +488,11 @@
     "10.工作/技术方案/eden-agenda-群消息事件驱动触发改造-技术方案.md",
     "00.需求/roomie/群消息汇总/未命名 12.base",
     "notify-console 2.html",
-    "文稿/drawio输出/roomie_msg_issue_status_machine.drawio",
     "考核/现在我给你描述一下我所理解的考核系统。.md",
     "00.需求/roomie/架构整理后.md",
     "00.需求/roomie/群消息汇总/reply-prompt风格章草案-20261202.md",
     "lark-auth-qr.png",
     "00.需求/roomie/群消息汇总/群消息汇总-设计与实现评审报告.md",
-    "00.需求/roomie/eden-agenda-推送数据源queryByPlan切换-技术方案.md",
-    "00.需求/roomie/starlord-queryByPlan单号条件扩展-技术方案.md",
-    "20.知识沉淀/agent prompt 稳定性设计拆解（微信小师傅）.md",
-    "考核/00.总索引（学习地图与排查入口）.md",
-    "20.知识沉淀/📚 线上问题台账.md",
-    "90.AI学习/llm-agent/llm-master/docs/topics/agent.md",
-    "视频识别的提示词.md",
-    "00.需求/roomie/eden-agenda-推送数据源queryProgress迁移-技术方案.md",
-    "00.需求/roomie/群消息汇总/橱木自动回复评测-R9R10.md",
     "fig/report2img-poc3.png",
     "fig/report2img-poc2.png",
     "fig/report2img-poc.png",

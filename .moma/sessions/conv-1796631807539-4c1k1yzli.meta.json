@@ -1,0 +1,24 @@
+{
+  "id": "conv-1796631807539-4c1k1yzli",
+  "providerId": "claude",
+  "title": "分析 agenda 全问题归类的准确率与召回率",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796631807539,
+  "updatedAt": 1796631948868,
+  "lastResponseAt": 1796631917083,
+  "sessionId": "17d8967c-fd55-48c4-8116-0025d2f23643",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "17d8967c-fd55-48c4-8116-0025d2f23643"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 2361,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 95296,
+    "outputTokens": 3134,
+    "contextWindow": 200000,
+    "contextTokens": 97657,
+    "percentage": 49
+  }
+}

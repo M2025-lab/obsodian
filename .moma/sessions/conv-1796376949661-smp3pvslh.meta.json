@@ -4,8 +4,8 @@
   "title": "细化群消息分析prompt的category品类分类",
   "titleGenerationStatus": "success",
   "createdAt": 1796376949661,
-  "updatedAt": 1796386738147,
-  "lastResponseAt": 1796386738147,
+  "updatedAt": 1796616298016,
+  "lastResponseAt": 1796616298016,
   "sessionId": "e1679f56-4a92-4398-b3df-97a80d3ef287",
   "lastEffectiveModel": "auto",
   "providerState": {
@@ -13,13 +13,13 @@
   },
   "usage": {
     "model": "auto",
-    "inputTokens": 263,
+    "inputTokens": 863,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 95936,
-    "outputTokens": 458,
+    "cacheReadInputTokens": 142464,
+    "outputTokens": 248,
     "contextWindow": 200000,
-    "contextTokens": 96199,
-    "percentage": 48,
+    "contextTokens": 143327,
+    "percentage": 72,
     "contextWindowIsAuthoritative": true
   }
 }

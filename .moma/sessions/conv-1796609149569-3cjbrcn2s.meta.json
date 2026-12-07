@@ -1,0 +1,28 @@
+{
+  "id": "conv-1796609149569-3cjbrcn2s",
+  "providerId": "claude",
+  "title": "测试问题分析准确率召回率并与台账对比",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796609149569,
+  "updatedAt": 1796637127703,
+  "lastResponseAt": 1796637127703,
+  "sessionId": "65af1b5e-57ef-4eb4-b65f-43850cae5d27",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "65af1b5e-57ef-4eb4-b65f-43850cae5d27",
+    "previousProviderSessionIds": [
+      "31976e82-8ab9-402b-9a70-c685f3929be0"
+    ]
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 176,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 99392,
+    "outputTokens": 681,
+    "contextWindow": 200000,
+    "contextTokens": 99568,
+    "percentage": 50,
+    "contextWindowIsAuthoritative": true
+  }
+}
