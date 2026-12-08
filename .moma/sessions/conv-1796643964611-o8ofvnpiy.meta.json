@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796643964611-o8ofvnpiy",
+  "providerId": "claude",
+  "title": "修改R15评测简报突出核心指标与类型错位明细",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796643964611,
+  "updatedAt": 1796650083332,
+  "lastResponseAt": 1796650083332,
+  "sessionId": "33cf189a-8c79-4649-b823-f63f33d5b437",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "33cf189a-8c79-4649-b823-f63f33d5b437"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 4201,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 65088,
+    "outputTokens": 1931,
+    "contextWindow": 200000,
+    "contextTokens": 69289,
+    "percentage": 35,
+    "contextWindowIsAuthoritative": true
+  }
+}
