@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796738481029-u9ygn7drw",
+  "providerId": "claude",
+  "title": "查找线上问题台账 Q0068/Q0138 上下文",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796738481029,
+  "updatedAt": 1796739782281,
+  "lastResponseAt": 1796739782281,
+  "sessionId": "56d665cc-879b-442f-aaef-48d14ba11b74",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "56d665cc-879b-442f-aaef-48d14ba11b74"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 259,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 69632,
+    "outputTokens": 139,
+    "contextWindow": 200000,
+    "contextTokens": 69891,
+    "percentage": 35,
+    "contextWindowIsAuthoritative": true
+  }
+}

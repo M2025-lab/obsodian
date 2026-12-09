@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796730418039-hjoekjbal",
+  "providerId": "claude",
+  "title": "重测 AI 回答准确率与召回率",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796730418039,
+  "updatedAt": 1796738564076,
+  "lastResponseAt": 1796738564076,
+  "sessionId": "11ab4dcb-0f54-4351-a832-c6b2b4247955",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "11ab4dcb-0f54-4351-a832-c6b2b4247955"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 1190,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 130880,
+    "outputTokens": 479,
+    "contextWindow": 200000,
+    "contextTokens": 132070,
+    "percentage": 66,
+    "contextWindowIsAuthoritative": true
+  }
+}

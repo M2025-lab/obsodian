@@ -182,6 +182,48 @@
             }
           },
           {
+            "id": "87c88b8df84937d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R15-评测简报-20261207"
+            }
+          },
+          {
+            "id": "aa352f0c1f383be5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R16-回答侧重跑-20261208"
+            }
+          },
+          {
+            "id": "2e90f499ec63f010",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R16-回答侧重跑-20261208"
+            }
+          },
+          {
             "id": "8177f151e82fe1a5",
             "type": "leaf",
             "state": {
@@ -252,7 +294,7 @@
             }
           }
         ],
-        "currentTab": 11
+        "currentTab": 14
       }
     ],
     "direction": "vertical"
@@ -464,7 +506,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 756.58984375
+    "width": 820.6953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -482,9 +524,14 @@
       "moma:Open Moma": false
     }
   },
-  "active": "d41b9f5d9154bcb5",
+  "active": "2e90f499ec63f010",
   "lastOpenFiles": [
     "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
+    "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
+    "标注工具/台账问题类型标注器.html",
+    "标注工具",
+    "00.需求/roomie/群消息汇总/台账问题类型体系问题与重构建议.md",
+    "00.需求/roomie/群消息汇总/R15-评测简报附录-34对原消息全录-20261207.md",
     "00.需求/roomie/群消息汇总/R15-回答侧重跑对比-20261207.md",
     "00.需求/roomie/群消息汇总/R14-归属类型双对失败37问复盘.md",
     "00.需求/roomie/群消息汇总/R15-prompt诉求优先版.md",
@@ -515,11 +562,6 @@
     "00.需求/roomie/群消息汇总/台账55问直发小师傅对比-20261201.md",
     "2026-12-03.md",
     "10.工作/技术方案/eden-agenda-群消息事件驱动触发改造-技术方案.md",
-    "00.需求/roomie/群消息汇总/未命名 12.base",
-    "notify-console 2.html",
-    "考核/现在我给你描述一下我所理解的考核系统。.md",
-    "00.需求/roomie/架构整理后.md",
-    "00.需求/roomie/群消息汇总/reply-prompt风格章草案-20261202.md",
     "lark-auth-qr.png",
     "fig/report2img-poc3.png",
     "fig/report2img-poc2.png",
