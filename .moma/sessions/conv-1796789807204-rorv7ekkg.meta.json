@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796789807204-rorv7ekkg",
+  "providerId": "claude",
+  "title": "梳理 agenda Excel 台账拉取推送链路",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796789807204,
+  "updatedAt": 1796789880501,
+  "lastResponseAt": 1796789880500,
+  "sessionId": "45f1ac9e-7396-42e9-a152-eee6986d622f",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "45f1ac9e-7396-42e9-a152-eee6986d622f"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 934,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 47104,
+    "outputTokens": 1826,
+    "contextWindow": 200000,
+    "contextTokens": 48038,
+    "percentage": 24,
+    "contextWindowIsAuthoritative": true
+  }
+}

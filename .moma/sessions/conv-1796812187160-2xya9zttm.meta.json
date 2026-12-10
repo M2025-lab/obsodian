@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796812187160-2xya9zttm",
+  "providerId": "claude",
+  "title": "实现提问人由 LLM 判定并写回 issue 表",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796812187160,
+  "updatedAt": 1796816582738,
+  "lastResponseAt": 1796815593433,
+  "sessionId": "976416f9-7689-4531-8aff-63d5d2080af3",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "976416f9-7689-4531-8aff-63d5d2080af3"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 267,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 89152,
+    "outputTokens": 330,
+    "contextWindow": 200000,
+    "contextTokens": 89419,
+    "percentage": 45,
+    "contextWindowIsAuthoritative": true
+  }
+}

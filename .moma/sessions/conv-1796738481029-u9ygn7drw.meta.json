@@ -4,8 +4,8 @@
   "title": "查找线上问题台账 Q0068/Q0138 上下文",
   "titleGenerationStatus": "success",
   "createdAt": 1796738481029,
-  "updatedAt": 1796739782281,
-  "lastResponseAt": 1796739782281,
+  "updatedAt": 1796789755403,
+  "lastResponseAt": 1796783691253,
   "sessionId": "56d665cc-879b-442f-aaef-48d14ba11b74",
   "selectedModelId": "GLM-5.3-Flash",
   "lastEffectiveModel": "GLM-5.3-Flash",
@@ -14,13 +14,13 @@
   },
   "usage": {
     "model": "GLM-5.3-Flash",
-    "inputTokens": 259,
+    "inputTokens": 210,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 69632,
-    "outputTokens": 139,
+    "cacheReadInputTokens": 78144,
+    "outputTokens": 326,
     "contextWindow": 200000,
-    "contextTokens": 69891,
-    "percentage": 35,
+    "contextTokens": 78354,
+    "percentage": 39,
     "contextWindowIsAuthoritative": true
   }
 }

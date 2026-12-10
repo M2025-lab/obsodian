@@ -4,8 +4,8 @@
   "title": "测试问题分析准确率召回率并与台账对比",
   "titleGenerationStatus": "success",
   "createdAt": 1796609149569,
-  "updatedAt": 1796647209067,
-  "lastResponseAt": 1796647209067,
+  "updatedAt": 1796819531721,
+  "lastResponseAt": 1796819531721,
   "sessionId": "65af1b5e-57ef-4eb4-b65f-43850cae5d27",
   "selectedModelId": "GLM-5.3-Flash",
   "lastEffectiveModel": "GLM-5.3-Flash",
@@ -17,13 +17,13 @@
   },
   "usage": {
     "model": "GLM-5.3-Flash",
-    "inputTokens": 216,
+    "inputTokens": 1504,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 98240,
-    "outputTokens": 112,
+    "cacheReadInputTokens": 126848,
+    "outputTokens": 1006,
     "contextWindow": 200000,
-    "contextTokens": 98456,
-    "percentage": 49,
+    "contextTokens": 128352,
+    "percentage": 64,
     "contextWindowIsAuthoritative": true
   }
 }

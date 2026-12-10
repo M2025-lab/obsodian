@@ -52,7 +52,8 @@
         "PC-20210913TEUN.ljstaff.com": "native-windows",
         "DESKTOP-NL09F7A.ljstaff.com": "native-windows",
         "LAPTOP-VUGGCDN4.ljstaff.com": "native-windows",
-        "LAPTOP-DBKT4Osl.ljstaff.com": "native-windows"
+        "LAPTOP-DBKT4Osl.ljstaff.com": "native-windows",
+        "LAPTOP-PENE8B29.ljstaff.com": "native-windows"
       },
       "wslDistroOverridesByHost": {}
     }
@@ -174,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1796782924506,
+  "lastGrayReleaseCheck": 1796867710612,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -184,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1796782924990,
+    "fetchedAt": 1796867710815,
     "fetchedPluginVersion": "0.3.33",
     "envVars": {
       "claude": {

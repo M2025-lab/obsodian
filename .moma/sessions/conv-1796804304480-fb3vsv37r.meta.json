@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796804304480-fb3vsv37r",
+  "providerId": "claude",
+  "title": "查找AI自动回复测试路径调用的接口",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796804304480,
+  "updatedAt": 1796815381766,
+  "lastResponseAt": 1796809081832,
+  "sessionId": "49fad1cd-77d4-4d33-9413-0eda64acf1f3",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "49fad1cd-77d4-4d33-9413-0eda64acf1f3"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 627,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 66688,
+    "outputTokens": 584,
+    "contextWindow": 200000,
+    "contextTokens": 67315,
+    "percentage": 34,
+    "contextWindowIsAuthoritative": true
+  }
+}

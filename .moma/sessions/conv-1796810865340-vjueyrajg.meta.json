@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796810865340-vjueyrajg",
+  "providerId": "claude",
+  "title": "修改 MsgAnalyze 提问人判定并回写 issue 表",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796810865340,
+  "updatedAt": 1796812187007,
+  "lastResponseAt": 1796812186961,
+  "sessionId": "2444f140-9dfe-4cdf-8d49-418b7e7cddf0",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "2444f140-9dfe-4cdf-8d49-418b7e7cddf0"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 1494,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 78912,
+    "outputTokens": 7,
+    "contextWindow": 200000,
+    "contextTokens": 80406,
+    "percentage": 40
+  }
+}
