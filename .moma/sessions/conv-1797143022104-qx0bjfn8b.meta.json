@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797143022104-qx0bjfn8b",
+  "providerId": "claude",
+  "title": "编写周报",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797143022104,
+  "updatedAt": 1797213478794,
+  "lastResponseAt": 1797145946259,
+  "sessionId": "344b7360-bfef-45a8-91a8-19e045d63a81",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "344b7360-bfef-45a8-91a8-19e045d63a81"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2582,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 79872,
+    "outputTokens": 877,
+    "contextWindow": 200000,
+    "contextTokens": 82454,
+    "percentage": 41,
+    "contextWindowIsAuthoritative": true
+  }
+}

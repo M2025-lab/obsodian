@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797234985577-i1xd49m3q",
+  "providerId": "claude",
+  "title": "排查 Spring Boot Redis 健康检查连接失败",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797234985577,
+  "updatedAt": 1797238971253,
+  "lastResponseAt": 1797238971253,
+  "sessionId": "1f9b47f3-623d-4212-ab31-75b3be0fbcb2",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "1f9b47f3-623d-4212-ab31-75b3be0fbcb2"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 5206,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 61440,
+    "outputTokens": 1697,
+    "contextWindow": 200000,
+    "contextTokens": 66646,
+    "percentage": 33,
+    "contextWindowIsAuthoritative": true
+  }
+}

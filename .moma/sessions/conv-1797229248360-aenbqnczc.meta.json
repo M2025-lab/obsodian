@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797229248360-aenbqnczc",
+  "providerId": "claude",
+  "title": "分析 roomie_msg_answer 新增时间列是否需改代码",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797229248360,
+  "updatedAt": 1797233713964,
+  "lastResponseAt": 1797229360838,
+  "sessionId": "131decf4-9fc2-4c1a-87fd-c7f9e1cdbafc",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "131decf4-9fc2-4c1a-87fd-c7f9e1cdbafc"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1061,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 46592,
+    "outputTokens": 1411,
+    "contextWindow": 200000,
+    "contextTokens": 47653,
+    "percentage": 24,
+    "contextWindowIsAuthoritative": true
+  }
+}

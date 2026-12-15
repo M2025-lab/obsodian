@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796895964902-tsc203t2z",
+  "providerId": "claude",
+  "title": "实现 agenda 引入小师父 createChat 创建会话方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796895964902,
+  "updatedAt": 1796897165598,
+  "lastResponseAt": 1796897165598,
+  "sessionId": "83e152ec-bb2a-4789-bf09-7ec7fc7501a4",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "83e152ec-bb2a-4789-bf09-7ec7fc7501a4"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 486,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 62528,
+    "outputTokens": 699,
+    "contextWindow": 200000,
+    "contextTokens": 63014,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

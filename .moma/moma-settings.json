@@ -83,7 +83,7 @@
     "claude": "off"
   },
   "lastSelectedModelIdByProvider": {
-    "claude": "GLM-5.3-Flash"
+    "claude": "deepseek-v4-pro-ga"
   },
   "savedProviderPermissionMode": {
     "claude": "yolo"
@@ -165,8 +165,8 @@
       "defaultConversationId": "",
       "defaultParentFolderId": "",
       "identity": "user",
-      "autoInstallAttemptedAt": "2026-12-09T02:22:21.744Z",
-      "momaCliUpdateAttemptedAt": "2026-12-09T02:22:21.744Z"
+      "autoInstallAttemptedAt": "2026-12-10T01:55:26.514Z",
+      "momaCliUpdateAttemptedAt": "2026-12-10T01:55:26.514Z"
     },
     "strictMarkdown": false
   },
@@ -175,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1796867710612,
+  "lastGrayReleaseCheck": 1797299387897,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -185,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1796867710815,
+    "fetchedAt": 1797299388342,
     "fetchedPluginVersion": "0.3.33",
     "envVars": {
       "claude": {

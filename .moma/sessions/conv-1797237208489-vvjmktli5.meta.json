@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797237208489-vvjmktli5",
+  "providerId": "claude",
+  "title": "修改 DailyPushPlanPersonalPushServiceImpl 聚合展示逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797237208489,
+  "updatedAt": 1797245214313,
+  "lastResponseAt": 1797245214313,
+  "sessionId": "6c911924-b6bc-4b02-b358-f0d92b211f57",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "6c911924-b6bc-4b02-b358-f0d92b211f57"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1921,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 153600,
+    "outputTokens": 203,
+    "contextWindow": 200000,
+    "contextTokens": 155521,
+    "percentage": 78,
+    "contextWindowIsAuthoritative": true
+  }
+}

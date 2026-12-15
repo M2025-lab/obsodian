@@ -1,0 +1,15 @@
+{
+  "id": "conv-1796978489851-lzg0eimf4",
+  "providerId": "claude",
+  "title": "修改群消息会话化方案：直发模型并skill落库",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796978489851,
+  "updatedAt": 1796978509834,
+  "lastResponseAt": 1796978506976,
+  "sessionId": "e0fa08f1-de7e-47bc-8c7b-49f6a6961743",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "e0fa08f1-de7e-47bc-8c7b-49f6a6961743"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796953553208-wpspluztv",
+  "providerId": "claude",
+  "title": "校验JSON项目单号与图片识别结果一致性",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796953553208,
+  "updatedAt": 1796957987773,
+  "lastResponseAt": 1796957987773,
+  "sessionId": "d16739fb-c68c-44a1-872b-8d960a429c8c",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "d16739fb-c68c-44a1-872b-8d960a429c8c"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 1357,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 137280,
+    "outputTokens": 2109,
+    "contextWindow": 200000,
+    "contextTokens": 138637,
+    "percentage": 69,
+    "contextWindowIsAuthoritative": true
+  }
+}

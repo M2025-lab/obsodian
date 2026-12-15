@@ -1,0 +1,23 @@
+{
+  "id": "conv-1796910154180-unmgl95pn",
+  "providerId": "claude",
+  "title": "解析区域主订单入库接口 JSON 响应",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796910154180,
+  "updatedAt": 1796953497904,
+  "lastResponseAt": 1796953433117,
+  "sessionId": "da62eeec-d1f5-47b1-b4b1-e32edfcef3a7",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "da62eeec-d1f5-47b1-b4b1-e32edfcef3a7"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

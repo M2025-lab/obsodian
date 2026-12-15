@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796899052534-nank7xwfq",
+  "providerId": "claude",
+  "title": "分析订单进度接口 JSON 响应结构",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796899052534,
+  "updatedAt": 1796906051846,
+  "lastResponseAt": 1796906051846,
+  "sessionId": "5128fb00-cbee-402e-8829-d739750b011e",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "5128fb00-cbee-402e-8829-d739750b011e"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 408,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 36480,
+    "outputTokens": 4235,
+    "contextWindow": 200000,
+    "contextTokens": 36888,
+    "percentage": 18,
+    "contextWindowIsAuthoritative": true
+  }
+}

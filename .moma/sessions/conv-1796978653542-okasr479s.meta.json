@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796978653542-okasr479s",
+  "providerId": "claude",
+  "title": "修改群消息会话化分析技术方案为skill落库形态",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796978653542,
+  "updatedAt": 1797046899112,
+  "lastResponseAt": 1797046899112,
+  "sessionId": "b115d9e6-b36d-4681-87a7-ef4b4dac3f71",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "b115d9e6-b36d-4681-87a7-ef4b4dac3f71"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 134109,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "outputTokens": 2859,
+    "contextWindow": 200000,
+    "contextTokens": 134109,
+    "percentage": 67,
+    "contextWindowIsAuthoritative": true
+  }
+}

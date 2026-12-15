@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797213498041-0ptsqy5e3",
+  "providerId": "claude",
+  "title": "统计问题文档中各项目单号出现次数",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797213498041,
+  "updatedAt": 1797233714594,
+  "lastResponseAt": 1797213780349,
+  "sessionId": "2f1f6fc4-dcc7-444d-a9d5-d8b5e9f971a6",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "2f1f6fc4-dcc7-444d-a9d5-d8b5e9f971a6"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 5474,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 32768,
+    "outputTokens": 1227,
+    "contextWindow": 200000,
+    "contextTokens": 38242,
+    "percentage": 19,
+    "contextWindowIsAuthoritative": true
+  }
+}

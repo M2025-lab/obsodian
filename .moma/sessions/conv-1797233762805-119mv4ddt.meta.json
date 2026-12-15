@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797233762805-119mv4ddt",
+  "providerId": "claude",
+  "title": "编写手动触发会话分析接口（按 Group ID）",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797233762805,
+  "updatedAt": 1797234980172,
+  "lastResponseAt": 1797234343313,
+  "sessionId": "5b83636d-522a-41a8-aad0-c67543a8bef2",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "5b83636d-522a-41a8-aad0-c67543a8bef2"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1191,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 65536,
+    "outputTokens": 88,
+    "contextWindow": 200000,
+    "contextTokens": 66727,
+    "percentage": 33
+  }
+}

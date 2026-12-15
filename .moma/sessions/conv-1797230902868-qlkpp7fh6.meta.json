@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797230902868-qlkpp7fh6",
+  "providerId": "claude",
+  "title": "同步当前分支最近提交到 ai-auto-reply",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797230902868,
+  "updatedAt": 1797233713312,
+  "lastResponseAt": 1797230998056,
+  "sessionId": "9e39431e-2669-4429-9ad0-7cd52dfb5ed0",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "9e39431e-2669-4429-9ad0-7cd52dfb5ed0"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1391,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 36864,
+    "outputTokens": 565,
+    "contextWindow": 200000,
+    "contextTokens": 38255,
+    "percentage": 19,
+    "contextWindowIsAuthoritative": true
+  }
+}

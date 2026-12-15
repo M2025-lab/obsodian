@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796906604772-5byc4ouro",
+  "providerId": "claude",
+  "title": "评审 agenda 分支 Redis 接入改动",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796906604772,
+  "updatedAt": 1796958691311,
+  "lastResponseAt": 1796958691309,
+  "sessionId": "c51d0960-dfea-4e0e-baf1-865c34761931",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "c51d0960-dfea-4e0e-baf1-865c34761931"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 384,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 46272,
+    "outputTokens": 428,
+    "contextWindow": 200000,
+    "contextTokens": 46656,
+    "percentage": 23,
+    "contextWindowIsAuthoritative": true
+  }
+}

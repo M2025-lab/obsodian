@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796897019376-4k9bbxbu8",
+  "providerId": "claude",
+  "title": "实现群消息会话化分析技术方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796897019376,
+  "updatedAt": 1796978329403,
+  "lastResponseAt": 1796978315477,
+  "sessionId": "1d397f0b-3022-4ab8-a7d5-144364c6e732",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "1d397f0b-3022-4ab8-a7d5-144364c6e732"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 11132,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 104448,
+    "outputTokens": 12029,
+    "contextWindow": 200000,
+    "contextTokens": 115580,
+    "percentage": 58
+  }
+}

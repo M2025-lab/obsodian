@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797214839805-cjylc46pm",
+  "providerId": "claude",
+  "title": "生成 issueLatest 接口 CURL 请求示例与返回格式",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797214839805,
+  "updatedAt": 1797218183170,
+  "lastResponseAt": 1797215390444,
+  "sessionId": "06aa9abe-824f-462e-8652-bd0cfd7b52d3",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "06aa9abe-824f-462e-8652-bd0cfd7b52d3"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 693,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 43264,
+    "outputTokens": 430,
+    "contextWindow": 200000,
+    "contextTokens": 43957,
+    "percentage": 22,
+    "contextWindowIsAuthoritative": true
+  }
+}

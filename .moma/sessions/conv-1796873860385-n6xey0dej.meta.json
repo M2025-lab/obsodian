@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796873860385-n6xey0dej",
+  "providerId": "claude",
+  "title": "分析 agenda Excel台账大模型实现逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796873860385,
+  "updatedAt": 1796886049100,
+  "lastResponseAt": 1796874104097,
+  "sessionId": "b766693f-682a-418e-8ac2-09ecdaed81ce",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "b766693f-682a-418e-8ac2-09ecdaed81ce"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 297,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 59264,
+    "outputTokens": 2248,
+    "contextWindow": 200000,
+    "contextTokens": 59561,
+    "percentage": 30,
+    "contextWindowIsAuthoritative": true
+  }
+}

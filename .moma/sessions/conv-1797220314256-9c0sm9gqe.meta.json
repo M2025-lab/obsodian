@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797220314256-9c0sm9gqe",
+  "providerId": "claude",
+  "title": "新增推送项目经理路径并按单号分类发送分析结果",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797220314256,
+  "updatedAt": 1797233714235,
+  "lastResponseAt": 1797221772034,
+  "sessionId": "a7048988-a282-4ab5-8f75-94ff3cc82e10",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "a7048988-a282-4ab5-8f75-94ff3cc82e10"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2105,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 155648,
+    "outputTokens": 612,
+    "contextWindow": 200000,
+    "contextTokens": 157753,
+    "percentage": 79,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1796981558101-cazt3r9nd",
+  "providerId": "claude",
+  "title": "回退 agenda 项目的合并提交",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796981558101,
+  "updatedAt": 1796983753167,
+  "lastResponseAt": 1796983753167,
+  "sessionId": "f6f94af1-1e7c-400f-9ccc-7114bff8c988",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "f6f94af1-1e7c-400f-9ccc-7114bff8c988"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2714,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 139264,
+    "outputTokens": 788,
+    "contextWindow": 200000,
+    "contextTokens": 141978,
+    "percentage": 71,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797250392677-gg2ztg4g0",
+  "providerId": "claude",
+  "title": "评估问题识别与回复的准确率和召回率",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797250392677,
+  "updatedAt": 1797254150309,
+  "lastResponseAt": 1797254150309,
+  "sessionId": "68634d57-4c98-4710-94b7-d1fb6e14814c",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "68634d57-4c98-4710-94b7-d1fb6e14814c"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1201,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 153600,
+    "outputTokens": 820,
+    "contextWindow": 200000,
+    "contextTokens": 154801,
+    "percentage": 77,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "conv-1796894586771-7ncfg2q2j",
+  "providerId": "claude",
+  "title": "设计 agenda 引入 createChat 方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1796894586771,
+  "updatedAt": 1796895964844,
+  "lastResponseAt": 1796895964823,
+  "sessionId": "4e596907-a01f-4dbd-9fac-297b356c82fb",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "4e596907-a01f-4dbd-9fac-297b356c82fb"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 2102,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 96064,
+    "outputTokens": 7,
+    "contextWindow": 200000,
+    "contextTokens": 98166,
+    "percentage": 49
+  }
+}
