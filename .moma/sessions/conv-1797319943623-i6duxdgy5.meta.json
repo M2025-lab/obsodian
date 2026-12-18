@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797319943623-i6duxdgy5",
+  "providerId": "claude",
+  "title": "审查问题台账分类并提出优化方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797319943623,
+  "updatedAt": 1797320494843,
+  "lastResponseAt": 1797320472092,
+  "sessionId": "64f1ac0a-25d5-414e-8e24-d228ffec9aaf",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "64f1ac0a-25d5-414e-8e24-d228ffec9aaf"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 1137,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 43968,
+    "outputTokens": 2751,
+    "contextWindow": 200000,
+    "contextTokens": 45105,
+    "percentage": 23
+  }
+}

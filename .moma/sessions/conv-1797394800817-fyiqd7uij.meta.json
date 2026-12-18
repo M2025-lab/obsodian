@@ -1,0 +1,24 @@
+{
+  "id": "conv-1797394800817-fyiqd7uij",
+  "providerId": "claude",
+  "title": "确认 roomie_group_analyze_lock 表是否可删",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797394800817,
+  "updatedAt": 1797407131557,
+  "lastResponseAt": 1797398262669,
+  "sessionId": "7ea304e6-43b9-4f67-a23d-be2b6c1414ff",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "7ea304e6-43b9-4f67-a23d-be2b6c1414ff"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

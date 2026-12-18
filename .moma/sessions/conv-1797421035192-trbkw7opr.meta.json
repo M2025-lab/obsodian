@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797421035192-trbkw7opr",
+  "providerId": "claude",
+  "title": "分析2026年度述职文档写作问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797421035193,
+  "updatedAt": 1797477739446,
+  "lastResponseAt": 1797421442207,
+  "sessionId": "6bbf9aa6-74aa-498c-a415-22587ed1efb3",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "6bbf9aa6-74aa-498c-a415-22587ed1efb3"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1499,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 62976,
+    "outputTokens": 778,
+    "contextWindow": 200000,
+    "contextTokens": 64475,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

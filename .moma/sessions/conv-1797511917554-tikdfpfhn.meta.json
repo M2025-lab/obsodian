@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797511917554-tikdfpfhn",
+  "providerId": "claude",
+  "title": "排查 query-by-plan 接口返回数据缺失原因",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797511917554,
+  "updatedAt": 1797512952844,
+  "lastResponseAt": 1797512952844,
+  "sessionId": "d1d854e1-0ca4-483f-af44-ad52ea72ed55",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "d1d854e1-0ca4-483f-af44-ad52ea72ed55"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2309,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 139264,
+    "outputTokens": 2916,
+    "contextWindow": 200000,
+    "contextTokens": 141573,
+    "percentage": 71,
+    "contextWindowIsAuthoritative": true
+  }
+}

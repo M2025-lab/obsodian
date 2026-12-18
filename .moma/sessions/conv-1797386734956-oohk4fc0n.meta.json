@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797386734956-oohk4fc0n",
+  "providerId": "claude",
+  "title": "设计考核系统调整工作日的实现方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797386734956,
+  "updatedAt": 1797424770100,
+  "lastResponseAt": 1797424728418,
+  "sessionId": "e82dd02b-b9db-44cf-bb90-ecf22051d4db",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "e82dd02b-b9db-44cf-bb90-ecf22051d4db"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 854,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 128256,
+    "outputTokens": 562,
+    "contextWindow": 200000,
+    "contextTokens": 129110,
+    "percentage": 65,
+    "contextWindowIsAuthoritative": true
+  }
+}

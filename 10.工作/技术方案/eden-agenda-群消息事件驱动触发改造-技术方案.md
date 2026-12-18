@@ -300,6 +300,8 @@ CREATE TABLE `roomie_group_analyze_lock` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COMMENT='群消息分析租约锁';
 ```
 
+> ⚠️ **已下线（2026-12）**：2026-12-15 上线分支随旧事项链整体删除（MsgAnalyzeServiceImpl/MsgAnalyzeTrigger/RoomieAnalyzeLockDao 全删），换为会话化 analyzereply 链（互斥走 insertIgnore + 进程内 executor）；2026-12-16 删测试库表、DDL 移出 docs/project_tables.sql。本方案仅留档。
+
 - 为什么不是 Redis：本库本事务域即可完成跨机互斥（与归并/回复的 CAS 同介质），无新中间件、无实例申请流程；jimdb 一服务一实例是体系惯例，为一把锁申请一个 prod 实例不成比例。代价是租约无看门狗自动续——TTL（默认 1800s，Apollo `roomie.msg-analyze.lock-ttl-seconds` 可调）须远大于病理轮耗时（~10min）才不会中途过期被抢占。
 - 常驻行数 = 白名单群数（抢到 INSERT、跑完 DELETE），常态近似空表；过期抢占用 UPDATE 行锁天然串行化，无 version 列需求。
 - 业务表（消息表/问题表）**零改动**——事实源与触发状态仍在现有列。
@@ -318,7 +320,7 @@ CREATE TABLE `roomie_group_analyze_lock` (
 ## 9、Check List
 
 - [x] **Apollo 配置**：新增 1 项 `roomie.msg-analyze.lock-ttl-seconds:1800`（带默认值，不配即 1800s）；`flow-hours` 2→1 改值；删 `block-gap-minutes`（随分块退役）；白名单同源复用现有项；防抖/轮询/重试/超时参数常量起步
-- [x] **SQL 变更**：新建 `roomie_group_analyze_lock` 租约锁表（DDL 见 §7，已追加至 docs/project_tables.sql）
+- [x] **SQL 变更**：新建 `roomie_group_analyze_lock` 租约锁表（DDL 见 §7，已追加至 docs/project_tables.sql）——⚠️ 2026-12-15 随旧事项链下线，2026-12-16 已删表、DDL 移出
 - [x] **新增开关**：`roomie.msg-analyze.trigger-enabled:true`（@ConditionalOnProperty 或 settings.isEnabled() 沿 ledger 先例 `agenda.ledger.enabled`）——灰度/回滚一键
 - [x] **删代码打 tag**：BlockSplitter/blocks 形参/衔接段删除前 git tag `pre-unblock`（回滚锚点，§8 风险6）
 - [ ] 上线顺序：合码（新组件 + handler 一行 + 瘦身版 analyzeOnce + 开关默认 true）→ 管理台降频两任务到 15~30min → 观测（触发日志 + 端到端延迟 + 55 问基线抽测）→ 稳定后摘除管理台旧节拍

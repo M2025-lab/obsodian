@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797484248457-l2zvxcrpd",
+  "providerId": "claude",
+  "title": "新增ForemanId批量转换为bucId逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797484248457,
+  "updatedAt": 1797490531264,
+  "lastResponseAt": 1797490531264,
+  "sessionId": "c74b28ae-0ebc-422e-bb1e-9110c8006c82",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "c74b28ae-0ebc-422e-bb1e-9110c8006c82"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1026,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 133376,
+    "outputTokens": 385,
+    "contextWindow": 200000,
+    "contextTokens": 134402,
+    "percentage": 67,
+    "contextWindowIsAuthoritative": true
+  }
+}

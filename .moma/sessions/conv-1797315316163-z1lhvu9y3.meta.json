@@ -1,0 +1,34 @@
+{
+  "id": "conv-1797315316163-z1lhvu9y3",
+  "providerId": "claude",
+  "title": "分析 ai-auto-reply 与 roomie-group 自动回复差异",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797315316163,
+  "updatedAt": 1797421591106,
+  "lastResponseAt": 1797319420571,
+  "sessionId": "a2e84f05-73e9-466b-824a-44b9e77e7986",
+  "selectedModelId": "deepseek-v4.1-flash",
+  "lastEffectiveModel": "deepseek-v4.1-flash",
+  "providerState": {
+    "providerSessionId": "a2e84f05-73e9-466b-824a-44b9e77e7986",
+    "turnFailures": [
+      {
+        "assistantMessageId": "c63a7e98-8d29-4870-b227-937a85339730",
+        "failure": {
+          "kind": "empty_response"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4.1-flash",
+    "inputTokens": 15,
+    "cacheCreationInputTokens": 192,
+    "cacheReadInputTokens": 137856,
+    "outputTokens": 508,
+    "contextWindow": 200000,
+    "contextTokens": 138063,
+    "percentage": 69,
+    "contextWindowIsAuthoritative": true
+  }
+}

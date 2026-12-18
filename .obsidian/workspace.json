@@ -336,21 +336,217 @@
             }
           },
           {
-            "id": "4bee75cff3619adc",
+            "id": "73cd5e474ad04345",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10.工作/技术方案/eden-agenda-日报项目经理私聊推送-技术方案.md",
+                "file": "10.工作/技术方案/eden-agenda-猜你想搜缓存联动保存回复-技术方案.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "eden-agenda-日报项目经理私聊推送-技术方案"
+              "title": "eden-agenda-猜你想搜缓存联动保存回复-技术方案"
+            }
+          },
+          {
+            "id": "1ce41924c96144c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/群消息汇总/R17-影子链评测复盘与Skill改进方案-20261215.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "R17-影子链评测复盘与Skill改进方案-20261215"
+            }
+          },
+          {
+            "id": "a94ebf0db122926d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "8f6761407c4698dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "ad24d54819cc96a7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "考核/考核改日历SOP（上游改表×删缓存×刷数×验证）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "考核改日历SOP（上游改表×删缓存×刷数×验证）"
+            }
+          },
+          {
+            "id": "1be1053970b23289",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "scm-workbench-北京独立日历-技术方案"
+            }
+          },
+          {
+            "id": "8c92e9f401f69b82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/季度OKR-2026Q4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "季度OKR-2026Q4"
+            }
+          },
+          {
+            "id": "f92e672a09a01a0e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "7fd03537f6e7c0eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/季度OKR-2026Q4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "季度OKR-2026Q4"
+            }
+          },
+          {
+            "id": "c9e665472e7736f1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "b68d8ab3ef2b278a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "日报推送-单号前缀品牌判定规律"
+            }
+          },
+          {
+            "id": "8ce359381052ad15",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "日报推送-单号前缀品牌判定规律"
+            }
+          },
+          {
+            "id": "a603b79fa20d713e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "3001fb2599fabc8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
+            }
+          },
+          {
+            "id": "b0d7e590055b2b0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/2026年度述职.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026年度述职"
             }
           }
         ],
-        "currentTab": 22
+        "currentTab": 37
       }
     ],
     "direction": "vertical"
@@ -412,11 +608,11 @@
         "currentTab": 1
       },
       {
-        "id": "f2b9e5b60f2e3760",
+        "id": "2bf8c7887e3f5adc",
         "type": "tabs",
         "children": [
           {
-            "id": "4bedf0a108dd136c",
+            "id": "03e14e85dc1cef16",
             "type": "leaf",
             "state": {
               "type": "moma-workbench",
@@ -548,7 +744,7 @@
             }
           },
           {
-            "id": "41f93bcf89310b95",
+            "id": "99c7bf7ee25b4c37",
             "type": "leaf",
             "state": {
               "type": "moma-view",
@@ -562,7 +758,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 750.37890625
+    "width": 841.63671875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -580,10 +776,32 @@
       "moma:Open Moma": false
     }
   },
-  "active": "41f93bcf89310b95",
+  "active": "99c7bf7ee25b4c37",
   "lastOpenFiles": [
-    "10.工作/技术方案/eden-agenda-日报项目经理私聊推送-技术方案.md",
+    "10.工作/技术方案/scm-workbench-北京独立日历-改动实施表.md",
+    "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
+    "考核/考核改日历SOP（上游改表×删缓存×刷数×验证）.md",
+    "80.日报周报/2026年度述职.md",
+    "_content.md",
+    "00.需求/roomie/日报群图片推送-演进总结.md",
+    "20.知识沉淀/大厂程序员年终述职写作指南.md",
+    "_feishu_content.md",
+    "fig/roomie-第三代-会话化影子链.png",
+    "fig/roomie-第二代-事件驱动.png",
+    "fig/roomie-第一代-时钟驱动.png",
+    "文稿/drawio输出/roomie-第三代-会话化影子链.drawio",
+    "文稿/drawio输出/roomie-第二代-事件驱动.drawio",
+    "文稿/drawio输出/roomie-第一代-时钟驱动.drawio",
+    "lark-auth-qr.png",
+    "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
+    "80.日报周报/季度OKR-2026Q4.md",
+    "80.日报周报/2026年度自我评价.md",
+    "80.日报周报/季度OKR-2026Q4-收官版.md",
+    "00.需求/roomie/群消息汇总/R17-影子链评测复盘与Skill改进方案-20261215.md",
+    "10.工作/技术方案/eden-agenda-猜你想搜缓存联动保存回复-技术方案.md",
     "db的问题.md",
+    "80.日报周报/工作日志.md",
+    "10.工作/技术方案/eden-agenda-日报项目经理私聊推送-技术方案.md",
     "00.需求/roomie/群消息汇总/群消息会话化分析-技术方案.md",
     "80.日报周报/周报/周报-20261130-20261206.md",
     "80.日报周报/周报/周报-20261207-20261213.md",
@@ -598,36 +816,14 @@
     "roomie/_three/roomie-reply",
     "roomie/_three",
     "roomie/test_router.py",
-    "roomie/router.py",
     "roomie/roomie-issue-ledger.contract.md",
     "roomie/roomie-reply.md",
-    "roomie/roomie-agent.md",
-    "roomie",
-    "roomie-issue-ledger.contract.md",
-    "roomie-reply.md",
-    "_draft/roomie-issue-table.draft.md",
-    "_draft",
-    "roomie-issue-table.md",
-    "roomie-agent.md",
-    "_skill_export/roomie-issue-table/references/material-code-table.md",
-    "_skill_export/roomie-agent/references/cases.md",
-    "_skill_export/roomie-issue-table/SKILL.md",
-    "_skill_export/roomie-agent/SKILL.md",
-    "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
-    "00.需求/roomie/群消息汇总/R16-prompt提问人版.md",
-    "_r16_feishu.md",
-    "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
-    "00.需求/roomie/群消息汇总/台账问题类型体系问题与重构建议.md",
-    "lark-auth-qr.png",
     "fig/report2img-poc3.png",
     "fig/report2img-poc2.png",
     "fig/report2img-poc.png",
     "fig/text2img-poc.png",
     "00.需求/roomie/attachments/云助理数据流向_双库方案_修正版.svg.png",
     "00.需求/roomie/attachments/云助理数据流向_双库方案_修正版.svg",
-    "00.需求/roomie/attachments/系统结构.png",
-    "00.需求/北京大宅/fig/排程修改记录-递增规则diff示例.png",
-    "00.需求/北京大宅-递增规则与任务类型增加/fig/排程修改记录-递增规则diff示例.png",
     "未命名.canvas",
     "未命名 1.canvas"
   ]

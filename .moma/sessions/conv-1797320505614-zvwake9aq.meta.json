@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797320505614-zvwake9aq",
+  "providerId": "claude",
+  "title": "分析线上问题台账分类并优化方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797320505614,
+  "updatedAt": 1797421591106,
+  "lastResponseAt": 1797320927390,
+  "sessionId": "785f41c6-ac62-437c-b592-92069b07c06d",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "785f41c6-ac62-437c-b592-92069b07c06d"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 927,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 81472,
+    "outputTokens": 10541,
+    "contextWindow": 200000,
+    "contextTokens": 82399,
+    "percentage": 41,
+    "contextWindowIsAuthoritative": true
+  }
+}

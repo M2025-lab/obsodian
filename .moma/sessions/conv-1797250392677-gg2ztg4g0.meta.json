@@ -4,23 +4,32 @@
   "title": "评估问题识别与回复的准确率和召回率",
   "titleGenerationStatus": "success",
   "createdAt": 1797250392677,
-  "updatedAt": 1797254150309,
-  "lastResponseAt": 1797254150309,
+  "updatedAt": 1797477506033,
+  "lastResponseAt": 1797337667890,
   "sessionId": "68634d57-4c98-4710-94b7-d1fb6e14814c",
-  "selectedModelId": "deepseek-v4-pro-ga",
-  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "selectedModelId": "deepseek-v4.1-flash",
+  "lastEffectiveModel": "deepseek-v4.1-flash",
   "providerState": {
-    "providerSessionId": "68634d57-4c98-4710-94b7-d1fb6e14814c"
+    "providerSessionId": "68634d57-4c98-4710-94b7-d1fb6e14814c",
+    "turnFailures": [
+      {
+        "userMessageId": "c56be224-4499-4973-bbe4-09baebbf8f36",
+        "assistantMessageId": "f78219ce-aa91-47e7-ad75-e0e343bf17a4",
+        "failure": {
+          "kind": "empty_response"
+        }
+      }
+    ]
   },
   "usage": {
-    "model": "deepseek-v4-pro-ga",
-    "inputTokens": 1201,
+    "model": "deepseek-v4.1-flash",
+    "inputTokens": 344,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 153600,
-    "outputTokens": 820,
+    "cacheReadInputTokens": 102144,
+    "outputTokens": 1649,
     "contextWindow": 200000,
-    "contextTokens": 154801,
-    "percentage": 77,
+    "contextTokens": 102488,
+    "percentage": 51,
     "contextWindowIsAuthoritative": true
   }
 }

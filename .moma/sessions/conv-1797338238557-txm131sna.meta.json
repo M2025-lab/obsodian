@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797338238557-txm131sna",
+  "providerId": "claude",
+  "title": "评估项目单号聚合推送改动及图片推送逻辑",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797338238557,
+  "updatedAt": 1797407302508,
+  "lastResponseAt": 1797339572581,
+  "sessionId": "b9e1a7d6-a7c3-4449-913e-c428c6a40884",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "b9e1a7d6-a7c3-4449-913e-c428c6a40884"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 871,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 164864,
+    "outputTokens": 450,
+    "contextWindow": 200000,
+    "contextTokens": 165735,
+    "percentage": 83,
+    "contextWindowIsAuthoritative": true
+  }
+}

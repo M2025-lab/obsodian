@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797477549909-md4tjk9mw",
+  "providerId": "claude",
+  "title": "迁移 agenda 分支改动到 report-push",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797477549909,
+  "updatedAt": 1797483839178,
+  "lastResponseAt": 1797477954378,
+  "sessionId": "3c196f2f-0fff-4ce8-9a65-8714bdf30907",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "3c196f2f-0fff-4ce8-9a65-8714bdf30907"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1138,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 61952,
+    "outputTokens": 601,
+    "contextWindow": 200000,
+    "contextTokens": 63090,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

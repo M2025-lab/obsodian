@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797321474536-r8ct8a1fs",
+  "providerId": "claude",
+  "title": "根据project_order_id查询roomie消息并封装IssueListItemVO",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797321474536,
+  "updatedAt": 1797322288014,
+  "lastResponseAt": 1797321909153,
+  "sessionId": "ae8f0efb-6afd-4b3c-b10b-d1f597d8fe6d",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "ae8f0efb-6afd-4b3c-b10b-d1f597d8fe6d"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 297,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 44800,
+    "outputTokens": 620,
+    "contextWindow": 200000,
+    "contextTokens": 45097,
+    "percentage": 23,
+    "contextWindowIsAuthoritative": true
+  }
+}

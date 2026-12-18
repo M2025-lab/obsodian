@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797402027501-kcmca8ueo",
+  "providerId": "claude",
+  "title": "调整 agenda 群推送图片与 planpush.html 展示字段及板块顺序",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797402027501,
+  "updatedAt": 1797427927935,
+  "lastResponseAt": 1797427925576,
+  "sessionId": "8fbb59f4-a31c-47f9-b051-c4563755d095",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "8fbb59f4-a31c-47f9-b051-c4563755d095"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1053,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 65536,
+    "outputTokens": 481,
+    "contextWindow": 200000,
+    "contextTokens": 66589,
+    "percentage": 33
+  }
+}

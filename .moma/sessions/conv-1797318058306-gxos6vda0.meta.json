@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797318058306-gxos6vda0",
+  "providerId": "claude",
+  "title": "解释 Kafka 消息 ACK 机制",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797318058306,
+  "updatedAt": 1797320527959,
+  "lastResponseAt": 1797318069997,
+  "sessionId": "f729478b-dd56-4569-86bc-bacd8e42b23b",
+  "selectedModelId": "deepseek-v4.1-flash",
+  "lastEffectiveModel": "deepseek-v4.1-flash",
+  "providerState": {
+    "providerSessionId": "f729478b-dd56-4569-86bc-bacd8e42b23b"
+  },
+  "usage": {
+    "model": "deepseek-v4.1-flash",
+    "inputTokens": 27658,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "outputTokens": 1006,
+    "contextWindow": 200000,
+    "contextTokens": 27658,
+    "percentage": 14,
+    "contextWindowIsAuthoritative": true
+  }
+}

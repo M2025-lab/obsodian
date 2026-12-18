@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-07-19T00:00:00.000Z" agent="python-drawio-builder" version="24.0.0" type="device">
+  <diagram id="diagram-1" name="Page-1">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="800" pageHeight="810" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="2" value="第三代 · 会话化影子链（无需 @ 机器人）" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#202124;fontSize=24;fontStyle=1;align=left" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="720" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="单人会话视角 · 影子验证 · 不推群" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#757575;fontSize=16;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="40" y="56" width="720" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="4" value="" style="whiteSpace=wrap;html=1;rounded=0;shadow=0;fillColor=#1565C0;strokeColor=#1565C0;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="40" y="90" width="18" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="入口" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#546E7A;fontSize=13;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="60" y="88" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="6" value="" style="whiteSpace=wrap;html=1;rounded=0;shadow=0;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="90" width="18" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="会话/存储" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#546E7A;fontSize=13;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="180" y="88" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="8" value="" style="whiteSpace=wrap;html=1;rounded=0;shadow=0;fillColor=#7B1FA2;strokeColor=#7B1FA2;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="90" width="18" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="9" value="LLM" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#546E7A;fontSize=13;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="300" y="88" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#546E7A;strokeWidth=2;fontColor=#546E7A;fontSize=13;fontStyle=1;dashed=1;dashPattern=8 8" vertex="1" parent="1">
+          <mxGeometry x="400" y="90" width="18" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="11" value="影子隔离" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#546E7A;fontSize=13;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="420" y="88" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="" style="whiteSpace=wrap;html=1;rounded=0;shadow=0;fillColor=#C62828;strokeColor=#C62828;strokeWidth=2;fontColor=#FFFFFF;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="520" y="90" width="18" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="13" value="验证命题" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#546E7A;fontSize=13;fontStyle=0;align=left" vertex="1" parent="1">
+          <mxGeometry x="540" y="88" width="100" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="消息落库（inserted 钩子）&amp;#xa;监听所有人类消息 · 无需 @机器人" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#1565C0;strokeColor=#1565C0;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="220" y="110" width="360" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="15" value="Redis senderId → sessionId&amp;#xa;（按自然日滚动）" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="270" y="210" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="消息直发 LLM&amp;#xa;（checkpoint 滚动记忆）" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#7B1FA2;strokeColor=#7B1FA2;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="220" y="320" width="360" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="17" value="★ LLM 自主调落库 skill&amp;#xa;（服务端不解析输出）" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#7B1FA2;strokeColor=#7B1FA2;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="220" y="410" width="360" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="18" value="issue 表 upsert&amp;#xa;问题台账（source=1）" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="105" y="500" width="270" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="19" value="answer 表 upsert&amp;#xa;回复存档" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#2E7D32;strokeColor=#2E7D32;strokeWidth=2;fontColor=#FFFFFF;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="425" y="500" width="270" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="20" value="不推群 · 行级隔离&amp;#xa;（与生产链同群双跑对照）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#546E7A;strokeWidth=2;fontColor=#546E7A;fontSize=15;fontStyle=1;dashed=1;dashPattern=8 8" vertex="1" parent="1">
+          <mxGeometry x="220" y="600" width="360" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="28" value="40 秒左右 · 无需 @" style="whiteSpace=wrap;html=1;rounded=1;shadow=1;fillColor=#C62828;strokeColor=#C62828;strokeWidth=2;fontColor=#FFFFFF;fontSize=17;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="260" y="700" width="280" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="29" value="验证命题：单人会话视角，质量是否达标" style="text=;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#C62828;fontSize=17;fontStyle=1;align=center" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="720" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="14" target="15">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="15" target="16">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="16" target="17">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="17" target="18">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="17" target="19">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="18" target="20">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9E9E9E;strokeWidth=2;fontColor=#9E9E9E;fontSize=13;startArrow=none;endArrow=block;startFill=0;endFill=1" edge="1" parent="1" source="19" target="20">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,29 @@
+{
+  "id": "conv-1797337930121-3969gsua0",
+  "providerId": "claude",
+  "title": "测试问题准确率并合并同人同天调用",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797337930121,
+  "updatedAt": 1797421591106,
+  "lastResponseAt": 1797388881140,
+  "sessionId": "fc9a561f-3c03-433a-a916-de1f40b768db",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "fc9a561f-3c03-433a-a916-de1f40b768db",
+    "previousProviderSessionIds": [
+      "c7a64d08-6fbe-4108-9904-2b2c5d370096"
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2721,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 110592,
+    "outputTokens": 1180,
+    "contextWindow": 200000,
+    "contextTokens": 113313,
+    "percentage": 57,
+    "contextWindowIsAuthoritative": true
+  }
+}

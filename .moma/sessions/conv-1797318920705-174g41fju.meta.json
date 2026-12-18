@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797318920705-174g41fju",
+  "providerId": "claude",
+  "title": "创建工作记录文档辅助周报编写",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797318920705,
+  "updatedAt": 1797319923233,
+  "lastResponseAt": 1797319132106,
+  "sessionId": "5aca4935-f29c-4fc6-82aa-7bddf4050a6d",
+  "selectedModelId": "GLM-5.3-Flash",
+  "lastEffectiveModel": "GLM-5.3-Flash",
+  "providerState": {
+    "providerSessionId": "5aca4935-f29c-4fc6-82aa-7bddf4050a6d"
+  },
+  "usage": {
+    "model": "GLM-5.3-Flash",
+    "inputTokens": 329,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 40896,
+    "outputTokens": 271,
+    "contextWindow": 200000,
+    "contextTokens": 41225,
+    "percentage": 21,
+    "contextWindowIsAuthoritative": true
+  }
+}

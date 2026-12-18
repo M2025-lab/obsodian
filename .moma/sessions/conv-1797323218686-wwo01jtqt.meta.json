@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797323218686-wwo01jtqt",
+  "providerId": "claude",
+  "title": "分析 GuessSearchCacheStore 重复写入与并发问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797323218686,
+  "updatedAt": 1797324291394,
+  "lastResponseAt": 1797323323925,
+  "sessionId": "75c91f0b-5331-475a-a3a3-9b900603b62b",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "75c91f0b-5331-475a-a3a3-9b900603b62b"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 831,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 36096,
+    "outputTokens": 3146,
+    "contextWindow": 200000,
+    "contextTokens": 36927,
+    "percentage": 18,
+    "contextWindowIsAuthoritative": true
+  }
+}

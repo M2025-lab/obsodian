@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797428376821-aq2pqvpo4",
+  "providerId": "claude",
+  "title": "总结群图片推送演进历程",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797428376821,
+  "updatedAt": 1797477625156,
+  "lastResponseAt": 1797477625156,
+  "sessionId": "0e3c6d08-7659-4cbe-b5b4-4b5d189733f6",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "0e3c6d08-7659-4cbe-b5b4-4b5d189733f6"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 389,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71680,
+    "outputTokens": 278,
+    "contextWindow": 200000,
+    "contextTokens": 72069,
+    "percentage": 36,
+    "contextWindowIsAuthoritative": true
+  }
+}

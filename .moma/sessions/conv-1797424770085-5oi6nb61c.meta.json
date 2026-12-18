@@ -1,0 +1,28 @@
+{
+  "id": "conv-1797424770085-5oi6nb61c",
+  "providerId": "claude",
+  "title": "Fork: 设计考核系统调整工作日的实现方案 (#22)",
+  "createdAt": 1797424770085,
+  "updatedAt": 1797499112906,
+  "lastResponseAt": 1797499112905,
+  "sessionId": null,
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "forkSource": {
+      "sessionId": "e82dd02b-b9db-44cf-bb90-ecf22051d4db",
+      "resumeAt": "9bf1ef5e-1ca9-4485-adb8-e9d6615a986f"
+    }
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2326,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 71680,
+    "outputTokens": 683,
+    "contextWindow": 200000,
+    "contextTokens": 74006,
+    "percentage": 37,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797322411876-mguwf469g",
+  "providerId": "claude",
+  "title": "监听回复保存动作同步更新 Redis 缓存",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797322411876,
+  "updatedAt": 1797337891074,
+  "lastResponseAt": 1797324755437,
+  "sessionId": "51c9d27a-4208-4232-9341-81b4681e707a",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "51c9d27a-4208-4232-9341-81b4681e707a"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 950,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 126976,
+    "outputTokens": 222,
+    "contextWindow": 200000,
+    "contextTokens": 127926,
+    "percentage": 64,
+    "contextWindowIsAuthoritative": true
+  }
+}

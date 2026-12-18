@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797428039063-6ppx9g1bv",
+  "providerId": "claude",
+  "title": "聚合推送群图片analyze结果并删除货单列",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797428039063,
+  "updatedAt": 1797428731859,
+  "lastResponseAt": 1797428731859,
+  "sessionId": "a0e21f9e-f0a4-4539-aead-b699852654de",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "a0e21f9e-f0a4-4539-aead-b699852654de"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 963,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 114688,
+    "outputTokens": 1042,
+    "contextWindow": 200000,
+    "contextTokens": 115651,
+    "percentage": 58,
+    "contextWindowIsAuthoritative": true
+  }
+}

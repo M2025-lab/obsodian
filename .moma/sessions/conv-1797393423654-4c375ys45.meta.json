@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797393423654-4c375ys45",
+  "providerId": "claude",
+  "title": "查询2026Q4季度OKR内容",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797393423654,
+  "updatedAt": 1797495966434,
+  "lastResponseAt": 1797417783120,
+  "sessionId": "ac69f519-78a7-4363-b1c1-d1bb8d328aef",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "ac69f519-78a7-4363-b1c1-d1bb8d328aef"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 870,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 115456,
+    "outputTokens": 355,
+    "contextWindow": 200000,
+    "contextTokens": 116326,
+    "percentage": 58,
+    "contextWindowIsAuthoritative": true
+  }
+}
