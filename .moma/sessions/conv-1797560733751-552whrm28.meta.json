@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797560733751-552whrm28",
+  "providerId": "claude",
+  "title": "设计云助理与AI自动回复的跨表关联对比方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797560733751,
+  "updatedAt": 1797562395319,
+  "lastResponseAt": 1797562395319,
+  "sessionId": "ea89d3bf-9b6e-41f3-af77-7d768e4da886",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "ea89d3bf-9b6e-41f3-af77-7d768e4da886"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 453,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 153600,
+    "outputTokens": 437,
+    "contextWindow": 200000,
+    "contextTokens": 154053,
+    "percentage": 77,
+    "contextWindowIsAuthoritative": true
+  }
+}

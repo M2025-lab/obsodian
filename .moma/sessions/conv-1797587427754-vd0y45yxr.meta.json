@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797587427754-vd0y45yxr",
+  "providerId": "claude",
+  "title": "撰写本周周报并规划下周任务",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797587427754,
+  "updatedAt": 1797590658546,
+  "lastResponseAt": 1797590658546,
+  "sessionId": "a6b1c300-9e49-497f-aee7-fdf905703aa1",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "a6b1c300-9e49-497f-aee7-fdf905703aa1"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1902,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 74752,
+    "outputTokens": 232,
+    "contextWindow": 200000,
+    "contextTokens": 76654,
+    "percentage": 38,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "conv-1797679780588-7uqlx7puk",
+  "providerId": "claude",
+  "title": "重跑MsgAnalyzeReplyReplay问题识别与回复准召评测",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797679780588,
+  "updatedAt": 1797688516182,
+  "lastResponseAt": 1797688516182,
+  "sessionId": "f70cc7ee-3f35-4d96-b45d-3b1ffe35fa84",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "f70cc7ee-3f35-4d96-b45d-3b1ffe35fa84",
+    "turnFailures": [
+      {
+        "userMessageId": "123c413b-0631-4daf-b1df-1c147f36a408",
+        "assistantMessageId": "ab997101-d708-404a-82d5-04af7b37b4b5",
+        "failure": {
+          "kind": "interrupted"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

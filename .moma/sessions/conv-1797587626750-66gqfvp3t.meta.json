@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797587626750-66gqfvp3t",
+  "providerId": "claude",
+  "title": "检查本次修改是否有问题并达目的",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797587626750,
+  "updatedAt": 1797676513076,
+  "lastResponseAt": 1797590352115,
+  "sessionId": "64c10810-6e22-4191-973e-2efccfde0d3b",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "64c10810-6e22-4191-973e-2efccfde0d3b"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2919,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 63488,
+    "outputTokens": 596,
+    "contextWindow": 200000,
+    "contextTokens": 66407,
+    "percentage": 33,
+    "contextWindowIsAuthoritative": true
+  }
+}

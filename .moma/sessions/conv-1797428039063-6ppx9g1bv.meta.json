@@ -4,8 +4,8 @@
   "title": "聚合推送群图片analyze结果并删除货单列",
   "titleGenerationStatus": "success",
   "createdAt": 1797428039063,
-  "updatedAt": 1797428731859,
-  "lastResponseAt": 1797428731859,
+  "updatedAt": 1797577048963,
+  "lastResponseAt": 1797577048963,
   "sessionId": "a0e21f9e-f0a4-4539-aead-b699852654de",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -14,13 +14,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 963,
+    "inputTokens": 1398,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 114688,
-    "outputTokens": 1042,
+    "cacheReadInputTokens": 90368,
+    "outputTokens": 616,
     "contextWindow": 200000,
-    "contextTokens": 115651,
-    "percentage": 58,
+    "contextTokens": 91766,
+    "percentage": 46,
     "contextWindowIsAuthoritative": true
   }
 }

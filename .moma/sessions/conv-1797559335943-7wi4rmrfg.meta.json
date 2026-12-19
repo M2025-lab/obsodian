@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797559335943-7wi4rmrfg",
+  "providerId": "claude",
+  "title": "查找北京日历修改点方案文档位置",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797559335943,
+  "updatedAt": 1797559364250,
+  "lastResponseAt": 1797559361798,
+  "sessionId": "a5776044-d8da-4aab-8c35-0c9630b5812c",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "a5776044-d8da-4aab-8c35-0c9630b5812c"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2109,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 28672,
+    "outputTokens": 442,
+    "contextWindow": 200000,
+    "contextTokens": 30781,
+    "percentage": 15,
+    "contextWindowIsAuthoritative": true
+  }
+}

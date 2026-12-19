@@ -7,6 +7,8 @@ type: 改动实施表
 
 # 北京独立日历改造-改动实施表
 
+> 🔗 飞书：https://beike.feishu.cn/docx/ZhBqdIih5oka84xdObPcIXlznCd
+>
 > 配套 [[scm-workbench-北京独立日历-技术方案]]（论证/风险/待确认见方案）。只列：改哪、怎么改、代码。上游 artisan-construction **不在本表**（上游团队负责，接口契约见方案 §5.2）。表内代码为单行「现状 → 改为」速查，多行完整代码见方案 §5.2/§5.5/§5.7。Mode 5 连带为变体（方案 §5.7，待确认 9 定后启用）。
 
 ## 一、workbench（主方案）

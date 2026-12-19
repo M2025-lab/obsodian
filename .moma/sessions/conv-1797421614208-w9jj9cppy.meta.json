@@ -4,23 +4,33 @@
   "title": "分析2026年度述职文档写作问题",
   "titleGenerationStatus": "success",
   "createdAt": 1797421614208,
-  "updatedAt": 1797516524376,
-  "lastResponseAt": 1797516524376,
+  "updatedAt": 1797675351652,
+  "lastResponseAt": 1797675351652,
   "sessionId": "62f41085-07a2-469f-b24e-7b76521e33a0",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
   "providerState": {
-    "providerSessionId": "62f41085-07a2-469f-b24e-7b76521e33a0"
+    "providerSessionId": "62f41085-07a2-469f-b24e-7b76521e33a0",
+    "turnFailures": [
+      {
+        "userMessageId": "2ad1fd8f-8203-4e5f-b9e5-4dce4e854f97",
+        "assistantMessageId": "1fe55d10-a822-4643-92bf-55249476935c",
+        "failure": {
+          "kind": "quota",
+          "status": 405
+        }
+      }
+    ]
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 1226,
+    "inputTokens": 700,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 149504,
-    "outputTokens": 1185,
+    "cacheReadInputTokens": 54272,
+    "outputTokens": 153,
     "contextWindow": 200000,
-    "contextTokens": 150730,
-    "percentage": 75,
+    "contextTokens": 54972,
+    "percentage": 27,
     "contextWindowIsAuthoritative": true
   }
 }

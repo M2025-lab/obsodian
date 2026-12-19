@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797579878087-nkonieba1",
+  "providerId": "claude",
+  "title": "按代际版本拆分群自动回复数据",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797579878087,
+  "updatedAt": 1797580172283,
+  "lastResponseAt": 1797580172283,
+  "sessionId": "cb6ba2ed-0059-4ed2-889b-a28538c32a9b",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "cb6ba2ed-0059-4ed2-889b-a28538c32a9b"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 754,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 52224,
+    "outputTokens": 297,
+    "contextWindow": 200000,
+    "contextTokens": 52978,
+    "percentage": 26,
+    "contextWindowIsAuthoritative": true
+  }
+}

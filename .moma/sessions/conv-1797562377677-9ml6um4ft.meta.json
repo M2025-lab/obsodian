@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797562377677-9ml6um4ft",
+  "providerId": "claude",
+  "title": "总结本年度 OKR",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797562377677,
+  "updatedAt": 1797582351841,
+  "lastResponseAt": 1797582351840,
+  "sessionId": "d2250196-4f61-4dd5-b5cb-b5df33cc33fd",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "d2250196-4f61-4dd5-b5cb-b5df33cc33fd"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 4968,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 100352,
+    "outputTokens": 528,
+    "contextWindow": 200000,
+    "contextTokens": 105320,
+    "percentage": 53,
+    "contextWindowIsAuthoritative": true
+  }
+}

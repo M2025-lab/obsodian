@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797559369484-zimyyvkg8",
+  "providerId": "claude",
+  "title": "同步北京独立日历改动实施表至飞书",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797559369484,
+  "updatedAt": 1797560661353,
+  "lastResponseAt": 1797559423380,
+  "sessionId": "6def1078-1f44-4b9d-9898-d28caea0a3c6",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "6def1078-1f44-4b9d-9898-d28caea0a3c6"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1295,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 33280,
+    "outputTokens": 124,
+    "contextWindow": 200000,
+    "contextTokens": 34575,
+    "percentage": 17,
+    "contextWindowIsAuthoritative": true
+  }
+}

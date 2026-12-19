@@ -4,423 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "4c9955abab1aefa7",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "90.AI学习/llm-agent/llm-master/docs/roadmap/agent.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "agent"
-            }
-          },
-          {
-            "id": "aef6d1c6747dcee2",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "90.AI学习/helloagent/hello-agents/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          },
-          {
-            "id": "402e7fd250a4546b",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "90.AI学习/llm-agent/llm-master/docs/topics/agent.md",
-                "mode": "source",
-                "source": false
-              },
-              "pinned": true,
-              "icon": "lucide-file",
-              "title": "agent"
-            }
-          },
-          {
-            "id": "14966ea6bd22382e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考核/00.总索引（学习地图与排查入口）.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "00.总索引（学习地图与排查入口）"
-            }
-          },
-          {
-            "id": "35e01c4f2206b7c8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "20.知识沉淀/📚 agenda接入Leonis私聊推送手册.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📚 agenda接入Leonis私聊推送手册"
-            }
-          },
-          {
-            "id": "719771a548b164ec",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/starlord-推送日报聚合接口queryPushPools-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "starlord-推送日报聚合接口queryPushPools-技术方案"
-            }
-          },
-          {
-            "id": "119cbbfae3f3f3a4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/群消息问题归类汇总-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "群消息问题归类汇总-技术方案"
-            }
-          },
-          {
-            "id": "5e13ed6a2da8dc81",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/运单状态核对/运单状态核对报告-20261207.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "运单状态核对报告-20261207"
-            }
-          },
-          {
-            "id": "984bb445f444079e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R12-prompt四象限版.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R12-prompt四象限版"
-            }
-          },
-          {
-            "id": "53ada17db42dae92",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R14-prompt三元组护栏版.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R14-prompt三元组护栏版"
-            }
-          },
-          {
-            "id": "6023578111d70f0f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R15-评测简报-20261207"
-            }
-          },
-          {
-            "id": "d41b9f5d9154bcb5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R15-回答侧重跑对比-20261207.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R15-回答侧重跑对比-20261207"
-            }
-          },
-          {
-            "id": "87c88b8df84937d9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R15-评测简报-20261207"
-            }
-          },
-          {
-            "id": "aa352f0c1f383be5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R16-回答侧重跑-20261208"
-            }
-          },
-          {
-            "id": "2e90f499ec63f010",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R16-回答侧重跑-20261208.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R16-回答侧重跑-20261208"
-            }
-          },
-          {
-            "id": "e991b4bdce5358a5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/群消息会话化分析-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "群消息会话化分析-技术方案"
-            }
-          },
-          {
-            "id": "468045ae697c33aa",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/群消息会话化分析-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "群消息会话化分析-技术方案"
-            }
-          },
-          {
-            "id": "8177f151e82fe1a5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R15-评测简报-20261207"
-            }
-          },
-          {
-            "id": "88af35ee43b7c2eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/直上下文链路全量评测-R11.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "直上下文链路全量评测-R11"
-            }
-          },
-          {
-            "id": "a26b029c7f3c668b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261123-20261129.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261123-20261129"
-            }
-          },
-          {
-            "id": "8e199f8ae7cbd31d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261123-20261129.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261123-20261129"
-            }
-          },
-          {
-            "id": "5ed2bf06b8e8aad8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261130-20261206.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261130-20261206"
-            }
-          },
-          {
-            "id": "de2f91031d8c4364",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "db的问题.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "db的问题"
-            }
-          },
-          {
-            "id": "73cd5e474ad04345",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10.工作/技术方案/eden-agenda-猜你想搜缓存联动保存回复-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "eden-agenda-猜你想搜缓存联动保存回复-技术方案"
-            }
-          },
-          {
-            "id": "1ce41924c96144c1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/群消息汇总/R17-影子链评测复盘与Skill改进方案-20261215.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "R17-影子链评测复盘与Skill改进方案-20261215"
-            }
-          },
-          {
-            "id": "a94ebf0db122926d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/2026年度述职.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026年度述职"
-            }
-          },
-          {
-            "id": "8f6761407c4698dd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/2026年度述职.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026年度述职"
-            }
-          },
-          {
-            "id": "ad24d54819cc96a7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "考核/考核改日历SOP（上游改表×删缓存×刷数×验证）.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "考核改日历SOP（上游改表×删缓存×刷数×验证）"
-            }
-          },
-          {
-            "id": "1be1053970b23289",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "scm-workbench-北京独立日历-技术方案"
-            }
-          },
-          {
-            "id": "8c92e9f401f69b82",
+            "id": "6efb5b4a86f9ae1f",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -434,21 +22,35 @@
             }
           },
           {
-            "id": "f92e672a09a01a0e",
+            "id": "fcc4bfa314024b25",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "80.日报周报/2026年度述职.md",
+                "file": "00.需求/roomie/群消息汇总/回答绑定回答-技术方案-20261218.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026年度述职"
+              "title": "回答绑定回答-技术方案-20261218"
             }
           },
           {
-            "id": "7fd03537f6e7c0eb",
+            "id": "038575dbc6812d30",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/工作日志.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "工作日志"
+            }
+          },
+          {
+            "id": "03c0b5c301b9a9d3",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -462,7 +64,7 @@
             }
           },
           {
-            "id": "c9e665472e7736f1",
+            "id": "38d6ca30de6d2c1c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -476,35 +78,7 @@
             }
           },
           {
-            "id": "b68d8ab3ef2b278a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "日报推送-单号前缀品牌判定规律"
-            }
-          },
-          {
-            "id": "8ce359381052ad15",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "日报推送-单号前缀品牌判定规律"
-            }
-          },
-          {
-            "id": "a603b79fa20d713e",
+            "id": "ac59f27217e82e35",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -518,35 +92,21 @@
             }
           },
           {
-            "id": "3001fb2599fabc8e",
+            "id": "6c5ba852985a3261",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "80.日报周报/2026年度述职.md",
+                "file": "80.日报周报/周报/周报-20261214-20261220.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026年度述职"
-            }
-          },
-          {
-            "id": "b0d7e590055b2b0f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/2026年度述职.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026年度述职"
+              "title": "周报-20261214-20261220"
             }
           }
         ],
-        "currentTab": 37
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -606,26 +166,10 @@
           }
         ],
         "currentTab": 1
-      },
-      {
-        "id": "2bf8c7887e3f5adc",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "03e14e85dc1cef16",
-            "type": "leaf",
-            "state": {
-              "type": "moma-workbench",
-              "state": {},
-              "icon": "moma-logo",
-              "title": "工作台"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
-    "width": 359.94140625,
+    "width": 384.0859375,
     "collapsed": true
   },
   "right": {
@@ -758,7 +302,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 841.63671875
+    "width": 808.3203125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -778,53 +322,53 @@
   },
   "active": "99c7bf7ee25b4c37",
   "lastOpenFiles": [
+    "80.日报周报/年度重点工作总结.md",
+    "80.日报周报/2026年度述职.md",
+    "80.日报周报/周报/周报-20261214-20261220.md",
+    "_content.md",
+    "80.日报周报/季度OKR-2026Q4.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "80.日报周报/tools/append_worklog.py",
+    "80.日报周报/tools",
+    "80.日报周报/工作日志.md",
+    "00.需求/roomie/群消息汇总/回答绑定回答-技术方案-20261218.md",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare/AiYunzhuliCompare.class",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare/AiYunzhuliCompare$Row.class",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare/AiYunzhuliCompare$Message.class",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare/AiYunzhuliCompare$Issue.class",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare/AiYunzhuliCompare.java",
+    "00.需求/roomie/群消息汇总/ai-vs-yunzhuli-compare",
+    "90.AI学习/llm-agent/llm-master/docs/roadmap/agent.md",
+    "90.AI学习/helloagent/hello-agents/README.md",
+    "90.AI学习/llm-agent/llm-master/docs/topics/agent.md",
+    "2026-12-18.md",
+    "未命名.canvas",
     "10.工作/技术方案/scm-workbench-北京独立日历-改动实施表.md",
+    "考核/00.总索引（学习地图与排查入口）.md",
+    "20.知识沉淀/📚 agenda接入Leonis私聊推送手册.md",
+    "00.需求/roomie/starlord-推送日报聚合接口queryPushPools-技术方案.md",
+    "00.需求/roomie/群消息汇总/群消息问题归类汇总-技术方案.md",
+    "00.需求/roomie/运单状态核对/运单状态核对报告-20261207.md",
+    "00.需求/roomie/群消息汇总/R12-prompt四象限版.md",
+    "00.需求/roomie/群消息汇总/R14-prompt三元组护栏版.md",
+    "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
+    "00.需求/roomie/群消息汇总/R15-回答侧重跑对比-20261207.md",
     "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
     "考核/考核改日历SOP（上游改表×删缓存×刷数×验证）.md",
-    "80.日报周报/2026年度述职.md",
-    "_content.md",
     "00.需求/roomie/日报群图片推送-演进总结.md",
-    "20.知识沉淀/大厂程序员年终述职写作指南.md",
-    "_feishu_content.md",
     "fig/roomie-第三代-会话化影子链.png",
     "fig/roomie-第二代-事件驱动.png",
     "fig/roomie-第一代-时钟驱动.png",
     "文稿/drawio输出/roomie-第三代-会话化影子链.drawio",
     "文稿/drawio输出/roomie-第二代-事件驱动.drawio",
-    "文稿/drawio输出/roomie-第一代-时钟驱动.drawio",
     "lark-auth-qr.png",
-    "00.需求/roomie/日报推送-单号前缀品牌判定规律.md",
-    "80.日报周报/季度OKR-2026Q4.md",
-    "80.日报周报/2026年度自我评价.md",
-    "80.日报周报/季度OKR-2026Q4-收官版.md",
-    "00.需求/roomie/群消息汇总/R17-影子链评测复盘与Skill改进方案-20261215.md",
-    "10.工作/技术方案/eden-agenda-猜你想搜缓存联动保存回复-技术方案.md",
-    "db的问题.md",
-    "80.日报周报/工作日志.md",
-    "10.工作/技术方案/eden-agenda-日报项目经理私聊推送-技术方案.md",
-    "00.需求/roomie/群消息汇总/群消息会话化分析-技术方案.md",
-    "80.日报周报/周报/周报-20261130-20261206.md",
-    "80.日报周报/周报/周报-20261207-20261213.md",
-    "roomie/_three/PROMPT.md",
-    "roomie/_three/roomie-reply/SKILL.md",
-    "roomie/_three/roomie-route/test_router.py",
-    "roomie/_three/roomie-route/router.py",
-    "roomie/_three/roomie-route/SKILL.md",
-    "roomie/_three/roomie-issue-analyze/SKILL.md",
-    "roomie/_three/roomie-issue-analyze",
-    "roomie/_three/roomie-route",
-    "roomie/_three/roomie-reply",
-    "roomie/_three",
-    "roomie/test_router.py",
-    "roomie/roomie-issue-ledger.contract.md",
-    "roomie/roomie-reply.md",
     "fig/report2img-poc3.png",
     "fig/report2img-poc2.png",
     "fig/report2img-poc.png",
     "fig/text2img-poc.png",
     "00.需求/roomie/attachments/云助理数据流向_双库方案_修正版.svg.png",
     "00.需求/roomie/attachments/云助理数据流向_双库方案_修正版.svg",
-    "未命名.canvas",
     "未命名 1.canvas"
   ]
 }
