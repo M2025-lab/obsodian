@@ -4,8 +4,8 @@
   "title": "撰写本周周报并规划下周任务",
   "titleGenerationStatus": "success",
   "createdAt": 1797587427754,
-  "updatedAt": 1797590658546,
-  "lastResponseAt": 1797590658546,
+  "updatedAt": 1797752129030,
+  "lastResponseAt": 1797752129030,
   "sessionId": "a6b1c300-9e49-497f-aee7-fdf905703aa1",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -14,13 +14,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 1902,
+    "inputTokens": 3620,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 74752,
-    "outputTokens": 232,
+    "cacheReadInputTokens": 77824,
+    "outputTokens": 260,
     "contextWindow": 200000,
-    "contextTokens": 76654,
-    "percentage": 38,
+    "contextTokens": 81444,
+    "percentage": 41,
     "contextWindowIsAuthoritative": true
   }
 }

@@ -4,8 +4,8 @@
   "title": "重跑MsgAnalyzeReplyReplay问题识别与回复准召评测",
   "titleGenerationStatus": "success",
   "createdAt": 1797679780588,
-  "updatedAt": 1797688516182,
-  "lastResponseAt": 1797688516182,
+  "updatedAt": 1797761075052,
+  "lastResponseAt": 1797761075052,
   "sessionId": "f70cc7ee-3f35-4d96-b45d-3b1ffe35fa84",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -23,12 +23,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 0,
+    "inputTokens": 4657,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 0,
+    "cacheReadInputTokens": 61440,
+    "outputTokens": 39,
     "contextWindow": 200000,
-    "contextTokens": 0,
-    "percentage": 0,
+    "contextTokens": 66097,
+    "percentage": 33,
     "contextWindowIsAuthoritative": true
   }
 }

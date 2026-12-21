@@ -166,6 +166,22 @@
           }
         ],
         "currentTab": 1
+      },
+      {
+        "id": "22d0f4d401a5efe5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9038df0e4d3b9d82",
+            "type": "leaf",
+            "state": {
+              "type": "moma-workbench",
+              "state": {},
+              "icon": "moma-logo",
+              "title": "工作台"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
@@ -302,7 +318,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 808.3203125
+    "width": 686.89453125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -320,11 +336,14 @@
       "moma:Open Moma": false
     }
   },
-  "active": "99c7bf7ee25b4c37",
+  "active": "ac59f27217e82e35",
   "lastOpenFiles": [
-    "80.日报周报/年度重点工作总结.md",
-    "80.日报周报/2026年度述职.md",
     "80.日报周报/周报/周报-20261214-20261220.md",
+    "80.日报周报/2026年度述职.md",
+    "_feishu_push.md",
+    "_push_prep.py",
+    "00.需求/roomie/群消息汇总/R18-影子链准召评测-20261220-中间版.md",
+    "80.日报周报/年度重点工作总结.md",
     "_content.md",
     "80.日报周报/季度OKR-2026Q4.md",
     "CLAUDE.md",
@@ -355,13 +374,10 @@
     "00.需求/roomie/群消息汇总/R15-评测简报-20261207.md",
     "00.需求/roomie/群消息汇总/R15-回答侧重跑对比-20261207.md",
     "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
-    "考核/考核改日历SOP（上游改表×删缓存×刷数×验证）.md",
-    "00.需求/roomie/日报群图片推送-演进总结.md",
     "fig/roomie-第三代-会话化影子链.png",
     "fig/roomie-第二代-事件驱动.png",
     "fig/roomie-第一代-时钟驱动.png",
     "文稿/drawio输出/roomie-第三代-会话化影子链.drawio",
-    "文稿/drawio输出/roomie-第二代-事件驱动.drawio",
     "lark-auth-qr.png",
     "fig/report2img-poc3.png",
     "fig/report2img-poc2.png",

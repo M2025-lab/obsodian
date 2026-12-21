@@ -22,10 +22,6 @@
         "conversationId": "conv-1797343015096-js5ihhj8p"
       },
       {
-        "tabId": "tab-1797579806338-y85wojh",
-        "conversationId": "conv-1797579878087-nkonieba1"
-      },
-      {
         "tabId": "tab-1797579940294-nr16dtk",
         "conversationId": "conv-1797421614208-w9jj9cppy"
       },
@@ -38,6 +34,6 @@
         "conversationId": "conv-1797679780588-7uqlx7puk"
       }
     ],
-    "activeTabId": "tab-1797676514275-sg3br76"
+    "activeTabId": "tab-1797579940294-nr16dtk"
   }
 }

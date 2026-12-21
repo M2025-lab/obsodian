@@ -175,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1797688657330,
+  "lastGrayReleaseCheck": 1797819217717,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -185,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1797676514724,
+    "fetchedAt": 1797819215560,
     "fetchedPluginVersion": "0.3.36",
     "envVars": {
       "claude": {
