@@ -165,8 +165,8 @@
       "defaultConversationId": "",
       "defaultParentFolderId": "",
       "identity": "user",
-      "autoInstallAttemptedAt": "2026-12-22T08:41:34.660Z",
-      "momaCliUpdateAttemptedAt": "2026-12-22T08:41:34.660Z"
+      "autoInstallAttemptedAt": "2026-12-23T02:07:48.683Z",
+      "momaCliUpdateAttemptedAt": "2026-12-23T02:07:48.683Z"
     },
     "strictMarkdown": false
   },
@@ -175,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1797991362850,
+  "lastGrayReleaseCheck": 1797995703425,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -185,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1797991363088,
+    "fetchedAt": 1797995704676,
     "fetchedPluginVersion": "0.3.37",
     "envVars": {
       "claude": {

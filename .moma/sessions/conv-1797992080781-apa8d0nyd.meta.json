@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797992080781-apa8d0nyd",
+  "providerId": "claude",
+  "title": "定位前端项目请求所属页面",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797992080781,
+  "updatedAt": 1797995600347,
+  "lastResponseAt": 1797995600347,
+  "sessionId": "ec2dc599-662b-413a-bb58-05a957309a97",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "ec2dc599-662b-413a-bb58-05a957309a97"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 5818,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 126976,
+    "outputTokens": 1602,
+    "contextWindow": 200000,
+    "contextTokens": 132794,
+    "percentage": 66,
+    "contextWindowIsAuthoritative": true
+  }
+}
