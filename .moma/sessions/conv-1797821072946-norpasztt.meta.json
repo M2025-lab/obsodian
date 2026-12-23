@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797821072946-norpasztt",
+  "providerId": "claude",
+  "title": "修改 SessionRouter 创建会话的 senderId 为默认值",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797821072946,
+  "updatedAt": 1797839565260,
+  "lastResponseAt": 1797833917257,
+  "sessionId": "50c93827-715e-49f3-8538-66a89526b753",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "50c93827-715e-49f3-8538-66a89526b753"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1944,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 147456,
+    "outputTokens": 481,
+    "contextWindow": 200000,
+    "contextTokens": 149400,
+    "percentage": 75,
+    "contextWindowIsAuthoritative": true
+  }
+}

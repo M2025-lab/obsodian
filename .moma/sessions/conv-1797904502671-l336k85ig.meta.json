@@ -1,0 +1,25 @@
+{
+  "id": "conv-1797904502671-l336k85ig",
+  "providerId": "claude",
+  "title": "在 ODIN 平台查询 roomie 消息表数据",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797904502671,
+  "updatedAt": 1797908557574,
+  "lastResponseAt": 1797904808046,
+  "sessionId": "8495814a-b274-4967-b608-0bb8ae1f71d8",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "8495814a-b274-4967-b608-0bb8ae1f71d8"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2825,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 59904,
+    "outputTokens": 946,
+    "contextWindow": 200000,
+    "contextTokens": 62729,
+    "percentage": 31
+  }
+}

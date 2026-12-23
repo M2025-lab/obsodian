@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797924069357-qs31pomyw",
+  "providerId": "claude",
+  "title": "审查 agenda 代码修改",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797924069357,
+  "updatedAt": 1797927135241,
+  "lastResponseAt": 1797925287474,
+  "sessionId": "6e913378-4667-4b29-ae91-881618034a9c",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "6e913378-4667-4b29-ae91-881618034a9c"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1138,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 75776,
+    "outputTokens": 2693,
+    "contextWindow": 200000,
+    "contextTokens": 76914,
+    "percentage": 38,
+    "contextWindowIsAuthoritative": true
+  }
+}

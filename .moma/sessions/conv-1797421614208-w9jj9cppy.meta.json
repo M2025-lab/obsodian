@@ -4,8 +4,8 @@
   "title": "分析2026年度述职文档写作问题",
   "titleGenerationStatus": "success",
   "createdAt": 1797421614208,
-  "updatedAt": 1797764071264,
-  "lastResponseAt": 1797764071264,
+  "updatedAt": 1797904305147,
+  "lastResponseAt": 1797825528027,
   "sessionId": "62f41085-07a2-469f-b24e-7b76521e33a0",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -24,13 +24,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 1135,
+    "inputTokens": 940,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 143872,
-    "outputTokens": 284,
+    "cacheReadInputTokens": 140544,
+    "outputTokens": 158,
     "contextWindow": 200000,
-    "contextTokens": 145007,
-    "percentage": 73,
+    "contextTokens": 141484,
+    "percentage": 71,
     "contextWindowIsAuthoritative": true
   }
 }

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797913196778-pot7aupyp",
+  "providerId": "claude",
+  "title": "添加品类和类型过滤到采纳率汇总",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797913196778,
+  "updatedAt": 1797928873216,
+  "lastResponseAt": 1797913642395,
+  "sessionId": "bf8cc5b6-4344-41d6-ac42-c5244c81796b",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "bf8cc5b6-4344-41d6-ac42-c5244c81796b"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 634,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 43520,
+    "outputTokens": 162,
+    "contextWindow": 200000,
+    "contextTokens": 44154,
+    "percentage": 22,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797846975722-caukkixck",
+  "providerId": "claude",
+  "title": "拆分混合 Skill 提取查订单接口",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797846975722,
+  "updatedAt": 1797904304210,
+  "lastResponseAt": 1797903507383,
+  "sessionId": "da9c54d9-5065-42a6-a1ad-8aab936804d4",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "da9c54d9-5065-42a6-a1ad-8aab936804d4"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 891,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 155648,
+    "outputTokens": 438,
+    "contextWindow": 200000,
+    "contextTokens": 156539,
+    "percentage": 78,
+    "contextWindowIsAuthoritative": true
+  }
+}

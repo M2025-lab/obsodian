@@ -1,0 +1,26 @@
+{
+  "id": "conv-1797909161533-rf4vrjmov",
+  "providerId": "claude",
+  "title": "编写群消息回复对账采纳率SQL",
+  "titleGenerationStatus": "success",
+  "createdAt": 1797909161533,
+  "updatedAt": 1797913011053,
+  "lastResponseAt": 1797911732104,
+  "sessionId": "646e8260-7af7-4f70-b2d9-b6804a2a5b13",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "646e8260-7af7-4f70-b2d9-b6804a2a5b13"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 321,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 51200,
+    "outputTokens": 543,
+    "contextWindow": 200000,
+    "contextTokens": 51521,
+    "percentage": 26,
+    "contextWindowIsAuthoritative": true
+  }
+}

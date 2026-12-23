@@ -1,0 +1,15 @@
+{
+  "id": "conv-1797943736226-0ggrkiav9",
+  "providerId": "claude",
+  "title": "Fork: 设计司机姓名电话推送到项目经理微信方案 (#9)",
+  "createdAt": 1797943736226,
+  "updatedAt": 1797943823485,
+  "sessionId": null,
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "providerState": {
+    "forkSource": {
+      "sessionId": "6ca2f09f-c977-44f6-bd69-5e96a2712fea",
+      "resumeAt": "95b75ae2-0add-44fd-9881-09cca74fe7e3"
+    }
+  }
+}
