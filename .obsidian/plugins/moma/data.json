@@ -4,28 +4,8 @@
       {
         "tabId": "tab-1797908556097-nhs27s9",
         "conversationId": "conv-1797908561371-kvwgvlptb"
-      },
-      {
-        "tabId": "tab-1797913149866-dczzybi",
-        "conversationId": "conv-1797913196778-pot7aupyp"
-      },
-      {
-        "tabId": "tab-1797927136492-gdmhqbt",
-        "conversationId": "conv-1797927245425-g3im7hjov"
-      },
-      {
-        "tabId": "tab-1797939732349-ev4gxij",
-        "conversationId": "conv-1797939746095-ad29kk8vk"
-      },
-      {
-        "tabId": "tab-1797943824257-iad1uc1",
-        "conversationId": "conv-1797943850823-wasbl5rns"
-      },
-      {
-        "tabId": "tab-1797991577639-27lldxb",
-        "conversationId": "conv-1797992080781-apa8d0nyd"
       }
     ],
-    "activeTabId": "tab-1797991577639-27lldxb"
+    "activeTabId": "tab-1797908556097-nhs27s9"
   }
 }

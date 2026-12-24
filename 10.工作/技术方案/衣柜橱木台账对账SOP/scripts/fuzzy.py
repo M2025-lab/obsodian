@@ -7,6 +7,10 @@
   到货日期 vs 该项目全部 task14.fact（min-abs 最近）
   送货日期 vs 该项目全部 task5.fact（min-abs 最近）
 
+最新节点口径（2026-12-23 五次修订）：备货→进仓→送货 顺序推进，
+- 接口有 t5 fact（已送货）→ 只比 送货日期，不比 到货（历史节点，首批限制不再报）；
+- 接口无 t5 fact → 比 到货日期 vs t14 fact；此时若 Excel 已填送货日期 = 真差异（接口无t5）。
+
 同样受实时复核闸门约束：只对实时数据（progress-live.json）比，
 缺的项目自动补拉（覆盖了 matched 项目之外的 在库&出库 项目）。
 """
@@ -40,7 +44,8 @@ def load_zaiku_rows():
                 evs = {e["type"]: e["time"][:10] for e in r["events"]}
                 rows.append((pid, evs.get("arrival", ""), evs.get("delivery_date", "")))
     return rows
-# TODO: load_zaiku_rows
+
+
 def ensure_live(needed):
     """progress-live.json 缺的项目实时补拉，合并落盘，返回完整 live 行列表。"""
     live = json.load(open(LIVE_PATH, encoding="utf-8")) if os.path.exists(LIVE_PATH) else []
@@ -86,12 +91,21 @@ def main():
     live = ensure_live({p for p, _, _ in rows})
     p2t14, p2t5 = p2facts(live)
 
-    arr, dlv, miss = collections.Counter(), collections.Counter(), 0
+    arr, dlv, skip_arr, miss = collections.Counter(), collections.Counter(), 0, 0
     for p, arrival, delivery in rows:
         t14s, t5s = p2t14.get(p, set()), p2t5.get(p, set())
         if not t14s and not t5s:
             miss += 1
             continue
+        if t5s:
+            # 最新节点=送货：只比送货日期，到货是历史节点不再比
+            if arrival:
+                skip_arr += 1
+            if delivery:
+                d = best_diff(delivery, t5s)
+                dlv["接口无t5" if d is None else bucket(d)] += 1
+            continue
+        # 未送货：比到货 vs t14 fact；Excel 已填送货日期但接口无 t5 = 真差异
         if arrival:
             if not t14s:
                 arr["接口无t14"] += 1
@@ -99,16 +113,14 @@ def main():
                 d = best_diff(arrival, t14s)
                 arr["接口无t14" if d is None else bucket(d)] += 1
         if delivery:
-            if not t5s:
-                dlv["接口无t5"] += 1
-            else:
-                d = best_diff(delivery, t5s)
-                dlv["接口无t5" if d is None else bucket(d)] += 1
+            dlv["接口无t5"] += 1
 
     summary = {
         "zaiku_rows": len(rows),
-        "到货日期_vs_t14fact": dict(arr),
+        "口径": "最新节点：接口有t5事实只比送货，无t5事实才比到货",
+        "到货日期_vs_t14fact（仅未送货项目）": dict(arr),
         "送货日期_vs_t5fact": dict(dlv),
+        "已送货跳过到货比对": skip_arr,
         "项目在接口无任何t14t5事实": miss,
     }
     with open(os.path.join(API, "fuzzy-summary.json"), "w", encoding="utf-8") as f:

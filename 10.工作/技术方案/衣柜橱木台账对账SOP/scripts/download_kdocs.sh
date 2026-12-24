@@ -57,23 +57,25 @@ download_one() {
 
 start_edge
 
-declare -A DOCS=(
-  [衣柜到货进度]="https://www.kdocs.cn/l/clgEYiDwrGo8|www.kdocs.cn"
-  [欧派接龙送货表]="https://365.kdocs.cn/l/cjiLv5GUE4Pj|365.kdocs.cn"
-  [橱木设计师返补下单台账]="https://www.kdocs.cn/l/cbsmlzZL18Xm|www.kdocs.cn"
-  [橱木下单新台账]="https://365.kdocs.cn/l/cfxgUqaLzVfZ|365.kdocs.cn"
-)
+# 文档名 分享链接 host（macOS bash 3.2 无关联数组，用三个并列数组）
+NAMES=(衣柜到货进度 欧派接龙送货表 橱木设计师返补下单台账 橱木下单新台账)
+LINKS=(https://www.kdocs.cn/l/clgEYiDwrGo8 https://365.kdocs.cn/l/cjiLv5GUE4Pj https://www.kdocs.cn/l/cbsmlzZL18Xm https://365.kdocs.cn/l/cfxgUqaLzVfZ)
+HOSTS=(www.kdocs.cn 365.kdocs.cn www.kdocs.cn 365.kdocs.cn)
 
 if [ "$#" -gt 0 ]; then
   for name in "$@"; do
-    IFS='|' read -r link host <<<"${DOCS[$name]:-}"
-    [ -n "$link" ] || { echo "[!!] 未知文档：$name" >&2; exit 1; }
-    download_one "$name" "$link" "$host"
+    found=""
+    for i in "${!NAMES[@]}"; do
+      if [ "${NAMES[$i]}" = "$name" ]; then
+        download_one "$name" "${LINKS[$i]}" "${HOSTS[$i]}"
+        found=1
+      fi
+    done
+    [ -n "$found" ] || { echo "[!!] 未知文档：$name" >&2; exit 1; }
   done
 else
-  for name in "${!DOCS[@]}"; do
-    IFS='|' read -r link host <<<"${DOCS[$name]}"
-    download_one "$name" "$link" "$host"
+  for i in "${!NAMES[@]}"; do
+    download_one "${NAMES[$i]}" "${LINKS[$i]}" "${HOSTS[$i]}"
   done
 fi
 echo "DONE → $DATA_DIR"

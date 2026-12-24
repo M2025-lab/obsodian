@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798022314544-t9pj6llhp",
+  "providerId": "claude",
+  "title": "排查 MsgAnalyzeReplySaveService 白名单前缀误匹配问题",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798022314544,
+  "updatedAt": 1798080758405,
+  "lastResponseAt": 1798027179625,
+  "sessionId": "5a04e58d-d578-49fd-896c-314affad20b3",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "5a04e58d-d578-49fd-896c-314affad20b3"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 835,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 135680,
+    "outputTokens": 636,
+    "contextWindow": 200000,
+    "contextTokens": 136515,
+    "percentage": 68,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -4,23 +4,40 @@
   "title": "编写脚本抓取四个在线Excel并分析单号履约进展",
   "titleGenerationStatus": "success",
   "createdAt": 1797908561371,
-  "updatedAt": 1797942705909,
-  "lastResponseAt": 1797942705909,
+  "updatedAt": 1798085607198,
+  "lastResponseAt": 1798080774974,
   "sessionId": "4cec6a4b-9b24-4dd9-807c-45d6a97c3ef6",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
   "providerState": {
-    "providerSessionId": "4cec6a4b-9b24-4dd9-807c-45d6a97c3ef6"
+    "providerSessionId": "4cec6a4b-9b24-4dd9-807c-45d6a97c3ef6",
+    "turnFailures": [
+      {
+        "userMessageId": "53217b3c-ee7f-41f9-8e3e-794148cb9ed9",
+        "assistantMessageId": "023a6ae4-370a-48ee-9ac4-5b315e87f17f",
+        "failure": {
+          "kind": "authentication",
+          "status": 401
+        }
+      },
+      {
+        "userMessageId": "f2ead246-1cad-47ce-a2c2-4a72472ce3ab",
+        "assistantMessageId": "5270d6e6-7ea2-4332-9890-bf7834c21d62",
+        "failure": {
+          "kind": "authentication",
+          "status": 401
+        }
+      }
+    ]
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 7485,
+    "inputTokens": 4053,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 122880,
-    "outputTokens": 2155,
+    "cacheReadInputTokens": 88064,
+    "outputTokens": 7422,
     "contextWindow": 200000,
-    "contextTokens": 130365,
-    "percentage": 65,
-    "contextWindowIsAuthoritative": true
+    "contextTokens": 92117,
+    "percentage": 46
   }
 }

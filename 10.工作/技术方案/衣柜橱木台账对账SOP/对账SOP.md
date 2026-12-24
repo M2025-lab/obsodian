@@ -22,7 +22,7 @@ created: 2026-12-22
 | 条件 | 说明 |
 |------|------|
 | 内网 | 本机能访问 `preview-starlord.home.ke.com`（接口全量拉数 + 实时复核都需要） |
-| kdocs 登录态 | 本机 Microsoft Edge（非无头日常用的那个）已登录 `365.kdocs.cn` 与 `www.kdocs.cn`，四个文档至少可读 |
+| kdocs 登录态 | 本机 Microsoft Edge（非无头日常用的那个）已登录 `365.kdocs.cn` 与 `www.kdocs.cn`，四个文档至少可读。**注意：四个文档里只有「衣柜到货进度」被作者设置了需登录查看**（匿名导出会 403 linkClosed errno 10000），其余三个公开可匿名导出。无头 Edge 拿不到前台登录态时（cookie 解密失败/未登录），用 WPS 登录页微信扫码（https://account.wps.cn/ 扫码确认后自动跳回）或人工下载兜底；兜底用了本地旧快照的话，**结论里必须标注该台账的数据日期** |
 | Python 环境 | `python3` + `openpyxl`（`pip3 install openpyxl` 即可）；脚本用标准库网络请求，无其他依赖 |
 | macOS 工具 | `rsync`、`curl`、`sqlite3`（下载步骤用） |
 | 数据目录 | 默认 `/tmp/kdocs`（4 个 xlsx 共 ~1.4GB + 提取中间产物），可用 `KDOCS_DATA_DIR` 覆盖；**/tmp 重启即失，SOP 脚本已存 vault，数据每次重跑** |
@@ -39,7 +39,7 @@ created: 2026-12-22
 | 4. 拉接口 | `python3 scripts/api_fetch.py` | 全部唯一项目单号（~87k）打接口，200/批、3 次重试、断点续跑（`state.json`） | `out/api/progress-rows.jsonl`、`zero-hit.jsonl` |
 | 5. 比对 | `python3 scripts/compare.py` | 五表口径 + 2026-10 后项目 + 五节点时间差分桶 | `out/api/compare.json`、`compare-samples.json` |
 | 6. 实时复核 | `python3 scripts/recheck_live.py` | 匹配项目重打接口，只对实时数据再跑比对（§5 闸门） | `out/api/progress-live.json`、`live-summary.json`、`live-samples.json` |
-| 7. 模糊比对 | `python3 scripts/fuzzy.py` | 在库&出库信息（无主单号）按项目级模糊比对：到货 vs t14.fact、送货 vs t5.fact，取项目最近日期；缺数据的项目自动补拉实时 | `out/api/fuzzy-summary.json` |
+| 7. 模糊比对 | `python3 scripts/fuzzy.py` | 在库&出库信息（无主单号）按项目级模糊比对，最新节点口径：接口有 t5 fact（已送货）只比送货 vs t5.fact；无 t5 才比到货 vs t14.fact；缺数据的项目自动补拉实时 | `out/api/fuzzy-summary.json` |
 
 四份文档的分享链接与 host 写死在 `download_kdocs.sh` 的 `DOCS` 表里（`www.kdocs.cn` 与 `365.kdocs.cn` 各两个）；若台账换链接，改那里。步骤 2~7 可用 `scripts/run_reconcile.sh` 一键跑（§8）。
 
@@ -55,17 +55,21 @@ created: 2026-12-22
 
 ### 4.2 节点映射（NODES）
 
-接口 `plans` 只有三类任务节点，映射如下（最终口径）：
+接口 `plans` 只有三类任务节点，映射如下（2026-12-23 五次修订：**factTime 优先 + 最新节点闸门**）。
 
-| 比对节点 | 接口 | Excel 事件 | 备注 |
-|----------|------|-----------|------|
-| 工厂交期(计划) | task8.expected | expected_production / expected_ship | 两边交期同源，一致性最好 |
-| 进仓入库(实际) | task14.fact | arrival | **只记首批到货，后续批次不回写**（实测王禹桐/何菲单：Excel 到货 12-20/12-14，接口 t14 停在 11-29/11-26，但 t5 送货 12-20/12-18 已在）；在库&出库无主单号 → 精确对不上，只有项目级模糊比对 |
-| 预计入库(计划) | task14.expected | expected_delivery / expected_to_site | **口径错位**：Excel 无"预计入库"列，仅参考 |
-| 送货(实际) | task5.fact | delivery_date / to_site | **不含送达/签收**（接龙正单"送达"=签收口径）；接口记最新批次 |
-| 预计到工地(计划) | task5.expected | expected_to_site / expected_booking / expected_delivery | 五表里对齐率最高的可比节点（首跑 35 对 29 一致） |
+**总规则一（factTime 优先）：每个任务节点先看 `factTime`，有值以事实为准；没值才回退 `expectedTime`**（例：826100617000002995 t14 expected=12-24 / fact=12-14，取 12-14 与 Excel 12-14/15 对上；旧口径拿 12-24 会假报差 9 天）。
 
-备货口径单独两条：`progress=备货中` vs Excel stocking/stocked 事件；`task8.expected` vs Excel 备货成功（stocked）——后者已知系统性差（§6-③）。
+**总规则二（最新节点闸门）：备货→进仓→送货 顺序推进，只比最新一个已发生节点**——已送货单（t5 fact 有）只比送货，不比备货/进仓/计划列（历史节点+陈旧计划，王禹桐/何菲"到货差 18/21 天"由此不再报）；齐了（t14 fact 有）只比进仓；两者都无（备货中/已排线）才比 预计入库+预计到工地（计划 vs 计划）。所有看结果的方式都以这两条为准。
+
+| 比对节点 | 接口 | Excel 事件 | 激活条件 |
+|----------|------|-----------|----------|
+| 工厂交期 | task8.fact→expected | expected_production / expected_ship | 恒比（供应商计划，两边同源，一致性最好） |
+| 进仓入库 | task14.fact | arrival | 仅 t14 fact 有（齐了）且无 t5 fact；Excel 侧在在库&出库表（无主单号）→ 由模糊比对覆盖 |
+| 预计入库 | task14.fact→expected | expected_delivery / expected_to_site | 仅无事实在途单（备货中/已排线），计划 vs 计划 |
+| 送货 | task5.fact | delivery_date / to_site | 仅已送货单；Excel 侧在在库&出库表 → 由模糊比对覆盖；不含送达/签收（签收口径） |
+| 预计到工地 | task5.fact→expected | expected_to_site / expected_booking / expected_delivery | 仅无事实在途单；已送货单实际送货 vs 预计的差不再报（历史） |
+
+备货口径单独两条：`progress=备货中` vs Excel stocking/stocked 事件；task8 vs Excel 备货成功（stocked）**仅对无事实在途单**——已送货/已进仓单的备货时间是历史节点，不再比对。
 
 ### 4.3 匹配键（candidates_for）
 
@@ -105,7 +109,7 @@ created: 2026-12-22
 | ④ | `衣柜在库&出库信息` 53 行**无主单号字段**，与接口无关联键 → 送货/入库 0 精确可比，只能项目级模糊比对 | 表结构缺口，建议业务补主单号列 |
 | ⑤ | `橱柜返补` 唯一 8261x 行 `BWZS-21010201K01-B1`（12-21 提报）接口查不到 → 返补任务未建/未同步 | 逐条核对接口侧 |
 | ⑥ | 五表覆盖只有 54/1,863 行（2.9%）——五表只是台账的一小部分，本次口径是"五表内部对齐"不是"全量对齐" | 口径边界，别扩大解读 |
-| ⑦ | 接口 t14 到货 fact **只记首批**、后续批次不回写；Excel 在库&出库"到货日期"记最新批次 → 多批次货单两边必差（实测王禹桐：Excel 到货 12-20、接口 t14 停在 11-29，但 t5 送货 fact 12-20 已在）。送货侧相反：t5 记最新批次。模糊比对"到货 vs t14"只作参考，已送货单核对 t5 fact | 口径问题，不算数据错误 |
+| ⑦ | 接口 t14 到货 fact **只记首批**、后续批次不回写；Excel 在库&出库"到货日期"记最新批次 → 多批次货单两边必差（实测王禹桐：Excel 到货 12-20、接口 t14 停在 11-29，但 t5 送货 fact 12-20 已在）。送货侧相反：t5 记最新批次。2026-12-23 起按最新节点口径在脚本里跳过：已送货单不比到货 | 口径问题，不算数据错误 |
 
 **已排除的伪问题**（快照时间差，实时复核后消失）：接口"滞后"、模糊比对 2~4 周差异、"备货中 vs 已备货成功"7 行。
 

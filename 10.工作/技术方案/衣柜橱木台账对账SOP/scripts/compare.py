@@ -2,11 +2,13 @@
 # -*- coding: utf-8 -*-
 """五表口径比对：Excel 提取结果 vs starlord 接口进度数据（2026-10 之后项目）。
 
-口径（2026-12-22 三次修订定稿）：
+口径（2026-12-23 五次修订定稿）：
 - 项目单号内嵌日期 >= 2026-10（正则 8261[012]）；
 - Excel 只取五个表：衣柜接龙正单 / 衣柜在库&出库信息 / 反补到货时间（新） / 衣柜返补 / 橱柜返补；
 - 不关注「接口有、Excel 无」的单边漏记，只比两边都有值的时间差；
-- 接口 orderNo 有 19 位履约子单号与供应商单号（BWZS-… 等）双形态，两种都能匹配。
+- 接口 orderNo 有 19 位履约子单号与供应商单号（BWZS-… 等）双形态，两种都能匹配；
+- factTime 优先：每个任务节点先看 factTime，有值以事实为准；没值才回退 expectedTime；
+- 最新节点：备货→进仓→送货 顺序推进，只比最新一个已发生节点（已送货单不比备货/进仓/计划列）。
 
 输出（/tmp/kdocs/out/api/）：
   compare.json          汇总统计
@@ -25,18 +27,22 @@ d19 = re.compile(r"^\d{19}$")
 PROJ_202610 = re.compile(r"^8261[012]\d{13}$")
 ALLOWED_SHEETS = ("衣柜接龙正单", "衣柜在库&出库信息", "反补到货时间（新）",
                   "衣柜返补", "橱柜返补")
-# 五个比对节点 ↔ 两侧字段（最终口径，2026-12-22）：
-# 工厂交期(计划)  = task8.expected  ↔ expected_production / expected_ship
-# 进仓入库(实际)  = task14.fact     ↔ arrival
-# 预计入库(计划)  = task14.expected ↔ expected_delivery / expected_to_site（口径错位，仅参考）
-# 送货(实际)      = task5.fact      ↔ delivery_date / to_site（不含送达/签收——那是签收口径）
-# 预计到工地(计划) = task5.expected ↔ expected_to_site / expected_booking / expected_delivery
+# 五个比对节点 ↔ 两侧字段（2026-12-23 五次修订：factTime 优先 + 最新节点闸门）
+# 每个任务先看 factTime：有值以事实为准，没值才回退 expectedTime。
+# 工厂交期  = task8.fact→expected   ↔ expected_production / expected_ship（供应商计划，恒比）
+# 进仓入库  = task14.fact           ↔ arrival
+# 预计入库  = task14.fact→expected  ↔ expected_delivery / expected_to_site
+# 送货      = task5.fact            ↔ delivery_date / to_site（不含送达/签收——那是签收口径）
+# 预计到工地 = task5.fact→expected  ↔ expected_to_site / expected_booking / expected_delivery
+# 最新节点激活（compare_rows 内）：
+#   已送货(t5 fact 有) → 只比 送货；齐了(t14 fact 有) → 只比 进仓入库；
+#   两者都无（备货中/已排线）→ 比 预计入库 + 预计到工地。
 NODES = [
-    ("工厂交期(计划)", 8, "expected", ["expected_production", "expected_ship"]),
-    ("进仓入库(实际)", 14, "fact", ["arrival"]),
-    ("预计入库(计划)", 14, "expected", ["expected_delivery", "expected_to_site"]),
-    ("送货(实际)", 5, "fact", ["delivery_date", "to_site"]),
-    ("预计到工地(计划)", 5, "expected", ["expected_to_site", "expected_booking", "expected_delivery"]),
+    ("工厂交期", 8, "fact-first", ["expected_production", "expected_ship"]),
+    ("进仓入库", 14, "fact", ["arrival"]),
+    ("预计入库", 14, "fact-first", ["expected_delivery", "expected_to_site"]),
+    ("送货", 5, "fact", ["delivery_date", "to_site"]),
+    ("预计到工地", 5, "fact-first", ["expected_to_site", "expected_booking", "expected_delivery"]),
 ]
 STOCK_EVENTS = {"stocking", "stocked"}
 
@@ -126,13 +132,34 @@ def compare_rows(rows, sub2recs, proj2recs):
         for rec in recs:
             for t, d in rec["events"]:
                 evs[t].add(d)
-        plan_map = {}
+        plan_map = {}  # taskType -> {"expected": ..., "fact": ...}
         for t, e, f in row["plans"]:
-            plan_map[(t, "expected")] = e
-            plan_map[(t, "fact")] = f
+            m = plan_map.setdefault(t, {"expected": "", "fact": ""})
+            if e:
+                m["expected"] = e
+            if f:
+                m["fact"] = f
+
+        # 最新节点闸门（2026-12-23 五次修订）：备货→进仓→送货 顺序推进，
+        # 只比最新一个已发生节点；已送货单不比备货/进仓/计划列（历史节点+陈旧计划）。
+        t5f = plan_map.get(5, {}).get("fact", "")
+        t14f = plan_map.get(14, {}).get("fact", "")
+        if t5f:
+            active = {"送货"}
+        elif t14f:
+            active = {"进仓入库"}
+        else:
+            active = {"预计入库", "预计到工地"}
 
         for name, tt, kind, evtypes in NODES:
-            api_d = plan_map.get((tt, kind), "")
+            if name != "工厂交期" and name not in active:
+                continue
+            pm = plan_map.get(tt, {"expected": "", "fact": ""})
+            if kind == "fact":
+                api_d, api_src = pm["fact"], "fact"
+            else:  # fact-first：先看 factTime，没值才回退 expectedTime
+                api_d = pm["fact"] or pm["expected"]
+                api_src = "fact" if pm["fact"] else "expected"
             ev_dates = set()
             for et in evtypes:
                 ev_dates |= evs.get(et, set())
@@ -152,7 +179,8 @@ def compare_rows(rows, sub2recs, proj2recs):
                 node_buckets[name][bucket] += 1
                 if best != 0:
                     add_sample(name + ".差异", row,
-                               {"api_time": api_d, "excel_dates": sorted(ev_dates),
+                               {"api_time": api_d, "api_src": api_src,
+                                "excel_dates": sorted(ev_dates),
                                 "best": best, "sheets": [x["sheet"] for x in recs]})
             # 单边：只采样「Excel 有、接口无」；「接口有、Excel 无」不关注
             elif ev_dates:
@@ -169,18 +197,22 @@ def compare_rows(rows, sub2recs, proj2recs):
                 stocking_checks["接口备货中_Excel备货中(一致)"] += 1
             else:
                 stocking_checks["接口备货中_Excel无备货事件"] += 1
-        t8 = plan_map.get((8, "expected"), "")
-        if t8 and evs.get("stocked"):
-            diffs = [x for x in (days(t8, d) for d in evs["stocked"]) if x is not None]
-            if diffs:
-                best = min(diffs, key=abs)
-                bucket = ("完全一致" if best == 0 else "差1天" if abs(best) == 1
-                          else "差2-3天" if abs(best) <= 3 else "差4-7天" if abs(best) <= 7
-                          else "差>7天")
-                stocked_vs_plan[bucket] += 1
-                if abs(best) > 3:
-                    add_sample("备货成功vs工厂交期差异", row,
-                               {"t8": t8, "stocked": sorted(evs["stocked"]), "best": best})
+        # 备货成功vs交期：只对「尚无任何事实」的在途单（备货中/已排线）算；
+        # 已送货/已进仓单的备货时间是历史节点，按最新节点口径不再比对。
+        if not t5f and not t14f:
+            t8m = plan_map.get(8, {"expected": "", "fact": ""})
+            t8 = t8m["fact"] or t8m["expected"]  # 同样 factTime 优先
+            if t8 and evs.get("stocked"):
+                diffs = [x for x in (days(t8, d) for d in evs["stocked"]) if x is not None]
+                if diffs:
+                    best = min(diffs, key=abs)
+                    bucket = ("完全一致" if best == 0 else "差1天" if abs(best) == 1
+                              else "差2-3天" if abs(best) <= 3 else "差4-7天" if abs(best) <= 7
+                              else "差>7天")
+                    stocked_vs_plan[bucket] += 1
+                    if abs(best) > 3:
+                        add_sample("备货成功vs工厂交期差异", row,
+                                   {"t8": t8, "stocked": sorted(evs["stocked"]), "best": best})
 
     summary = {
         "rows_in": len(rows),

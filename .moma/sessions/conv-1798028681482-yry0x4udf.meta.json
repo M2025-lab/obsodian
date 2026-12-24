@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798028681482-yry0x4udf",
+  "providerId": "claude",
+  "title": "编写群消息与回复关联查询 SQL",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798028681482,
+  "updatedAt": 1798080758405,
+  "lastResponseAt": 1798032656872,
+  "sessionId": "848a2112-1d8b-4ce1-9eac-119cbc2fe29e",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "848a2112-1d8b-4ce1-9eac-119cbc2fe29e"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1959,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 33280,
+    "outputTokens": 1948,
+    "contextWindow": 200000,
+    "contextTokens": 35239,
+    "percentage": 18,
+    "contextWindowIsAuthoritative": true
+  }
+}

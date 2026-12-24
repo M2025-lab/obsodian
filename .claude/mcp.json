@@ -6,10 +6,9 @@
       "headers": {
         "X-Platform": "macOS 25.2.0",
         "X-Plugin-Version": "0.3.37",
-        "X-OB-Version": "1.15.1",
+        "X-OB-Version": "1.16.2",
         "X-Plugin-Env": "prod",
-        "Authorization": "Bearer sk-b5ded371a0f864330707582d73b49d14",
-        "X-Plugin-Auth": "Bearer obat-vQ40_zhKnA3q2gbEPJ-xWA"
+        "Authorization": "Bearer sk-b5ded371a0f864330707582d73b49d14"
       }
     }
   },

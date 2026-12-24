@@ -423,8 +423,8 @@ def merge():
 
 # 首轮因 kdocs 非标准 XML（dataValidation id=）解析失败的 sheet，用净化副本补跑
 FIX_LIST = [
-    ("橱木设计师返补下单台账.xlsx", ["工作表11", "工作表17"]),
-    ("橱木下单新台账.xlsx", ["京东-定制盘单表1111", "橱衣柜下单异常填报12.15日更新）"]),
+    ("橱木设计师返补下单台账.xlsx", ["工作表11", "工作表17", "衣柜返补", "橱柜返补"]),
+    ("橱木下单新台账.xlsx", ["京东-定制盘单表1111", "橱衣柜下单异常填报12.23日更新）"]),
 ]
 
 
@@ -442,9 +442,23 @@ def fix():
         wb = openpyxl.load_workbook(san, read_only=True, data_only=True)
         stem = fname[:-5]
         rec_path = os.path.join(OUT_DIR, "records-%s.jsonl" % stem)
+        # 主跑时部分 sheet 是「行已写出、尾部 dataValidation 才报错」，records 里已有 → 跳过避免重复追加
+        seen_sheets = set()
+        try:
+            with open(rec_path, encoding="utf-8") as f0:
+                for line in f0:
+                    try:
+                        seen_sheets.add(json.loads(line)["sheet"])
+                    except Exception:
+                        pass
+        except FileNotFoundError:
+            pass
         try:
             with open(rec_path, "a", encoding="utf-8") as rec_out:
                 for sheetname in sheets:
+                    if sheetname in seen_sheets:
+                        print("   [fix] %s: 已有提取记录，跳过" % sheetname, flush=True)
+                        continue
                     if sheetname not in wb.sheetnames:
                         print("   [!!] %s 不存在" % sheetname, file=sys.stderr, flush=True)
                         continue

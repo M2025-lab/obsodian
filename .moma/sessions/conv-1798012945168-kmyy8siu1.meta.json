@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798012945168-kmyy8siu1",
+  "providerId": "claude",
+  "title": "编写数仓SQL查询任务派发60节点数据",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798012945168,
+  "updatedAt": 1798080758405,
+  "lastResponseAt": 1798014355891,
+  "sessionId": "20767929-189d-4edb-8114-87145ca8362f",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "20767929-189d-4edb-8114-87145ca8362f"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1367,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 112640,
+    "outputTokens": 352,
+    "contextWindow": 200000,
+    "contextTokens": 114007,
+    "percentage": 57,
+    "contextWindowIsAuthoritative": true
+  }
+}

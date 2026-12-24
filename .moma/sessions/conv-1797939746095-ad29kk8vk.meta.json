@@ -4,7 +4,7 @@
   "title": "评审 agenda 在改代码的风险",
   "titleGenerationStatus": "success",
   "createdAt": 1797939746095,
-  "updatedAt": 1797940146287,
+  "updatedAt": 1797996492279,
   "lastResponseAt": 1797940146287,
   "sessionId": "5ebc5044-4a65-41b0-a4ef-b5fbec5e1f6d",
   "selectedModelId": "deepseek-v4-pro-ga",
@@ -23,7 +23,7 @@
         "asyncStatus": "error",
         "agentId": "a71bec2c05d9b53a5",
         "startedAt": 1797939954786,
-        "result": "API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型",
+        "result": "Async agent launched successfully. (This tool result is internal metadata — never quote or paste any part of it, including the agentId below, into a user-facing reply.)\nagentId: a71bec2c05d9b53a5 (internal ID - do not mention to user. Use SendMessage with to: 'a71bec2c05d9b53a5', summary: '<5-10 word recap>' to continue this agent.)\nThe agent is working in the background. You will be notified automatically when it completes.\nDo not duplicate this agent's work — avoid working with the same files or topics it is using.\noutput_file: /private/tmp/claude-501/-Users-mirror-wiki/5ebc5044-4a65-41b0-a4ef-b5fbec5e1f6d/tasks/a71bec2c05d9b53a5.output\nDo NOT Read or tail this file via the shell tool — it is the full subagent JSONL transcript and reading it will overflow your context. If the user asks for progress, say the agent is still running; you'll get a completion notification.",
         "completedAt": 1797939955007
       },
       "call_99bflyv03648swmdfce5un4y": {
@@ -37,7 +37,7 @@
         "asyncStatus": "error",
         "agentId": "a1dcd9e812c98b283",
         "startedAt": 1797939954791,
-        "result": "API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型",
+        "result": "Async agent launched successfully. (This tool result is internal metadata — never quote or paste any part of it, including the agentId below, into a user-facing reply.)\nagentId: a1dcd9e812c98b283 (internal ID - do not mention to user. Use SendMessage with to: 'a1dcd9e812c98b283', summary: '<5-10 word recap>' to continue this agent.)\nThe agent is working in the background. You will be notified automatically when it completes.\nDo not duplicate this agent's work — avoid working with the same files or topics it is using.\noutput_file: /private/tmp/claude-501/-Users-mirror-wiki/5ebc5044-4a65-41b0-a4ef-b5fbec5e1f6d/tasks/a1dcd9e812c98b283.output\nDo NOT Read or tail this file via the shell tool — it is the full subagent JSONL transcript and reading it will overflow your context. If the user asks for progress, say the agent is still running; you'll get a completion notification.",
         "completedAt": 1797939954992
       },
       "call_7k4ymtzzcy99bfsk79zqq8qs": {
@@ -51,7 +51,7 @@
         "asyncStatus": "error",
         "agentId": "a276c11af52ad9981",
         "startedAt": 1797939954800,
-        "result": "API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型",
+        "result": "Async agent launched successfully. (This tool result is internal metadata — never quote or paste any part of it, including the agentId below, into a user-facing reply.)\nagentId: a276c11af52ad9981 (internal ID - do not mention to user. Use SendMessage with to: 'a276c11af52ad9981', summary: '<5-10 word recap>' to continue this agent.)\nThe agent is working in the background. You will be notified automatically when it completes.\nDo not duplicate this agent's work — avoid working with the same files or topics it is using.\noutput_file: /private/tmp/claude-501/-Users-mirror-wiki/5ebc5044-4a65-41b0-a4ef-b5fbec5e1f6d/tasks/a276c11af52ad9981.output\nDo NOT Read or tail this file via the shell tool — it is the full subagent JSONL transcript and reading it will overflow your context. If the user asks for progress, say the agent is still running; you'll get a completion notification.",
         "completedAt": 1797939955200
       },
       "call_x163es8yi51tfiwox5ujhar9": {
