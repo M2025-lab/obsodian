@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798196450685-s5dgfbg6u",
+  "providerId": "claude",
+  "title": "排查 queryNotifyTaskAutoFill 失效不过滤可通知的原因",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798196450685,
+  "updatedAt": 1798197967015,
+  "lastResponseAt": 1798197967015,
+  "sessionId": "1e029d05-421f-4693-b3e3-aad5466a07b9",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "1e029d05-421f-4693-b3e3-aad5466a07b9"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 2538,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 77824,
+    "outputTokens": 3170,
+    "contextWindow": 200000,
+    "contextTokens": 80362,
+    "percentage": 40,
+    "contextWindowIsAuthoritative": true
+  }
+}

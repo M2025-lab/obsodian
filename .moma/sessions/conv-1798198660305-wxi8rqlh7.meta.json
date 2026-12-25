@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798198660305-wxi8rqlh7",
+  "providerId": "claude",
+  "title": "评审 starlord 本次代码改动影响",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798198660305,
+  "updatedAt": 1798198823372,
+  "lastResponseAt": 1798198823372,
+  "sessionId": "ee522195-d629-45f6-8451-be51a01a3a97",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "ee522195-d629-45f6-8451-be51a01a3a97"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 3855,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 47104,
+    "outputTokens": 185,
+    "contextWindow": 200000,
+    "contextTokens": 50959,
+    "percentage": 25,
+    "contextWindowIsAuthoritative": true
+  }
+}

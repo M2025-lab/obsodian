@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798185733603-di9lde76z",
+  "providerId": "claude",
+  "title": "分析Excel对比云助理与AI推荐回复",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798185733603,
+  "updatedAt": 1798188551307,
+  "lastResponseAt": 1798188551307,
+  "sessionId": "7c4cfd65-ccdf-4e4f-b430-6268cf868599",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "7c4cfd65-ccdf-4e4f-b430-6268cf868599"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 3676,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 63488,
+    "outputTokens": 295,
+    "contextWindow": 200000,
+    "contextTokens": 67164,
+    "percentage": 34,
+    "contextWindowIsAuthoritative": true
+  }
+}

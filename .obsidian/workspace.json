@@ -95,6 +95,40 @@
             }
           },
           {
+            "id": "19e87753044ac3ff",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/对账功能/xlsx-compare/同问题-云助理vsAI推荐-对比-20261225.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "同问题-云助理vsAI推荐-对比-20261225"
+            }
+          },
+          {
+            "id": "91ee05248e14680d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/对账功能/群消息回复对账.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "群消息回复对账"
+            }
+          },
+          {
             "id": "20712dc24651c9f2",
             "type": "leaf",
             "state": {
@@ -163,7 +197,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -387,7 +421,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 944.0390625
+    "width": 859.484375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -405,26 +439,28 @@
       "moma:Open Moma": false
     }
   },
-  "active": "ac59f27217e82e35",
+  "active": "42369a3bc4103c75",
   "lastOpenFiles": [
+    "00.需求/roomie/对账功能/xlsx-compare/同问题-云助理vsAI推荐-对比-20261225.md",
+    "00.需求/roomie/对账功能/群消息回复对账.md",
+    "00.需求/roomie/对账功能/xlsx-compare/同问题对比-结构化-20261225.tsv",
+    "00.需求/roomie/对账功能/xlsx-compare/export_tsv.py",
+    "00.需求/roomie/对账功能/xlsx-compare/compare_v2.py",
+    "00.需求/roomie/对账功能/xlsx-compare/compare.py",
+    "00.需求/roomie/对账功能/xlsx-compare/groupmsg.tsv",
+    "00.需求/roomie/对账功能/xlsx-compare/answer.tsv",
+    "00.需求/roomie/对账功能/xlsx-compare/xlsx2tsv.py",
+    "00.需求/roomie/对账功能/xlsx-compare/issue.tsv",
+    "00.需求/roomie/对账功能/xlsx-compare",
     "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md",
     "80.日报周报/周报/周报-20261214-20261220.md",
     "00.需求/数据统计/送货任务60节点数据SQL.md",
     "10.工作/自助查询数据/ai_reply_eval/HANDOFF.md",
     "10.工作/自助查询数据/ai_reply_eval/rerun26.py",
-    "10.工作/自助查询数据/ai_reply_eval/baseline_4type.py",
-    "10.工作/技术方案/衣柜橱木台账对账SOP/scripts/compare_plan_api.py",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222.md",
-    "10.工作/自助查询数据/roomie_问题识别错配清单_20261222.json",
-    "10.工作/自助查询数据/roomie_问题识别错配清单_20261222_类型.csv",
-    "10.工作/自助查询数据/roomie_问题识别错配清单_20261222_品类.csv",
     "未命名 2.md",
     "10.工作/自助查询数据/ai_reply_eval/README.md",
-    "10.工作/自助查询数据/ai_reply_eval/run.py",
-    "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.json",
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.md",
-    "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.csv",
-    "10.工作/自助查询数据/ai_reply_eval/run_20261222/verdicts.json",
     "10.工作/自助查询数据/roomie_AI推荐回复准确率评估_20261222.md",
     "10.工作/自助查询数据/roomie_AI推荐回复_20261222.md",
     "10.工作/自助查询数据/roomie群聊记录_20261222.md",
@@ -432,7 +468,6 @@
     "fig/qr_login.png",
     "claude/tmp/qr_login.png.md",
     "10.工作/技术方案/衣柜橱木台账对账SOP/对账SOP.md",
-    "00.需求/roomie/对账功能/群消息回复对账.md",
     "10.工作/技术方案/衣柜橱木四台账-单号与货单进展归类方案.md",
     "fig/kdocs登录二维码.png",
     "80.日报周报/2026年度述职.md",
@@ -443,8 +478,6 @@
     "80.日报周报/季度OKR-2026Q4.md",
     "CLAUDE.md",
     "AGENTS.md",
-    "80.日报周报/工作日志.md",
-    "00.需求/roomie/群消息汇总/回答绑定回答-技术方案-20261218.md",
     "未命名.canvas",
     "fig/roomie-第三代-会话化影子链.png",
     "fig/roomie-第二代-事件驱动.png",

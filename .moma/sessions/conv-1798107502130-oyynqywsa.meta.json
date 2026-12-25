@@ -4,8 +4,8 @@
   "title": "云助理 Skill 交接与端到端复测",
   "titleGenerationStatus": "success",
   "createdAt": 1798107502130,
-  "updatedAt": 1798179651983,
-  "lastResponseAt": 1798179651983,
+  "updatedAt": 1798192655841,
+  "lastResponseAt": 1798192655841,
   "sessionId": "1ef18dd2-814f-4844-be06-240084181a59",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -39,13 +39,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 1839,
+    "inputTokens": 1488,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 102400,
-    "outputTokens": 773,
+    "cacheReadInputTokens": 160512,
+    "outputTokens": 65,
     "contextWindow": 200000,
-    "contextTokens": 104239,
-    "percentage": 52,
+    "contextTokens": 162000,
+    "percentage": 81,
     "contextWindowIsAuthoritative": true
   }
 }
