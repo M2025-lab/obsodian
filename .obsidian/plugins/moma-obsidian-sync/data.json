@@ -1,5 +1,5 @@
 {
-  "onesToken": "",
+  "onesToken": "sk-b5ded371a0f864330707582d73b49d14",
   "remoteSync": {
     "s3": {
       "s3Endpoint": "https://next.ke.com/ob/api/s3",

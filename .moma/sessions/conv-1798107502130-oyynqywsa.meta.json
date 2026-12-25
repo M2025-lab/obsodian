@@ -1,0 +1,36 @@
+{
+  "id": "conv-1798107502130-oyynqywsa",
+  "providerId": "claude",
+  "title": "云助理 Skill 交接与端到端复测",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798107502130,
+  "updatedAt": 1798118531254,
+  "lastResponseAt": 1798118531254,
+  "sessionId": "1ef18dd2-814f-4844-be06-240084181a59",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "1ef18dd2-814f-4844-be06-240084181a59",
+    "turnFailures": [
+      {
+        "userMessageId": "99fbb3ae-e3ff-4683-9de9-76b812d74d4e",
+        "assistantMessageId": "ff6ba44c-50ab-4558-98c1-32a6001b38f1",
+        "failure": {
+          "kind": "quota",
+          "status": 405
+        }
+      }
+    ]
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 307,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 61440,
+    "outputTokens": 1450,
+    "contextWindow": 200000,
+    "contextTokens": 61747,
+    "percentage": 31,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -355,7 +355,19 @@
             }
           },
           {
-            "id": "6f79ae8b6a82daf8",
+            "id": "2e5610fe5c92783e",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "00.需求/数据统计/送货任务60节点数据SQL.md"
+              },
+              "icon": "lucide-info",
+              "title": "笔记属性"
+            }
+          },
+          {
+            "id": "42369a3bc4103c75",
             "type": "leaf",
             "state": {
               "type": "moma-view",
@@ -363,21 +375,9 @@
               "icon": "moma-logo",
               "title": "Moma"
             }
-          },
-          {
-            "id": "2e5610fe5c92783e",
-            "type": "leaf",
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md"
-              },
-              "icon": "lucide-info",
-              "title": "笔记属性"
-            }
           }
         ],
-        "currentTab": 8
+        "currentTab": 9
       }
     ],
     "direction": "horizontal",
@@ -399,8 +399,12 @@
       "moma:Open Moma": false
     }
   },
-  "active": "6f79ae8b6a82daf8",
+  "active": "ec0a9b7d196acb46",
   "lastOpenFiles": [
+    "10.工作/自助查询数据/ai_reply_eval/HANDOFF.md",
+    "10.工作/自助查询数据/ai_reply_eval/rerun26.py",
+    "10.工作/自助查询数据/ai_reply_eval/baseline_4type.py",
+    "10.工作/技术方案/衣柜橱木台账对账SOP/scripts/compare_plan_api.py",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222.md",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222.json",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222_类型.csv",
@@ -414,9 +418,6 @@
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.md",
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.csv",
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/verdicts.json",
-    "10.工作/自助查询数据/ai_reply_eval/summarize.py",
-    "10.工作/自助查询数据/ai_reply_eval/run_20261222/candidates.json",
-    "10.工作/自助查询数据/ai_reply_eval/run_20261222/issue_answer.json",
     "10.工作/自助查询数据/roomie_AI推荐回复准确率评估_20261222.md",
     "10.工作/自助查询数据/roomie_AI推荐回复_20261222.md",
     "80.日报周报/周报/周报-20261214-20261220.md",
@@ -438,7 +439,6 @@
     "AGENTS.md",
     "80.日报周报/工作日志.md",
     "00.需求/roomie/群消息汇总/回答绑定回答-技术方案-20261218.md",
-    "90.AI学习/llm-agent/llm-master/docs/roadmap/agent.md",
     "未命名.canvas",
     "fig/roomie-第三代-会话化影子链.png",
     "fig/roomie-第二代-事件驱动.png",

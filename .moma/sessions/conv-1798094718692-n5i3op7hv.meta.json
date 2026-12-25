@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798094718692-n5i3op7hv",
+  "providerId": "claude",
+  "title": "追踪物料进度接口数据来源",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798094718692,
+  "updatedAt": 1798113897273,
+  "lastResponseAt": 1798107594985,
+  "sessionId": "c0e62a19-0efc-41cb-9dd1-3b8cf649a33f",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "c0e62a19-0efc-41cb-9dd1-3b8cf649a33f"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1345,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 160000,
+    "outputTokens": 2436,
+    "contextWindow": 200000,
+    "contextTokens": 161345,
+    "percentage": 81,
+    "contextWindowIsAuthoritative": true
+  }
+}

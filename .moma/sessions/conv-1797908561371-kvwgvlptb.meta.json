@@ -4,8 +4,8 @@
   "title": "编写脚本抓取四个在线Excel并分析单号履约进展",
   "titleGenerationStatus": "success",
   "createdAt": 1797908561371,
-  "updatedAt": 1798085607198,
-  "lastResponseAt": 1798080774974,
+  "updatedAt": 1798116448507,
+  "lastResponseAt": 1798086675214,
   "sessionId": "4cec6a4b-9b24-4dd9-807c-45d6a97c3ef6",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -32,12 +32,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 4053,
+    "inputTokens": 2680,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 88064,
-    "outputTokens": 7422,
+    "cacheReadInputTokens": 145408,
+    "outputTokens": 1472,
     "contextWindow": 200000,
-    "contextTokens": 92117,
-    "percentage": 46
+    "contextTokens": 148088,
+    "percentage": 74,
+    "contextWindowIsAuthoritative": true
   }
 }

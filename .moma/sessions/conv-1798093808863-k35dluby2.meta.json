@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798093808863-k35dluby2",
+  "providerId": "claude",
+  "title": "撤销 agenda 分支刚完成的合并",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798093808863,
+  "updatedAt": 1798115874423,
+  "lastResponseAt": 1798094090343,
+  "sessionId": "b5b473b5-ec63-47fc-80de-7a9cd33e02f4",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "b5b473b5-ec63-47fc-80de-7a9cd33e02f4"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1497,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 53760,
+    "outputTokens": 663,
+    "contextWindow": 200000,
+    "contextTokens": 55257,
+    "percentage": 28,
+    "contextWindowIsAuthoritative": true
+  }
+}
