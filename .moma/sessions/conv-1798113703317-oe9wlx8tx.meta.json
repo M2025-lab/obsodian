@@ -4,7 +4,7 @@
   "title": "排查 LedgerParse 日报 NPE 异常",
   "titleGenerationStatus": "success",
   "createdAt": 1798113703317,
-  "updatedAt": 1798116448508,
+  "updatedAt": 1798167264308,
   "lastResponseAt": 1798115263353,
   "sessionId": "c9a2a526-59e8-481e-9013-e77256f2c6c6",
   "selectedModelId": "deepseek-v4-pro-ga",
@@ -13,6 +13,7 @@
     "providerSessionId": "c9a2a526-59e8-481e-9013-e77256f2c6c6",
     "turnFailures": [
       {
+        "userMessageId": "8d21d4fd-a4f1-405e-b908-201ccb0395fc",
         "assistantMessageId": "26dcaeae-1b98-492f-a34f-7523ceb60dbb",
         "failure": {
           "kind": "authentication",

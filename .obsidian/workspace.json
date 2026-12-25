@@ -85,7 +85,10 @@
               "state": {
                 "file": "00.需求/roomie/对账功能/群消息回复对账.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "群消息回复对账"
@@ -116,7 +119,10 @@
               "state": {
                 "file": "80.日报周报/周报/周报-20261214-20261220.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "周报-20261214-20261220"
@@ -157,7 +163,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -381,7 +387,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 809.3359375
+    "width": 944.0390625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -399,8 +405,11 @@
       "moma:Open Moma": false
     }
   },
-  "active": "ec0a9b7d196acb46",
+  "active": "ac59f27217e82e35",
   "lastOpenFiles": [
+    "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md",
+    "80.日报周报/周报/周报-20261214-20261220.md",
+    "00.需求/数据统计/送货任务60节点数据SQL.md",
     "10.工作/自助查询数据/ai_reply_eval/HANDOFF.md",
     "10.工作/自助查询数据/ai_reply_eval/rerun26.py",
     "10.工作/自助查询数据/ai_reply_eval/baseline_4type.py",
@@ -410,8 +419,6 @@
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222_类型.csv",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222_品类.csv",
     "未命名 2.md",
-    "00.需求/数据统计/送货任务60节点数据SQL.md",
-    "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md",
     "10.工作/自助查询数据/ai_reply_eval/README.md",
     "10.工作/自助查询数据/ai_reply_eval/run.py",
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/report.json",
@@ -420,7 +427,6 @@
     "10.工作/自助查询数据/ai_reply_eval/run_20261222/verdicts.json",
     "10.工作/自助查询数据/roomie_AI推荐回复准确率评估_20261222.md",
     "10.工作/自助查询数据/roomie_AI推荐回复_20261222.md",
-    "80.日报周报/周报/周报-20261214-20261220.md",
     "10.工作/自助查询数据/roomie群聊记录_20261222.md",
     "未命名 1.md",
     "fig/qr_login.png",

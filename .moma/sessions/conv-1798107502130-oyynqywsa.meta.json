@@ -4,8 +4,8 @@
   "title": "云助理 Skill 交接与端到端复测",
   "titleGenerationStatus": "success",
   "createdAt": 1798107502130,
-  "updatedAt": 1798118531254,
-  "lastResponseAt": 1798118531254,
+  "updatedAt": 1798179651983,
+  "lastResponseAt": 1798179651983,
   "sessionId": "1ef18dd2-814f-4844-be06-240084181a59",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -13,24 +13,39 @@
     "providerSessionId": "1ef18dd2-814f-4844-be06-240084181a59",
     "turnFailures": [
       {
-        "userMessageId": "99fbb3ae-e3ff-4683-9de9-76b812d74d4e",
         "assistantMessageId": "ff6ba44c-50ab-4558-98c1-32a6001b38f1",
         "failure": {
           "kind": "quota",
           "status": 405
+        }
+      },
+      {
+        "userMessageId": "82f097c2-1a21-415c-bc2a-6389818e88a8",
+        "assistantMessageId": "4ca80c93-d339-462f-95bb-36127249b213",
+        "failure": {
+          "kind": "authentication",
+          "status": 401
+        }
+      },
+      {
+        "userMessageId": "c86969e8-a985-4a24-9ce2-5264444ef111",
+        "assistantMessageId": "7d691d07-a278-4a39-95cf-2d6b0dc30e39",
+        "failure": {
+          "kind": "authentication",
+          "status": 401
         }
       }
     ]
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 307,
+    "inputTokens": 1839,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 61440,
-    "outputTokens": 1450,
+    "cacheReadInputTokens": 102400,
+    "outputTokens": 773,
     "contextWindow": 200000,
-    "contextTokens": 61747,
-    "percentage": 31,
+    "contextTokens": 104239,
+    "percentage": 52,
     "contextWindowIsAuthoritative": true
   }
 }

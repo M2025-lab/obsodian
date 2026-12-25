@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798166539719-up2004x0b",
+  "providerId": "claude",
+  "title": "编写 roomie 对账 Hive SQL 清洗匹配",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798166539719,
+  "updatedAt": 1798170804422,
+  "lastResponseAt": 1798167474368,
+  "sessionId": "7a1709b2-0f35-467b-a887-65761fb7c2c6",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "7a1709b2-0f35-467b-a887-65761fb7c2c6"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 471,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 57344,
+    "outputTokens": 225,
+    "contextWindow": 200000,
+    "contextTokens": 57815,
+    "percentage": 29,
+    "contextWindowIsAuthoritative": true
+  }
+}
