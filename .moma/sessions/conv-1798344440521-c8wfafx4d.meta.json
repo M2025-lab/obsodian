@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798344440521-c8wfafx4d",
+  "providerId": "claude",
+  "title": "生成上周风格周报",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798344440521,
+  "updatedAt": 1798346781873,
+  "lastResponseAt": 1798346781873,
+  "sessionId": "f68c1c4e-87dd-4781-8990-7d9a34ba82c1",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "f68c1c4e-87dd-4781-8990-7d9a34ba82c1"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 955,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 66560,
+    "outputTokens": 208,
+    "contextWindow": 200000,
+    "contextTokens": 67515,
+    "percentage": 34,
+    "contextWindowIsAuthoritative": true
+  }
+}

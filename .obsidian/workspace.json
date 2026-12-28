@@ -129,6 +129,40 @@
             }
           },
           {
+            "id": "76d21295777a1a3e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.需求/roomie/对账功能/群消息回复对账.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "群消息回复对账"
+            }
+          },
+          {
+            "id": "e561a06a7c24a1af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "80.日报周报/周报/周报-20261221-20261227.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "周报-20261221-20261227"
+            }
+          },
+          {
             "id": "20712dc24651c9f2",
             "type": "leaf",
             "state": {
@@ -197,7 +231,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -421,7 +455,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 859.484375
+    "width": 859.484375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -439,10 +474,11 @@
       "moma:Open Moma": false
     }
   },
-  "active": "42369a3bc4103c75",
+  "active": "e561a06a7c24a1af",
   "lastOpenFiles": [
-    "00.需求/roomie/对账功能/xlsx-compare/同问题-云助理vsAI推荐-对比-20261225.md",
     "00.需求/roomie/对账功能/群消息回复对账.md",
+    "80.日报周报/周报/周报-20261221-20261227.md",
+    "00.需求/roomie/对账功能/xlsx-compare/同问题-云助理vsAI推荐-对比-20261225.md",
     "00.需求/roomie/对账功能/xlsx-compare/同问题对比-结构化-20261225.tsv",
     "00.需求/roomie/对账功能/xlsx-compare/export_tsv.py",
     "00.需求/roomie/对账功能/xlsx-compare/compare_v2.py",

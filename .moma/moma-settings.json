@@ -165,8 +165,8 @@
       "defaultConversationId": "",
       "defaultParentFolderId": "",
       "identity": "user",
-      "autoInstallAttemptedAt": "2026-12-25T06:23:06.677Z",
-      "momaCliUpdateAttemptedAt": "2026-12-25T06:23:06.677Z"
+      "autoInstallAttemptedAt": "2026-12-26T09:47:00.752Z",
+      "momaCliUpdateAttemptedAt": "2026-12-26T09:47:00.752Z"
     },
     "strictMarkdown": false
   },
@@ -175,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1798205855525,
+  "lastGrayReleaseCheck": 1798422192216,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -185,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1798200712450,
+    "fetchedAt": 1798422191859,
     "fetchedPluginVersion": "0.3.37",
     "envVars": {
       "claude": {
@@ -205,7 +205,7 @@
   "deviceId": "7e9eda4c-dc6e-46c9-94d0-21605fc47ab0",
   "casCredentials": {
     "31b75c51c89e4d4388552e353ba1ee5c6f7125a26505b4a85bd89d2bada10011": {
-      "businessToken": "2.0015a18a8a801557b804083438c48d2228",
+      "businessToken": "2.0014a070748114ad460509cec60b435b53",
       "ucid": "1000000031434589"
     }
   }

@@ -4,8 +4,8 @@
   "title": "解释 muse 架构设计",
   "titleGenerationStatus": "success",
   "createdAt": 1798200723786,
-  "updatedAt": 1798200832183,
-  "lastResponseAt": 1798200832183,
+  "updatedAt": 1798279581571,
+  "lastResponseAt": 1798279581571,
   "sessionId": "cc79e53e-8763-4ded-9cc1-0ebb539c10f1",
   "selectedModelId": "deepseek-v4-pro-ga",
   "lastEffectiveModel": "deepseek-v4-pro-ga",
@@ -14,13 +14,13 @@
   },
   "usage": {
     "model": "deepseek-v4-pro-ga",
-    "inputTokens": 2823,
+    "inputTokens": 2086,
     "cacheCreationInputTokens": 0,
-    "cacheReadInputTokens": 37120,
-    "outputTokens": 1574,
+    "cacheReadInputTokens": 90112,
+    "outputTokens": 264,
     "contextWindow": 200000,
-    "contextTokens": 39943,
-    "percentage": 20,
+    "contextTokens": 92198,
+    "percentage": 46,
     "contextWindowIsAuthoritative": true
   }
 }
