@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798454442896-9f7ogpp6a",
+  "providerId": "claude",
+  "title": "实现下单任务时序倒挂捞取补偿接口",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798454442896,
+  "updatedAt": 1798460716421,
+  "lastResponseAt": 1798460468539,
+  "sessionId": "527b862f-f386-4168-be52-18fdc317e230",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "527b862f-f386-4168-be52-18fdc317e230"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1847,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 116736,
+    "outputTokens": 1606,
+    "contextWindow": 200000,
+    "contextTokens": 118583,
+    "percentage": 59,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "conv-1798439627860-yy9mvz1w2",
+  "providerId": "claude",
+  "title": "迁移 WeChatRobotUtil 工具类至 agenda 工程",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798439627860,
+  "updatedAt": 1798462112440,
+  "lastResponseAt": 1798462112440,
+  "sessionId": "460bf0a8-fb19-4f10-9632-58b3f2aff0f9",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "460bf0a8-fb19-4f10-9632-58b3f2aff0f9",
+    "subagentData": {
+      "call_77mtzib4k9s1rgw4eg1kap74": {
+        "id": "call_77mtzib4k9s1rgw4eg1kap74",
+        "description": "Find existing scheduled tasks",
+        "prompt": "在 /Users/mirror/IdeaProjects/eden-agenda 项目里搜索所有已有的定时任务写法（@Scheduled 注解、XXLJob、或其他调度框架用法）。重点看 eden-agenda-service 和 eden-agenda-manager 模块。返回：\n1. 找到哪些类里有定时任务（文件路径+类名）\n2. 用的什么调度注解/框架（@Scheduled / @XxlJob / 其他）\n3. cron 表达式怎么写（写死在注解里还是 Apollo 配置读）\n4. 异常处理/日志规范\n5. 是否有统一的任务基类或父类\n6. 给出最典型的 1-2 个类的关键代码片段（类上注解、方法签名、开头几行）\n\n搜索要 thorough，覆盖 .java 文件里的 @Scheduled、@XxlJob、ScheduledExecutorService、Quartz、JobHandler 等关键字。",
+        "mode": "async",
+        "isExpanded": false,
+        "status": "error",
+        "toolCalls": [],
+        "asyncStatus": "error",
+        "agentId": "a2f69dd0f7dc82425",
+        "startedAt": 1798444186623,
+        "outputToolId": "call_kp88k3sslvxzbjshmk7ux6j7",
+        "result": "API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型",
+        "completedAt": 1798444416429
+      }
+    }
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1809,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 81920,
+    "outputTokens": 169,
+    "contextWindow": 200000,
+    "contextTokens": 83729,
+    "percentage": 42,
+    "contextWindowIsAuthoritative": true
+  }
+}

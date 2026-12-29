@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798427736371-wfswb30km",
+  "providerId": "claude",
+  "title": "分析 SessionRouter 路由改24小时轮询可行性",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798427736371,
+  "updatedAt": 1798428416106,
+  "lastResponseAt": 1798427855476,
+  "sessionId": "c61d2df2-7daa-4d16-982b-571e4e0c2bea",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "c61d2df2-7daa-4d16-982b-571e4e0c2bea"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 5030,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 35584,
+    "outputTokens": 3175,
+    "contextWindow": 200000,
+    "contextTokens": 40614,
+    "percentage": 20,
+    "contextWindowIsAuthoritative": true
+  }
+}

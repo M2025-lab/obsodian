@@ -1,0 +1,25 @@
+{
+  "id": "conv-1798458681187-pqof3ttwa",
+  "providerId": "claude",
+  "title": "实现送达失败重启的激活时间重算与考核时间联动重算方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798458681187,
+  "updatedAt": 1798458807554,
+  "lastResponseAt": 1798458807554,
+  "sessionId": "4482fd86-6552-44af-b68f-d8b198a9267c",
+  "lastEffectiveModel": "auto",
+  "providerState": {
+    "providerSessionId": "4482fd86-6552-44af-b68f-d8b198a9267c"
+  },
+  "usage": {
+    "model": "auto",
+    "inputTokens": 315,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 44288,
+    "outputTokens": 293,
+    "contextWindow": 200000,
+    "contextTokens": 44603,
+    "percentage": 22,
+    "contextWindowIsAuthoritative": true
+  }
+}

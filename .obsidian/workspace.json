@@ -134,7 +134,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.需求/roomie/对账功能/群消息回复对账.md",
+                "file": "10.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -142,96 +142,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "群消息回复对账"
-            }
-          },
-          {
-            "id": "e561a06a7c24a1af",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261221-20261227.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261221-20261227"
-            }
-          },
-          {
-            "id": "20712dc24651c9f2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "衣柜橱木四台账-Excel与接口进度比对报告-20261222"
-            }
-          },
-          {
-            "id": "6c5ba852985a3261",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "80.日报周报/周报/周报-20261214-20261220.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "周报-20261214-20261220"
-            }
-          },
-          {
-            "id": "9665d913f3deb2d3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/数据统计/送货任务60节点数据SQL.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "送货任务60节点数据SQL"
-            }
-          },
-          {
-            "id": "ec0a9b7d196acb46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.需求/数据统计/送货任务60节点数据SQL.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "送货任务60节点数据SQL"
+              "title": "scm-workbench-北京独立日历-技术方案"
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -455,8 +370,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 859.484375,
-    "collapsed": true
+    "width": 792.45703125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -474,9 +388,18 @@
       "moma:Open Moma": false
     }
   },
-  "active": "e561a06a7c24a1af",
+  "active": "42369a3bc4103c75",
   "lastOpenFiles": [
+    "10.工作/技术方案/edar-starlord-下单任务时序倒挂捞取接口-技术方案.md",
+    "10.工作/技术方案/scm-workbench-送达失败重启激活时间重算与考核联动-技术方案.md",
     "00.需求/roomie/对账功能/群消息回复对账.md",
+    "80.日报周报/周报/周报-20261214-20261220.md",
+    "00.需求/数据统计/送货任务60节点数据SQL.md",
+    "10.工作/技术方案/eden-agenda-回复对账查询前移服务-技术方案.md",
+    "10.工作/技术方案/复尺日报推群联调/notify_recheck_ledger_e2e.py",
+    "10.工作/技术方案/复尺日报推群联调/README.md",
+    "10.工作/技术方案/复尺日报推群联调",
+    "10.工作/技术方案/edar-starlord-通知复尺日报数据查询接口-技术方案.md",
     "80.日报周报/周报/周报-20261221-20261227.md",
     "00.需求/roomie/对账功能/xlsx-compare/同问题-云助理vsAI推荐-对比-20261225.md",
     "00.需求/roomie/对账功能/xlsx-compare/同问题对比-结构化-20261225.tsv",
@@ -487,12 +410,8 @@
     "00.需求/roomie/对账功能/xlsx-compare/answer.tsv",
     "00.需求/roomie/对账功能/xlsx-compare/xlsx2tsv.py",
     "00.需求/roomie/对账功能/xlsx-compare/issue.tsv",
-    "00.需求/roomie/对账功能/xlsx-compare",
     "10.工作/技术方案/衣柜橱木四台账-Excel与接口进度比对报告-20261222.md",
-    "80.日报周报/周报/周报-20261214-20261220.md",
-    "00.需求/数据统计/送货任务60节点数据SQL.md",
     "10.工作/自助查询数据/ai_reply_eval/HANDOFF.md",
-    "10.工作/自助查询数据/ai_reply_eval/rerun26.py",
     "10.工作/自助查询数据/roomie_问题识别错配清单_20261222.md",
     "未命名 2.md",
     "10.工作/自助查询数据/ai_reply_eval/README.md",
@@ -509,11 +428,6 @@
     "80.日报周报/2026年度述职.md",
     "_feishu_push.md",
     "00.需求/roomie/群消息汇总/R18-影子链准召评测-20261220-中间版.md",
-    "80.日报周报/年度重点工作总结.md",
-    "_content.md",
-    "80.日报周报/季度OKR-2026Q4.md",
-    "CLAUDE.md",
-    "AGENTS.md",
     "未命名.canvas",
     "fig/roomie-第三代-会话化影子链.png",
     "fig/roomie-第二代-事件驱动.png",

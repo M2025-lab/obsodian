@@ -1,0 +1,81 @@
+{
+  "id": "conv-1798429368217-5apyh7966",
+  "providerId": "claude",
+  "title": "分析Workbench fast日志查找送货失败重复通知案例",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798429368217,
+  "updatedAt": 1798458680166,
+  "lastResponseAt": 1798458679267,
+  "sessionId": "f78c1536-28f2-4dcd-b858-9e4e25c338c0",
+  "selectedModelId": "GLM-5.3-hs",
+  "lastEffectiveModel": "GLM-5.3-hs",
+  "providerState": {
+    "providerSessionId": "f78c1536-28f2-4dcd-b858-9e4e25c338c0",
+    "subagentData": {
+      "call_zvuookvb0vy5ilmxdn0365cv": {
+        "id": "call_zvuookvb0vy5ilmxdn0365cv",
+        "description": "查starlord考核时间重算链路",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/edar-starlord（Java，edar-starlord 服务，不要修改任何文件）。目标：弄清 starlord 侧任务节点考核时间(estimatedTime)的**重算触发链路**。\n\n背景：scm-workbench 通过 Feign directSaveMaterialTask 把履约任务同步到 starlord（TaskDispatchV2ServiceImpl.directSaveMaterialTask，TaskDispatchV2ServiceImpl.java 520行起），其中 estimatedTime=workbench 传来的考核时间。starlord 侧 AssessmentTimeChangeHandler（service/listener/handler/scm/AssessmentTimeChangeHandler.java，监听 scm-workbench 的 fulfill_node_change 事件）会调 materialMigrationV2Service.calculateEstimatedTime 重算受影响节点的 estimatedTime。\n\n请查清并给出 file:line 证据：\n1. MaterialMigrationV2Service.calculateEstimatedTime 的实现：计算逻辑是什么？输入是否包含节点的 startTime（激活时间）？TimeTypeEnum.FIRST_CHECK_TIME 和 RESTART_CHECK_TIME 分别什么含义、怎么选？\n2. calculateEstimatedTime 的**全部调用点**（grep calculateEstimatedTime）：每个调用点被什么触发（节点完成？节点激活/启动？指标变更？批量检查？），给出从入口到调用点的调用链路径。\n3. 特别关注：通知送货/通知启动节点（NodeTypeEnum.NOTIFY_CAN_START=20）或其前置节点完成时，哪段代码会重算后续节点的 estimatedTime？重算用到的「配置」是什么（模板/工序时长配置？从哪读？配置里是否引用下一节点的激活/开始时间）？\n4. updateParentNodeEstimatedTimeBatch（MaterialMigrationV2Service）做什么、被谁调用。\n5. EstimatedTimeV2ServiceImpl（queryParentNodes 等）的职责。\n\n输出：按触发点列出 starlord 中 estimatedTime 会被重算/更新的所有业务入口（file:line + 一句话触发条件 + 是否依赖节点 startTime/激活时间），以及 calculateEstimatedTime 的计算逻辑摘要（输入、配置来源、输出）。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      },
+      "call_4v2bhdnh0x8ypjikzy4ko5aq": {
+        "id": "call_4v2bhdnh0x8ypjikzy4ko5aq",
+        "description": "查starlord激活链路与直存路径",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/edar-starlord（Java，不要修改任何文件）。目标：弄清 starlord 侧「通知送货」节点的**激活(启动)链路**，以及激活是否会触发考核时间(estimatedTime)重算。\n\n背景：scm-workbench 在通知送货任务激活时调 starlord 的 activeCondition 相关 RPC（workbench 侧 NotifyDeliveryTaskBizService.tryActiveNoticeDeliveryTask → edarStarlordRpc.activeCondition）；starlord 侧有 TodoTaskWriteController.activeDeliveryNotifyTask（带 Redis 5分钟限流）。NodeTypeEnum.NOTIFY_CAN_START=20 是「通知启动/约送货」节点。\n\n请查清并给出 file:line 证据：\n1. workbench 调来的 activeCondition RPC 在 starlord 的入口（controller/service impl）：激活一个节点时具体做什么——是否设置 node.startTime？是否触发 estimatedTime 重算（calculateEstimatedTime / MaterialMigrationV2Service）？是否发 Kafka 消息（哪类）？\n2. TodoTaskWriteController.activeDeliveryNotifyTask 的完整链路：做什么、和 activeCondition 什么关系。\n3. MaterialHandleV2ServiceImpl.handle（主材任务处理/完成）中，节点完成时对**后续节点**的启动处理：启动后续节点时是否设置其 startTime、是否重算其 estimatedTime？给出 file:line。MaterialRestartV2ServiceImpl / MaterialBatchV2ServiceImpl / TaskProcessBatchServiceImpl 里相应逻辑也看下。\n4. 验证：TaskDispatchV2ServiceImpl.directSaveMaterialTask（520行起）的「更新」分支（548-608行）里，除了把传入的 estimatedTime 写库并 diff 发 material-task-dispatch-time-change 消息外，是否有任何本地重算 estimatedTime 的调用？没有则明确说「确认无重算」。\n5. 顺带：TaskDispatchNode 的 estimatedTime 在 starlord 侧还有哪些业务写点（grep setEstimatedTime，排除 producer/BO builder 场景，列写点清单 file:line）。\n\n输出：激活链路调用栈（file:line）、「节点激活时是否重算 estimatedTime」的明确结论、directSaveMaterialTask 是否重算的明确结论、estimatedTime 业务写点清单。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      },
+      "call_momuz5iz8h6f49fxnfz0jg2s": {
+        "id": "call_momuz5iz8h6f49fxnfz0jg2s",
+        "description": "查workbench考核时间联动与事件发布",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/scm-workbench（Java，scm-workbench 服务，不要修改任何文件）。目标：弄清 workbench 侧「考核时间(assessmentTime)重算/指标变更」对 starlord 的通知机制，以及 transitFailed 重启场景若重设激活时间的影响面。\n\n背景：starlord 的 AssessmentTimeChangeHandler 监听 workbridge 的 @EventType(bizType=\"fulfill_node_change\", serverName=\"scm-workbench\") 事件后重算 starlord 节点 estimatedTime。workbench 侧 OmsSubOrderEventHandler.transitFailed()（service/mq/listener/handler/OmsSubOrderEventHandler.java 408-424行）送达失败时重启通知送货任务（context 只设 targetStatusEnum=ACTIVATED + operatorId/Name + note=\"送达失败重启\"，未设 operationTime/assessmentTime）。BaseTaskService.updateStatus（TaskService/BaseTaskService.java 53行起）：targetStatus=ACTIVATED 且 operationTime!=null 时 setActiveTime(operationTime)，否则已有激活时间保留原值。SyncMaterialTaskService.doSyncMaterialTask 把 activeTime 作为 startTime、assessmentTime 作为 estimatedTime 传给 starlord（Feign directSaveMaterialTask）。\n\n请查清并给出 file:line 证据：\n1. workbench 里谁发布 fulfill_node_change 事件（grep fulfill_node_change / FulFillNodeChangePayload 的 producer/publisher/send 调用）：触发源头是什么（指标计算完成？IndicatorChangedEvent？哪个 handler/service 在什么业务动作后发）？给出发布条件的完整判断链。\n2. workbench 侧 assessmentTime 的重算写点：grep setAssessmentTime / getAssessmentTime 调用——除创建任务时（FulfillmentTaskWriteService.java 304 行 getAssessmentTime 默认计算）外，哪些更新路径会重算/覆盖考核时间？indicator_order 表的 baseEvalResult/cusEvalResult 谁写入、什么时机刷新？\n3. PlaceOrderIndicatorService（MaterialTaskEstTimeUpdateHandler 里用到）是干什么的，和指标/考核时间什么关系。\n4. transitFailed 场景：若在 context 上 setOperationTime(新时间)，确认会走 BaseTaskService L79-81 覆盖 activeTime，并经 doSyncMaterialTask 以 startTime 传给 starlord；这条链上还有没有其他隐藏副作用（finishTime 的 Date(1000) 占位值是否也作为 endTime/submitTime 传给 starlord？noticeRetainTime 传什么）。\n5. workbench 是否已有「重启时重算考核时间」的现成逻辑（grep restartCount、reStartQuoteTask 的消费点，看有没有重启后重算 assessmentTime 的先例）。\n\n输出：fulfill_node_change 发布链路（file:line + 触发条件）、assessmentTime 重算写点清单、transitFailed 加 operationTime 后同步给 starlord 的完整字段影响面结论、可复用的现成方法清单。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      },
+      "call_bd12hkxcj20thi6xzhme740y": {
+        "id": "call_bd12hkxcj20thi6xzhme740y",
+        "description": "查starlord考核时间重算链路",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/edar-starlord（Java，edar-starlord 服务，不要修改任何文件）。目标：弄清 starlord 侧任务节点考核时间(estimatedTime)的**重算触发链路**。\n\n背景：scm-workbench 通过 Feign directSaveMaterialTask 把履约任务同步到 starlord（TaskDispatchV2ServiceImpl.directSaveMaterialTask，TaskDispatchV2ServiceImpl.java 520行起），其中 estimatedTime=workbench 传来的考核时间。starlord 侧 AssessmentTimeChangeHandler（service/listener/handler/scm/AssessmentTimeChangeHandler.java，监听 scm-workbench 的 fulfill_node_change 事件）会调 materialMigrationV2Service.calculateEstimatedTime 重算受影响节点的 estimatedTime。\n\n请查清并给出 file:line 证据：\n1. MaterialMigrationV2Service.calculateEstimatedTime 的实现：计算逻辑是什么？输入是否包含节点的 startTime（激活时间）？TimeTypeEnum.FIRST_CHECK_TIME 和 RESTART_CHECK_TIME 分别什么含义、怎么选？\n2. calculateEstimatedTime 的**全部调用点**（grep calculateEstimatedTime）：每个调用点被什么触发（节点完成？节点激活/启动？指标变更？批量检查？），给出从入口到调用点的调用链路径。\n3. 特别关注：通知送货/通知启动节点（NodeTypeEnum.NOTIFY_CAN_START=20）或其前置节点完成时，哪段代码会重算后续节点的 estimatedTime？重算用到的「配置」是什么（模板/工序时长配置？从哪读？配置里是否引用下一节点的激活/开始时间）？\n4. updateParentNodeEstimatedTimeBatch（MaterialMigrationV2Service）做什么、被谁调用。\n5. EstimatedTimeV2ServiceImpl（queryParentNodes 等）的职责。\n\n输出：按触发点列出 starlord 中 estimatedTime 会被重算/更新的所有业务入口（file:line + 一句话触发条件 + 是否依赖节点 startTime/激活时间），以及 calculateEstimatedTime 的计算逻辑摘要（输入、配置来源、输出）。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      },
+      "call_kwwaktgyvaxbwwb1eldxppgq": {
+        "id": "call_kwwaktgyvaxbwwb1eldxppgq",
+        "description": "查starlord激活链路与直存路径",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/edar-starlord（Java，不要修改任何文件）。目标：弄清 starlord 侧「通知送货」节点的**激活(启动)链路**，以及激活是否会触发考核时间(estimatedTime)重算。\n\n背景：scm-workbench 在通知送货任务激活时调 starlord 的 activeCondition 相关 RPC（workbench 侧 NotifyDeliveryTaskBizService.tryActiveNoticeDeliveryTask → edarStarlordRpc.activeCondition）；starlord 侧有 TodoTaskWriteController.activeDeliveryNotifyTask（带 Redis 5分钟限流）。NodeTypeEnum.NOTIFY_CAN_START=20 是「通知启动/约送货」节点。\n\n请查清并给出 file:line 证据：\n1. workbench 调来的 activeCondition RPC 在 starlord 的入口（controller/service impl）：激活一个节点时具体做什么——是否设置 node.startTime？是否触发 estimatedTime 重算（calculateEstimatedTime / MaterialMigrationV2Service）？是否发 Kafka 消息（哪类）？\n2. TodoTaskWriteController.activeDeliveryNotifyTask 的完整链路：做什么、和 activeCondition 什么关系。\n3. MaterialHandleV2ServiceImpl.handle（主材任务处理/完成）中，节点完成时对**后续节点**的启动处理：启动后续节点时是否设置其 startTime、是否重算其 estimatedTime？给出 file:line。MaterialRestartV2ServiceImpl / MaterialBatchV2ServiceImpl / TaskProcessBatchServiceImpl 里相应逻辑也看下。\n4. 验证：TaskDispatchV2ServiceImpl.directSaveMaterialTask（520行起）的「更新」分支（548-608行）里，除了把传入的 estimatedTime 写库并 diff 发 material-task-dispatch-time-change 消息外，是否有任何本地重算 estimatedTime 的调用？没有则明确说「确认无重算」。\n5. 顺带：TaskDispatchNode 的 estimatedTime 在 starlord 侧还有哪些业务写点（grep setEstimatedTime，排除 producer/BO builder 场景，列写点清单 file:line）。\n\n输出：激活链路调用栈（file:line）、「节点激活时是否重算 estimatedTime」的明确结论、directSaveMaterialTask 是否重算的明确结论、estimatedTime 业务写点清单。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      },
+      "call_4514fv59ng1coxuezy4owd7i": {
+        "id": "call_4514fv59ng1coxuezy4owd7i",
+        "description": "查workbench考核时间联动与事件发布",
+        "prompt": "只读探索 /Users/mirror/IdeaProjects/scm-workbench（Java，scm-workbench 服务，不要修改任何文件）。目标：弄清 workbench 侧「考核时间(assessmentTime)重算/指标变更」对 starlord 的通知机制，以及 transitFailed 重启场景若重设激活时间的影响面。\n\n背景：starlord 的 AssessmentTimeChangeHandler 监听 workbench 的 @EventType(bizType=\"fulfill_node_change\", serverName=\"scm-workbench\") 事件后重算 starlord 节点 estimatedTime。workbench 侧 OmsSubOrderEventHandler.transitFailed()（service/mq/listener/handler/OmsSubOrderEventHandler.java 408-424行）送达失败时重启通知送货任务（context 只设 targetStatusEnum=ACTIVATED + operatorId/Name + note=\"送达失败重启\"，未设 operationTime/assessmentTime）。BaseTaskService.updateStatus（TaskService/BaseTaskService.java 53行起）：targetStatus=ACTIVATED 且 operationTime!=null 时 setActiveTime(operationTime)，否则已有激活时间保留原值。SyncMaterialTaskService.doSyncMaterialTask 把 activeTime 作为 startTime、assessmentTime 作为 estimatedTime 传给 starlord（Feign directSaveMaterialTask）。\n\n请查清并给出 file:line 证据：\n1. workbench 里谁发布 fulfill_node_change 事件（grep fulfill_node_change / FulFillNodeChangePayload 的 producer/publisher/send 调用）：触发源头是什么（指标计算完成？IndicatorChangedEvent？哪个 handler/service 在什么业务动作后发）？给出发布条件的完整判断链。\n2. workbench 侧 assessmentTime 的重算写点：grep setAssessmentTime / getAssessmentTime 调用——除创建任务时（FulfillmentTaskWriteService.java 304 行 getAssessmentTime 默认计算）外，哪些更新路径会重算/覆盖考核时间？indicator_order 表的 baseEvalResult/cusEvalResult 谁写入、什么时机刷新？\n3. PlaceOrderIndicatorService（MaterialTaskEstTimeUpdateHandler 里用到）是干什么的，和指标/考核时间什么关系。\n4. transitFailed 场景：若在 context 上 setOperationTime(新时间)，确认会走 BaseTaskService L79-81 覆盖 activeTime，并经 doSyncMaterialTask 以 startTime 传给 starlord；这条链上还有没有其他隐藏副作用（finishTime 的 Date(1000) 占位值是否也作为 endTime/submitTime 传给 starlord？noticeRetainTime 传什么）。\n5. workbench 是否已有「重启时重算考核时间」的现成逻辑（grep restartCount、reStartQuoteTask 的消费点，看有没有重启后重算 assessmentTime 的先例）。\n\n输出：fulfill_node_change 发布链路（file:line + 触发条件）、assessmentTime 重算写点清单、transitFailed 加 operationTime 后同步给 starlord 的完整字段影响面结论、可复用的现成方法清单。附关键代码片段。",
+        "status": "error",
+        "toolCalls": [],
+        "isExpanded": false,
+        "result": "Agent terminated early due to an API error: API Error: 400 模型 deepseek-v4-flash 不可用，请重新选择模型"
+      }
+    }
+  },
+  "usage": {
+    "model": "GLM-5.3-hs",
+    "inputTokens": 3308,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 67584,
+    "outputTokens": 1,
+    "contextWindow": 200000,
+    "contextTokens": 70892,
+    "percentage": 35
+  }
+}

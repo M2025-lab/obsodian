@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798424599377-rt6icl9v0",
+  "providerId": "claude",
+  "title": "编写通知复尺日报数据查询接口技术方案",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798424599377,
+  "updatedAt": 1798453193711,
+  "lastResponseAt": 1798453193711,
+  "sessionId": "470cca07-b2ec-43dc-aea4-fdacc4328a44",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "470cca07-b2ec-43dc-aea4-fdacc4328a44"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 1318,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 92160,
+    "outputTokens": 2857,
+    "contextWindow": 200000,
+    "contextTokens": 93478,
+    "percentage": 47,
+    "contextWindowIsAuthoritative": true
+  }
+}
