@@ -260,3 +260,17 @@ AI 推荐回复: 许乔家的橱柜返补预计在2026年12月26日完成备货�
 - 单测：新增 `RoomieReconcileLlmAnalyzerTest` 8 用例（id/JSON 解析、prompt、窗口、service 组装）；service 模块 34 用例全过；service/web 编译通过（Corretto 8）。
 - 上线前待办：小师父管理台新建 Agent Code（挂本 prompt，不挂落库 skill）→ Apollo 配 `roomie.reconcile.llm-enabled=true` + `llm-agent-code`。
 
+> 注：本节中「llm-enabled 开关 / 旧规则兜底 / Agent Code 走 Apollo」已被 §11 最终口径覆盖。
+
+## 11、最终实现口径（2026-12-29 二次确认，以本节为准）
+
+- **删除总开关与旧规则**：移除 `roomie.reconcile.llm-enabled` 及 `isLlmReady` 分支；删除旧规则路径（Service 的 q 锚定/`scoreCandidate`/`isSelfReply`/`assemble` 相似度采纳、Mapper 的 `selectReconcileQCandidates`/`selectReconcileReplyCandidates` 时间窗候选 SQL、`RoomieReconcileQueryParam` 内部消息时间窗/senderIds 字段）。LLM 分析为唯一路径。
+- **写死身份/来源/Agent**（不再走 Apollo）：
+  - Agent Code：`roomie-group-msg-analyze`（`RoomieReconcileSettings.AGENT_CODE`，复用群消息归类 Agent）
+  - chatSource：`ROOMIE-YUNZHULI`（对齐 `MsgAnalyzeReplyTrigger` / `SessionRouter`）
+  - 提交/查询 ucid：`3000110000324021`（对齐 roomie 其它链路；提交与查询统一）
+- **Apollo 仅保留可调项**：`roomie.reconcile.llm-timeout-seconds`（60）、`message-window-size`（10）、`llm-concurrency`（2）、`llm-callback-url`、`llm-poll-interval-ms`（1000）。
+- **代码现状**：`RoomieReconcileLlmAnalyzer` 使用上述写死常量调用 `chatDirectAsyncByAgent` + `queryMessage(ucid, messageId)`；`RoomieReconcileServiceImpl` 每个 issue 直接过模型，按 `replyMsgId` 回填展示字段，组装 VO 写 Redis；无硬校验、无落表。
+- **测试**：`RoomieReconcileLlmAnalyzerTest` 8 用例、service 模块 34 用例全过；service/web 编译通过（Corretto 8）。
+- **上线待用户配置**：已写死复用小师父 Agent `roomie-group-msg-analyze`（按本方案 prompt 调用）；无需再配 Apollo 开关/Agent Code/ucid。
+

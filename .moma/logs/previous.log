@@ -1,28 +1,29 @@
-10:45:47 [INFO] [启动耗时] 读取 manifest 版本: 5ms（累计 5ms）
-10:45:47 [INFO] [启动耗时][loadSettings] storage.initialize: 26ms（累计 26ms）
-10:45:47 [INFO] [启动耗时][SessionStorage.listUniqueMetadataFiles] listFiles(当前目录 335 个 + 旧目录 0 个，并发): 1ms
-10:45:47 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] listUniqueMetadataFiles（共 335 个文件）: 1ms（累计 1ms）
-10:45:47 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] readMany 批量读取 ×335: 65ms（累计 66ms）
-10:45:47 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] 解析与旧目录迁移 ×335: 12ms（累计 78ms）
-10:45:47 [INFO] [启动耗时][loadSettings] getTabManagerState + loadMetadataForStartup（并发）: 78ms（累计 104ms）
-10:45:47 [INFO] [启动耗时] loadSettings: 108ms（累计 113ms）
-10:45:47 [INFO] [启动耗时] logStore.rotate: 1ms（累计 114ms）
-10:45:47 [INFO] [启动耗时] settingsChangeMonitor.start: 2ms（累计 116ms）
-10:45:47 [INFO] [启动耗时] SkillRegistryStore.loadWithMigration: 1ms（累计 117ms）
-10:45:47 [INFO] [启动耗时] ProviderWorkspaceRegistry.initializeAll: 8ms（累计 125ms）
-10:45:47 [INFO] [启动耗时] CliIntegrationRegistry.initializeAll: 0ms（累计 125ms）
-10:45:47 [INFO] [启动耗时] initializeMomaRemoteChannels: 0ms（累计 125ms）
-10:45:47 [INFO] [启动耗时] registerView ×10: 0ms（累计 125ms）
-10:45:47 [INFO] [启动耗时] addCommand/ribbon/事件注册等: 2ms（累计 127ms）
-10:45:47 [INFO] [启动耗时][homepage] migrateNativeSettingsOnce: 0ms（累计 0ms）
-10:45:47 [INFO] [启动耗时][homepage.activate] patchReleaseNotes/patchOpeningBehaviour: 0ms（累计 0ms）
-10:45:47 [INFO] [启动耗时][homepage.activate] loadSettings: 2ms（累计 2ms）
-10:45:47 [INFO] [启动耗时][homepage.activate] getHomepage: 0ms（累计 2ms）
-10:45:47 [INFO] [启动耗时][homepage.activate] registerCommands: 0ms（累计 2ms）
-10:45:47 [INFO] [启动耗时][homepage] reconcile: 2ms（累计 2ms）
-10:45:47 [INFO] [启动耗时] homepageFeature.onload: 2ms（累计 129ms）
-10:45:47 [INFO] [启动耗时] onload 总耗时: 129ms
-10:45:47 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
-10:45:47 [INFO] [CliProcessRunner] spawn {"executable":"/opt/homebrew/bin/claude","command":"/opt/homebrew/bin/claude","args":["--version"]}
-10:45:48 [INFO] [claude-cli-version] probed {"version":"2.1.206","raw":"2.1.206 (Claude Code)\n"}
-10:45:53 [WARN] [Claudian shell-path] probe failed, falling back to heuristic {"reason":"shell PATH probe timed out after 2500ms"}
+11:21:51 [INFO] [启动耗时] 读取 manifest 版本: 2ms（累计 2ms）
+11:21:51 [INFO] [启动耗时][loadSettings] storage.initialize: 2ms（累计 2ms）
+11:21:51 [INFO] [启动耗时][SessionStorage.listUniqueMetadataFiles] listFiles(当前目录 335 个 + 旧目录 0 个，并发): 3ms
+11:21:51 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] listUniqueMetadataFiles（共 335 个文件）: 3ms（累计 3ms）
+11:21:51 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] readMany 批量读取 ×335: 55ms（累计 58ms）
+11:21:51 [INFO] [启动耗时][SessionStorage.scanMetadataFiles] 解析与旧目录迁移 ×335: 12ms（累计 70ms）
+11:21:51 [INFO] [启动耗时][loadSettings] getTabManagerState + loadMetadataForStartup（并发）: 70ms（累计 72ms）
+11:21:51 [INFO] [启动耗时] loadSettings: 75ms（累计 77ms）
+11:21:51 [INFO] [启动耗时] logStore.rotate: 0ms（累计 77ms）
+11:21:51 [INFO] [启动耗时] settingsChangeMonitor.start: 2ms（累计 79ms）
+11:21:51 [INFO] [启动耗时] SkillRegistryStore.loadWithMigration: 1ms（累计 80ms）
+11:21:51 [INFO] [启动耗时] ProviderWorkspaceRegistry.initializeAll: 13ms（累计 93ms）
+11:21:51 [INFO] [启动耗时] CliIntegrationRegistry.initializeAll: 1ms（累计 94ms）
+11:21:51 [INFO] [启动耗时] initializeMomaRemoteChannels: 0ms（累计 94ms）
+11:21:51 [INFO] [启动耗时] registerView ×10: 0ms（累计 94ms）
+11:21:51 [INFO] [启动耗时] addCommand/ribbon/事件注册等: 1ms（累计 95ms）
+11:21:51 [INFO] [启动耗时][homepage] migrateNativeSettingsOnce: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时][homepage.activate] patchReleaseNotes/patchOpeningBehaviour: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时][homepage.activate] loadSettings: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时][homepage.activate] getHomepage: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时][homepage.activate] registerCommands: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时][homepage] reconcile: 0ms（累计 0ms）
+11:21:51 [INFO] [启动耗时] homepageFeature.onload: 1ms（累计 96ms）
+11:21:51 [INFO] [启动耗时] onload 总耗时: 96ms
+11:21:51 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+11:21:52 [INFO] [CliProcessRunner] spawn {"executable":"/opt/homebrew/bin/claude","command":"/opt/homebrew/bin/claude","args":["--version"]}
+11:21:52 [INFO] [claude-cli-version] probed {"version":"2.1.206","raw":"2.1.206 (Claude Code)\n"}
+11:21:53 [INFO] [Claudian shell-path] probed {"length":731}
+11:21:56 [INFO] [PreviewBundleTrace] {"at":"2026-12-30T03:21:56.305Z","instanceId":"7b3fa9b7-54fc-40a5-85a9-dbb449c86f44","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"scheduled-after-view-ready"}

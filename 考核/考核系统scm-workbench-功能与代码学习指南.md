@@ -140,7 +140,7 @@
 | 外部集成 | `WorkbenchForVssController`、`HomeOrderChangeController` | 给 VSS 的履约进度查询;精装全案主订单号换绑回调 |
 | 开城检查 | `IndicatorOpenCityCheckController` | `/api/workbench/indicator/open-city-check` 下单审批配置 |
 | BCP 校验 | `BCPCheckController` | `/api/workbench/bcp/order/validate` |
-| **运维后门** | `IndicatorBackDoorController`(21 个)、`FulfillmentTaskBackDoorController`(24 个) | `/api/scm-workbench/back-door/**`、`/api/refresh-data/**`:刷新/删除指标配置、重推事件、刷新签收、修任务执行人、手动完成下单任务等 —— **线上修数据全靠这两组** |
+| **运维后门** | `IndicatorBackDoorController`(21 个)、`FulfillmentTaskBackDoorController`(24 个) | `/api/scm-workbench/back-door/**`、`/api/refresh-data/**`:刷新/删除指标配置、重推事件、刷新签收、修任务执行人、手动完成下单任务等 —— **线上修数据全靠这两组**;其中刷下单完成 = `POST /api/refresh-data/refreshCompletePlaceOrder`(详见 §8.5.1) |
 | 开发工具 | `ToolController`(20 个)、`TestController` | `/api/refresh/eval/order`(按货单重算)、`/api/refresh/eval/schedule/projectOrder`(重算新排程考核)、`/api/tool/projectAssessment`(查项目考核信息,供 agent 用)、节假日缓存管理、DAG 缓存清理 |
 
 ### 对外 Feign API(scm-workbench-api 模块,20 个)
@@ -390,10 +390,20 @@ grep -rln "IndicatorComputeRule" scm-workbench-dao/src/main/java/          # 找
 ### 8.5 排查/修数据入口
 
 - **考核结果不对** → `/api/refresh/eval/order`(按货单重算旧考核)、`/api/refresh/eval/schedule/projectOrder`(重算新排程考核)、`/api/refresh/eval/order/latestVersion`(用最新规则重算);查现状用 `/api/tool/projectAssessment`
-- **任务不对** → `FulfillmentTaskBackDoorController` 的 `/api/refresh-data/**` 系列(重新生成下单任务、刷新签收、修执行人、手动完成任务等)
+- **任务不对** → `FulfillmentTaskBackDoorController` 的 `/api/refresh-data/**` 系列(重新生成下单任务 `refreshGeneratePalceOrderTask`、刷下单完成 `refreshCompletePlaceOrder`、刷新签收 `refreshSignForOrderByorderNo`、修执行人、修下单完成时间 `fixplaceOrderFinishTime` 等;刷下单完成详见 §8.5.1)
 - **配置改了不生效** → 刷 DAG 缓存 `/dag/refresh`、`/api/remove/schedule/dag/cache`;节假日缓存 `/api/holidayCache/delete`
 - **ES 数据缺** → `/api/workbench/es/indicator/rePush/byIndicatorId` 重推
 - **消息是否消费** → 查 `event_sub` 表(按季度分表 `event_sub_2025_qN`),event_status 字段
+
+### 8.5.1 刷下单完成接口 `refreshCompletePlaceOrder`（2026-12-29 源码核实）
+
+`POST /api/refresh-data/refreshCompletePlaceOrder`，入参 `orderNoList`（子单号列表），位于 `FulfillmentTaskBackDoorController.java:658-692`。**语义 = 把已有下单任务刷成完成并同步 starlord**，与事件兜底链 `FulfillmentTaskWriteService.handleFinishPlaceOrderTask`（:1350-1400）同源。
+
+**逻辑**：逐子单号 `omsRpc.queryBaseByOrderNo` → 定 `deliveryId`（WAREHOUSE 用 `warehouseCode` 否则 `supplierId`）→ 按 `taskType=PLACE_ORDER + deliveryId + projectCode + categoryId + isDelete=未删除 + status NOT IN (CANCELED,FINISHED)` 匹配 `fulfillment_task` → `updateTask` 置 `FINISHED`、`operationTime=子单 createTime`、`executingPartyNo/receiptNo/relateSubOrderNo=子单 orderNo` → `BaseTaskService.updateStatus`（:128-130，`PLACE_ORDER` 在 `TaskSyncSystemConf.needSyncMaterialTaskTask` 白名单内）→ `SyncMaterialTaskService.doSyncMaterialTask`（:81）→ `EdarStarlordRpc.directSaveMaterialTask`（:53）→ starlord `taskDispatchV2Feign.directSaveMaterialTask`。
+
+**一个下单任务对应多个货单时只刷一个**：workbench 匹配条件不含货单号，同一「项目+品类+供应商」的多个货单号命中同一条 `fulfillment_task`，第一个置 `FINISHED` 后其余被 `status NOT IN (CANCELED,FINISHED)` 过滤空跑；starlord 侧 `directSaveMaterialTask`（`TaskDispatchV2ServiceImpl.java:521-533`）对 `ORDER` 强制 `condition.setOrderNo(null)` 按「项目+品类+供应商+ORDER」唯一匹配、`size>1` 直接 `return false`，`task_dispatch.order_no` 是单值字段只记一个货单号。故传一个即可（传多个则列表第一个生效，`order_no`/`finishTime` 以它为准）；若多个货单分属不同项目/品类/供应商，才是多个独立下单任务、需各刷各的。
+
+**与事件兜底链的差异（用前留意）**：后门版少了 `fulfillmentLinkCode==DELIVERY` 判断（兜底链:1352）、`secondType` 白名单前置判断（兜底链:1360-1369）、`replenishment=NORMAL_ORDER` 条件（兜底链:1379），且 `operationTime` 取子单 `createTime` 而非 `new Date()`。⚠️ 后果：可能把非白名单货单在本地刷成 `FINISHED` 却因 `notSyncMaterialTask`（`SyncMaterialTaskService.java:328`）被拦、未同步 starlord，造成两侧不一致；刷前先确认 `secondType` 与 `replenishment`。异常仅记 error 日志「尝试完成订单任务失败」继续，接口恒返 success，刷失败需查日志。
 
 ### 8.6 配置与开关
 
