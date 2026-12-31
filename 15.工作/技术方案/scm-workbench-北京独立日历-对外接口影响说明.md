@@ -70,3 +70,24 @@ type: 对外接口影响说明
 
 - `figureFactDays` 的 `cityCode` 参数是本次唯一接口签名改动，但**未接入计算**；若业务期望该接口也支持北京口径，需另行补实现（见《测试用例与覆盖范围》缺口 G1）。
 - 北京口径与全国口径的差异只体现在特定日期类型（周末、五一、中高考等），样本项目的考核区间未覆盖这些日期时，两套口径结果一致属正常。
+
+---
+
+## 5. 跨服务影响（starlord / 上游 / 其他服务）
+
+**结论：starlord 与其他服务不受影响，本次不需要改。**
+
+| 方向 | 调用点 | 是否受本次影响 | 依据 |
+|---|---|---|---|
+| starlord → workbench | `ScmWorkbenchManagerImpl.java:51,58` 调 `IndicatorConfigQueryApi.queryAssessmentTime`（4 参）← `EstimatedTimeV2ServiceImpl.java:994,999`（`plusDuration`） | ❌ 签名未改，无影响 | `git diff master...HEAD -- scm-workbench-api` 为空；`IndicatorConfigQueryApi.java:95` 仍 4 参 |
+| workbench → starlord | `EdarStarlordRpc`（16 个方法：taskDetail / queryProjectInScheduleSwitch 等） | ❌ 调用参数未改 | 本分支仅改 3 个文件（HolidayService、EvalScheduleOrderService、ToolController），未动 rpc 包 |
+| workbench → 上游 artisan-construction | `ConstructionScheduleRpcService.getCalendar` / `queryCalendarDay` | ❌ 零改动（日历仍全国一份，无 city 参数） | 技术方案 §5.1；rpc 包 diff 为空 |
+| scm-beiwo → workbench | `IndicatorConfigQueryRpc` 仅调配置查询方法（`indicatorConfigQuery` 等） | ❌ 未涉及日历/考核接口 | `scm-beiwo-rpc/.../IndicatorConfigQueryRpc.java` 无 `queryAssessmentTime` 调用 |
+| OFC / OMS / Kafka | 6 个 MQ handler 在 workbench 内部调 `calculateScheduleIndicatorByEvents` | ❌ MQ 事件结构、topic 未变 | 同上 3 文件改动范围 |
+
+### 5.1 唯一的业务口径遗留（非契约破坏，需业务确认）
+
+- starlord `plusDuration` 在 `switchTime && (圣都 businessModel || Mode 2.5 HOME2_5_MANPOWER)` 时回调 workbench 的 `queryAssessmentTime`（`EstimatedTimeV2ServiceImpl.java:981-1002`）——该接口**仍按全国口径**，未传 `gbCode`/`cityCode`。
+- 本次范围是北京**排程**考核（mode 7）走北京口径；北京非排程（2.5）考核由 starlord 算、workbench 不广播。因此这条链上北京项目继续用全国口径，**可能与 workbench 北京排程考核口径不一致**（技术方案「待确认 5 / 风险 5」）。
+- 若业务要求一致，需另做（技术方案 §5.6 Mode 5 变体）：① `queryAssessmentTime` 加可选 `cityCode`（starlord 传 `taskDispatch.gbCode`）；② starlord `plusDuration` 的 Mode 5 分支接线。**不在本分支范围内。**
+- workbench 内部报表链路 `IndicatorOrderQueryService.java:387/391/399` 仍固定用全国 `indicatorHolidayMap`（属 workbench 内部，非其他服务，同步列为待定项）。

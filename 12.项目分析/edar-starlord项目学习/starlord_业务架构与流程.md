@@ -1,4 +1,4 @@
-![[starlord_业务架构与流程 3.html]]
+![[10.项目整理/业务知识沉淀/fig/starlord_业务架构与流程.html]]
 
 【企微文档】架构师修炼之路
 https://doc.weixin.qq.com/doc/w3_ACkA3wbRANICNEg8DFJB1QqizENLK?scode=AJMA1Qc4AAwfZsbgamAd4AaAbVAHM
@@ -23,4 +23,4 @@ https://doc.weixin.qq.com/doc/w3_ADMAoAaaANQ6Ztk00hcQGeB9XCnrv?scode=AJMA1Qc4AAw
 
 https://doc.weixin.qq.com/doc/w3_ACkA3wbRANICNxewiEI24SpmlYMOF?scode=AJMA1Qc4AAwEQgKPjvAd4AaAbVAHM  【交付调度业务系统】
 
-![[starlord_整装业务流程全景.html]]
+![[10.项目整理/业务知识沉淀/fig/starlord_整装业务流程全景.html]]

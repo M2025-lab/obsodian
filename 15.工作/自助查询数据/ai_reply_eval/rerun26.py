@@ -6,7 +6,7 @@ import json
 import os
 import sys
 import time
-sys.path.insert(0, '/Users/mirror/wiki/10.工作/自助查询数据/ai_reply_eval')
+sys.path.insert(0, '/Users/mirror/wiki/15.工作/自助查询数据/ai_reply_eval')
 from llm_classify import load_token, chat, parse_json, SYSTEM_PROMPT
 
 

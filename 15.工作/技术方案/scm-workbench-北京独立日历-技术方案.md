@@ -132,7 +132,7 @@ if (HolidayService.WORK_DAYS.equals(calculateTime.getScheduleRule().getTimeType(
 
 - `GET /api/init/holiday/figureFactDays` 加可选 `cityCode`（验证北京口径用）。
 - `POST /api/holidayCache/delete`、`POST /api/holidayCache/get` **不加参**（日历数据全国一份，缓存无城市维度）。
-- [[考核/考核改日历SOP（上游改表×删缓存×刷数×验证）]] 增补北京口径说明：北京口径变更（Apollo 北京任务→日期类型配置）→ 刷北京单 → `figureFactDays?cityCode=110000` 验证。
+- [[13.考核/考核改日历SOP（上游改表×删缓存×刷数×验证）]] 增补北京口径说明：北京口径变更（Apollo 北京任务→日期类型配置）→ 刷北京单 → `figureFactDays?cityCode=110000` 验证。
 
 ### 5.6 方案变体：连带 Mode 5（北京2.5过渡期）+ 补齐任务类型拆分
 
@@ -233,3 +233,4 @@ if (switchTime && (Objects.equals(projectOrderDetailBO.getBusinessModel(), Busin
 
 - 2026-12-16：初版（上游加 city_code/北京差异行/Feign 加 city 参数 + 工期 JVM 缓存过滤）。
 - 2026-12-29：**用户澄清**——上游日历不做修改，直接沿用原来的；只为北京新起一套「每个任务对应的日期类型」口径（原套是圣都的）。删除上游 §5.1–§5.3 及对应风险；workbench 侧重写为「口径层城市化」（§5.3/§5.4）；修正 branchCode 取值来源（`projectOrderMap` 的 key 是 Long id，不是 projectOrderId）。
+- 2026-12-30：**实现落地口径变更（以代码为准）**——判定字段由 `branchCode ∈ Apollo 北京分公司码集合` 改为项目 `gbCode`（`OrderHouseDetailDto.gbCode == 110000`），删除分公司名单配置与解析；北京 36 项映射（14 项与全国有差异）直接落 `HolidayService` 代码常量。需求档案/最新口径/验证状态见 [[00.需求/北京日历/北京日历-需求总览]]，接口影响见 [[scm-workbench-北京独立日历-对外接口影响说明]]。

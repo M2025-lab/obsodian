@@ -69,8 +69,8 @@
 | `save-problem/SKILL.md`、`save-problem/scripts/save_problem.py` | `/Users/mirror/Downloads/问题分析skill (1)/save-problem/...` |
 | `roomie-reply/SKILL.md`、`save_reply.py` | `/Users/mirror/Downloads/roomie-reply 2/...` |
 | `order-search-by-name-address/SKILL.md`、查询脚本 | `/Users/mirror/Downloads/order-search-by-name-address 2/...` |
-| `roomie-issue-classify/SKILL.md`、`classify_guard.py` | `/Users/mirror/wiki/10.工作/自助查询数据/ai_reply_eval/roomie-issue-classify/...` |
-| `ORCHESTRATOR_PROMPT.md` | `/Users/mirror/wiki/10.工作/自助查询数据/ai_reply_eval/ORCHESTRATOR_PROMPT.md` |
+| `roomie-issue-classify/SKILL.md`、`classify_guard.py` | `/Users/mirror/wiki/15.工作/自助查询数据/ai_reply_eval/roomie-issue-classify/...` |
+| `ORCHESTRATOR_PROMPT.md` | `/Users/mirror/wiki/15.工作/自助查询数据/ai_reply_eval/ORCHESTRATOR_PROMPT.md` |
 
 同步自检：
 
@@ -158,8 +158,8 @@ Content-Type: application/json
 
 ### 4.4 奥丁与分类评测
 
-- Odin 查询客户端：`10.工作/自助查询数据/ai_reply_eval/odin_client.py`，从本机 Edge 读取登录态，失效时用 CAS TGC 刷新；使用说明见同目录 `README.md`。
-- 数据/评测产物都在 `10.工作/自助查询数据/` 下；临时脚本和中间数据在 `/tmp/odin/`（可能被系统清理，重要结论要落 wiki）。
+- Odin 查询客户端：`15.工作/自助查询数据/ai_reply_eval/odin_client.py`，从本机 Edge 读取登录态，失效时用 CAS TGC 刷新；使用说明见同目录 `README.md`。
+- 数据/评测产物都在 `15.工作/自助查询数据/` 下；临时脚本和中间数据在 `/tmp/odin/`（可能被系统清理，重要结论要落 wiki）。
 - 分类评测脚本：`llm_classify.py`（8 类决策树 + 调用 WorkBuddy 流式 API）、`classify_guard.py`、`baseline_4type.py` 等。
 - WorkBuddy API：`https://copilot.tencent.com/v2/chat/completions`，模型 `deepseek-v4.1-flash`，仅支持 stream，token 在 `~/.dsh/.credentials.yaml`。
 
@@ -215,7 +215,7 @@ python3 '/Users/mirror/wiki/80.日报周报/tools/append_worklog.py' --text '做
 ## 7. 重要文件与临时资料索引
 
 - Skill 交付：`/Users/mirror/Desktop/roomie-skills/`
-- 评估与文档：`/Users/mirror/wiki/10.工作/自助查询数据/`
+- 评估与文档：`/Users/mirror/wiki/15.工作/自助查询数据/`
   - 群聊记录/回复/准确率/错配清单/分类体系评估（`roomie_*.{md,csv,json}`）
   - `ai_reply_eval/`：Odin 客户端、评测脚本、8 类评测文档、classify Skill 副本
 - 临时目录：`/tmp/odin/`

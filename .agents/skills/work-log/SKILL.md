@@ -30,7 +30,7 @@ description: 工作日志记录与周报素材提取。当完成一项工作需�
 示例（现有日志风格）：
 
 ```
-- 写《scm-workbench-北京独立日历-技术方案》（`10.工作/技术方案/`）：上游 construction_calendar 加 city_code + 北京增量覆盖行 + queryCalendarDay 加 city 参数 merge（北京优先）；12 项改动清单 + 6 项风险 + 4 个待确认问题
+- 写《scm-workbench-北京独立日历-技术方案》（`15.工作/技术方案/`）：上游 construction_calendar 加 city_code + 北京增量覆盖行 + queryCalendarDay 加 city 参数 merge（北京优先）；12 项改动清单 + 6 项风险 + 4 个待确认问题
 - 实现猜你想搜缓存联动保存回复（eden-agenda）：GuessSearchService 新增 addQuestionReply 按单号读改写缓存；MsgAnalyzeReplySaveService.saveReply 落库后 try-catch 联动（失败只 warn）；GuessSearchServiceTest 9 用例全绿
 ```
 

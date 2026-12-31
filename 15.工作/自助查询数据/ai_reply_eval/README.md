@@ -9,7 +9,7 @@
 ## 目录结构
 
 ```
-10.工作/自助查询数据/ai_reply_eval/
+15.工作/自助查询数据/ai_reply_eval/
 ├── odin_client.py    通用奥丁客户端（本机 Edge 登录态 + SQL 分页拉全量）
 ├── prepare.py        拉三张表 + 生成 issue↔群消息候选对齐表
 ├── summarize.py      合并人工/模型判定 → report.md/csv/json
@@ -32,7 +32,7 @@
 ## 第 1 步：数据准备
 
 ```bash
-cd 10.工作/自助查询数据/ai_reply_eval
+cd 15.工作/自助查询数据/ai_reply_eval
 python3 prepare.py \
   --pt 20261222000000 \
   --groups 10955614809219144,10774717501081223 \

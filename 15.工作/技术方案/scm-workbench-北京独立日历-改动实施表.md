@@ -44,3 +44,4 @@ type: 改动实施表
 
 - 2026-12-17：初版（依赖上游加 city 参数，含 RPC 透传/缓存 key 城市段/加载点按 branchCode 取日历）。
 - 2026-12-29：用户澄清——上游日历不改；改为主方案只动口径层（`resolveCityCode` + `beijingIndicatorHolidayMap` 新建 + `figureCore` 二级查表），删除 RPC 透传行/缓存 key 城市段/加载点取城市日历行；修正 branchCode 取值来源（`projectOrderMap` key 是 Long id，不是 projectOrderId）。
+- 2026-12-30：**实现落地口径变更（以代码为准）**——判定改项目 `gbCode`（`OrderHouseDetailDto.gbCode == 110000`），删 Apollo 分公司名单；北京 36 项映射落 `HolidayService` 代码常量；本表一、二节 branchCode/Apollo 项已过期，详见 [[00.需求/北京日历/北京日历-需求总览]]。

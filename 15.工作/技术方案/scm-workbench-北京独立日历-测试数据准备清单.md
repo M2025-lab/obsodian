@@ -84,8 +84,8 @@ SELECT * FROM scm_workbench.dic_branch_company WHERE branch_company_code = 'V201
 `indicator_holiday` 表有 2026 年数据（元旦、周末等，`holiday_year=2026`）。运行时日历走上游 RPC `constructionScheduleRpcService.getCalendar(year)`（`HolidayService.java:223-246`，Redis key 形如 `202420262027_holiday_`），执行前置刷新确认：
 
 ```bash
-curl -X POST "http://<HOST>/api/holidayCache/delete"
-curl -X POST "http://<HOST>/api/holidayCache/get"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/delete"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/get"
 ```
 `get` 返回非空 JSON 即就绪。
 
@@ -95,21 +95,21 @@ curl -X POST "http://<HOST>/api/holidayCache/get"
 
 ```bash
 # 1) 刷新日历缓存
-curl -X POST "http://<HOST>/api/holidayCache/delete"
-curl -X POST "http://<HOST>/api/holidayCache/get"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/delete"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/get"
 
 # 2) 触发北京样本 + 非北京对照重算（注意限制 2：北京样本可能需先开排程开关）
-curl -X POST "http://<HOST>/api/refresh/eval/schedule/projectOrder" \
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/refresh/eval/schedule/projectOrder" \
   -H "Content-Type: application/json" \
   -d '["826030315000004904","826012222000000051"]'
 
 # 3) 查考核结果对比
-curl "http://<HOST>/api/tool/projectAssessment?projectOrderId=826030315000004904"
-curl "http://<HOST>/api/tool/projectAssessment?projectOrderId=826012222000000051"
+curl "http://scm-workbench.pandi.ttb.test.ke.com/api/tool/projectAssessment?projectOrderId=826030315000004904"
+curl "http://scm-workbench.pandi.ttb.test.ke.com/api/tool/projectAssessment?projectOrderId=826012222000000051"
 
 # 4) figureFactDays 兼容性回归（2026-06-05 周五 ~ 06-09 周二，跨周末）
-curl "http://<HOST>/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1"
-curl "http://<HOST>/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1&cityCode=110000"
+curl "http://scm-workbench.pandi.ttb.test.ke.com/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1"
+curl "http://scm-workbench.pandi.ttb.test.ke.com/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1&cityCode=110000"
 ```
 
 ---

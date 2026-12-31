@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, "/Users/mirror/.claude/skills/drawio-diagram/scripts")
 from drawio_builder import Drawio
 
-d = Drawio(grid=10, save_dir="/Users/mirror/wiki/文稿/drawio输出/")
+d = Drawio(grid=10, save_dir="/Users/mirror/wiki/00.需求/roomie/drawio输出/")
 
 TITLE_X = 60
 d.title("roomie_msg_issue.status 状态机全景", TITLE_X, 20)

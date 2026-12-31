@@ -128,7 +128,7 @@ created: 2026-12-22
 ## 八、一键执行
 
 ```bash
-cd "10.工作/技术方案/衣柜橱木台账对账SOP/scripts"
+cd "15.工作/技术方案/衣柜橱木台账对账SOP/scripts"
 
 # 1) 下载四个台账（Edge 已登录 kdocs 的前提下）
 ./download_kdocs.sh

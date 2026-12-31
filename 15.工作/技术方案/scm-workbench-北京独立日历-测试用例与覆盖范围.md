@@ -15,17 +15,17 @@ type: 测试用例与覆盖范围
 
 ---
 
-## 0. 执行前需确认的参数（【待填】，本文不臆造）
+## 0. 执行前参数（已实测回填，2026-12-30）
 
-测试环境的域名、样本项目号无法从代码确定，执行前请补齐下表；**未确认前不得把「待填」当作真实值使用**。
+测试环境已部署可用，以下为本次实测确认值：
 
 | 参数 | 获取方式 | 填写值 |
 |---|---|---|
-| `<HOST>` 测试环境域名 | `doc/http/http-client.env.json`（如 `scm-workbench.liuwenqiang015.ttb.test.ke.com`）或实际部署域名 | 【待填】 |
-| `<BJ_PROJECT_ORDER_ID>` 北京样本项目 ID | 从测试库挑选：`house_detail.gb_code = 110000`，且考核时间落在周末/五一/中高考附近 | 【待填】 |
-| `<NON_BJ_PROJECT_ORDER_ID>` 非北京对照项目 ID | 从测试库挑选：`house_detail.gb_code != 110000`（如上海 `310000`），其它条件与北京样本尽量接近 | 【待填】 |
-| `<GBCODE_MISSING_PROJECT_ORDER_ID>` 缺失 gbCode 样本（可选） | 从测试库挑选：`house_detail.gb_code IS NULL`，用于验证回退全国口径 | 【待填】 |
-| 日历数据源是否就绪 | `POST /api/holidayCache/get` 返回非空 JSON（`yyyy-MM-dd` → bitmask） | 【待填】 |
+| `<HOST>` 测试环境域名 | 实际部署域名 | `http://scm-workbench.pandi.ttb.test.ke.com` |
+| `<BJ_PROJECT_ORDER_ID>` 北京样本项目 ID | 测试库 `qvyv='北京'` + `branch_code='V201601528'` + `super_order.gb_code=110000`（唯一），且有排程考核记录 | `826030315000004904`（备用：`826052514000004100`、`826052715000003707`、`826061214000004023`） |
+| `<NON_BJ_PROJECT_ORDER_ID>` 非北京对照项目 ID | 测试库 `qvyv=重庆`、`branch_code='V201800236'`、有真实排程考核记录 | `826012222000000051`（备用：`826122516000002623`） |
+| `<GBCODE_MISSING_PROJECT_ORDER_ID>` 缺失 gbCode 样本（可选） | 测试库 `super_order.gb_code` 为空且有排程考核记录 | 未坐实（`super_order` 同项目多订单 `gb_code` 混杂，以触发时日志 `未获取到项目gbCode` warn 为准） |
+| 日历数据源是否就绪 | `POST /api/holidayCache/get` 返回非空 JSON（`yyyy-MM-dd` → bitmask） | ✅ 已就绪：1461 天（2024–2027，2026 全年 365 天） |
 
 > 口径说明：北京/全国口径**由项目自身的 `OrderHouseDetailDto.gbCode` 决定**（`110000` → 北京，其它或 `null` → 全国），不再依赖 Apollo 分公司名单配置。因此测试环境做「北京 vs 全国」对比时，需使用两个不同的样本项目，而不是改配置开关。
 
@@ -130,7 +130,7 @@ mvn -q -pl scm-workbench-service -am test \
 
 ## 4. 测试环境可执行用例（部署后执行）
 
-> 全部请求以 `<HOST>` 为前缀。执行前先完成第 0 节参数填写与第 4.1 节前置准备。
+> 本文命令中的 host 已按实测环境回填为 `http://scm-workbench.pandi.ttb.test.ke.com`（第 0 节参数表）。执行前先完成第 4.1 节前置准备。
 > 「实际结果」列请在测试环境执行后填写，并附响应/日志/DATABUS 截图。
 
 ### 4.1 前置准备
@@ -139,8 +139,8 @@ mvn -q -pl scm-workbench-service -am test \
 2. 刷新节假日缓存（避免旧缓存影响）：
 
 ```bash
-curl -X POST "http://<HOST>/api/holidayCache/delete"
-curl -X POST "http://<HOST>/api/holidayCache/get"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/delete"
+curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/holidayCache/get"
 ```
    预期：`get` 返回 `ResultDTO` 且 `data` 为非空 JSON 字符串（键 `yyyy-MM-dd`，值为 bitmask 之和，由 `ConstructionScheduleService.java:121-136` 生成）。若为空，需先确认上游 `constructionScheduleRpcService.getCalendar(year)` 有数据。
 
@@ -153,9 +153,9 @@ curl -X POST "http://<HOST>/api/holidayCache/get"
 | **E01 北京项目命中** | 验证 `gbCode=110000` 解析为北京口径 | 触发 `<BJ_PROJECT_ORDER_ID>` 排程考核（E04） | 按北京口径计算；`gbCode` 非空，无 `未获取到项目gbCode` warn | `EvalScheduleOrderService.java:179-183, 221-231` |
 | **E02 非北京项目对照** | 验证非北京 `gbCode` 走全国口径 | 触发 `<NON_BJ_PROJECT_ORDER_ID>` 排程考核（E04） | 按 `indicatorHolidayMap` 全国口径计算，考核时间不受北京口径影响 | `EvalScheduleOrderService.java:459-470` |
 | **E03 gbCode 缺失回退** | 验证无 gbCode 时按全国口径 | 触发 `<GBCODE_MISSING_PROJECT_ORDER_ID>`（可选） | 日志出现 `doScheduleEval未获取到项目gbCode` warn，按全国口径计算，无异常 | `EvalScheduleOrderService.java:182-183` |
-| **E04 排程考核重算（主入口）** | 触发北京/全国口径实际计算 | `curl -X POST "http://<HOST>/api/refresh/eval/schedule/projectOrder" -H "Content-Type: application/json" -d '["<BJ_PROJECT_ORDER_ID>"]'`（再对 `<NON_BJ_PROJECT_ORDER_ID>` 执行一次） | 返回 `ResultDTO.success()`，无 `排程考核后门计算失败`；考核时间按对应项目城市口径写入 | `ToolController.java:231-265` → `EvalScheduleOrderService.java:129-170` |
-| **E05 考核结果查询与比对** | 验证最终考核时间差异 | `curl "http://<HOST>/api/tool/projectAssessment?projectOrderId=<BJ_PROJECT_ORDER_ID>"`（及非北京样本） | 对比北京样本（E01）与非北京样本（E02）落在周末/五一/中高考附近节点的 `tasks[].conditions[].expectCompTime` / `tasks[].assessmentEndTime`：北京按 `beijingIndicatorHolidayMap` 顺延，非北京按 `SCHEDULE_NORMAL_BITMASK` 顺延 | `ToolController.java:409-419`、`ToolService.java:289-`、`ToolService.java:531-558` |
-| **E06 全国口径回归（figureFactDays）** | 验证新增可选参数不破坏旧调用 | `curl "http://<HOST>/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1"`；再用同一请求加 `&cityCode=110000` | 两次均正常返回 int，且**结果相同**（因 `cityCode` 当前未接入计算，见 G1） | `ToolController.java:127-148` |
+| **E04 排程考核重算（主入口）** | 触发北京/全国口径实际计算 | `curl -X POST "http://scm-workbench.pandi.ttb.test.ke.com/api/refresh/eval/schedule/projectOrder" -H "Content-Type: application/json" -d '["<BJ_PROJECT_ORDER_ID>"]'`（再对 `<NON_BJ_PROJECT_ORDER_ID>` 执行一次） | 返回 `ResultDTO.success()`，无 `排程考核后门计算失败`；考核时间按对应项目城市口径写入 | `ToolController.java:231-265` → `EvalScheduleOrderService.java:129-170` |
+| **E05 考核结果查询与比对** | 验证最终考核时间差异 | `curl "http://scm-workbench.pandi.ttb.test.ke.com/api/tool/projectAssessment?projectOrderId=<BJ_PROJECT_ORDER_ID>"`（及非北京样本） | 对比北京样本（E01）与非北京样本（E02）落在周末/五一/中高考附近节点的 `tasks[].conditions[].expectCompTime` / `tasks[].assessmentEndTime`：北京按 `beijingIndicatorHolidayMap` 顺延，非北京按 `SCHEDULE_NORMAL_BITMASK` 顺延 | `ToolController.java:409-419`、`ToolService.java:289-`、`ToolService.java:531-558` |
+| **E06 全国口径回归（figureFactDays）** | 验证新增可选参数不破坏旧调用 | `curl "http://scm-workbench.pandi.ttb.test.ke.com/api/init/holiday/figureFactDays?startTime=2026-06-05%2000:00:00&endTime=2026-06-09%2000:00:00&timeType=2&holidayType=1"`；再用同一请求加 `&cityCode=110000` | 两次均正常返回 int，且**结果相同**（因 `cityCode` 当前未接入计算，见 G1） | `ToolController.java:127-148` |
 | **E07 缓存健壮性** | 删除/重建缓存后计算一致 | 依次执行 4.1 的 delete → get → E04 → E05 | 无异常；结果与缓存存在时一致 | `HolidayService.java:206-246` |
 
 > **E05 判定要点**：北京口径与全国口径的**差异只出现在特定日期类型**（周末、五一、中高考等）。因此两个样本项目的考核时间区间须覆盖这些日期，否则两套口径结果相同属正常。判定依据是 `HolidayService.java:170-195` 的映射与 `RuleUnit.figureAssessmentTime`（`RuleUnit.java:63-94`），可参考第 3.1 节 U09–U15 的具体日期算例。
