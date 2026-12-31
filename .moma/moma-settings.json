@@ -175,7 +175,7 @@
     "chat-view-placement-v1",
     "homepage-native-import-v1"
   ],
-  "lastGrayReleaseCheck": 1798682383843,
+  "lastGrayReleaseCheck": 1798715869461,
   "voiceRecording": {
     "storageMode": "text",
     "storagePath": "/录音目录"
@@ -185,7 +185,7 @@
   "momaCliGrayEnabled": true,
   "realtimeAsrEnabled": true,
   "remoteAgentConfig": {
-    "fetchedAt": 1798682383720,
+    "fetchedAt": 1798713961175,
     "fetchedPluginVersion": "0.3.37",
     "envVars": {
       "claude": {
@@ -195,7 +195,7 @@
       }
     }
   },
-  "workbenchAutoOpenDismissed": false,
+  "workbenchAutoOpenDismissed": true,
   "hostAuthSelfHealGrayEnabled": true,
   "homepageEnabled": true,
   "lastGrayReleaseDismiss": 1795078916222,

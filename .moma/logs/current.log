@@ -71,3 +71,182 @@
 09:59:58 [ERROR] [Claudian Sync moma auto-install] failed {"error":"CLI exited with code 1"}
 09:59:58 [INFO] [MomaHttpClient] ← {"method":"POST","status":200,"url":"https://next.ke.com/ob/api/telemetry/plugin"}
 09:59:59 [INFO] [Claudian Sync moma-provision] skip (startup already handled) {"version":"0.3.37"}
+10:04:45 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:04:45 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:09:45 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:09:45 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:14:45 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:14:45 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:19:45 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:19:45 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:24:45 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:24:45 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:31:29 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+10:31:30 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/space/proxy/api/v1/spaces"}
+11:01:24 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+11:01:28 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+11:01:28 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+11:01:29 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+11:01:29 [INFO] [moma debug] plugin-settings success
+12:01:24 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+12:01:28 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+12:01:28 [INFO] [auth-credential] refresh {"url":"https://next.ke.com/ob/api/auth/credential/refresh"}
+12:01:29 [INFO] [auth-credential] refresh success, generation=undefined
+12:01:29 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+12:01:30 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+12:01:30 [INFO] [moma debug] plugin-settings success
+13:16:47 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+13:16:51 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+13:16:51 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+13:16:51 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+13:16:51 [INFO] [moma debug] plugin-settings success
+14:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+14:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+14:17:49 [INFO] [auth-credential] refresh {"url":"https://next.ke.com/ob/api/auth/credential/refresh"}
+14:17:49 [INFO] [auth-credential] refresh success, generation=undefined
+14:17:49 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+14:17:51 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+14:17:51 [INFO] [moma debug] plugin-settings success
+15:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+15:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+15:17:49 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+15:17:49 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+15:17:49 [INFO] [moma debug] plugin-settings success
+16:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+16:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+16:17:49 [INFO] [auth-credential] refresh {"url":"https://next.ke.com/ob/api/auth/credential/refresh"}
+16:17:50 [INFO] [auth-credential] refresh success, generation=undefined
+16:17:50 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+16:17:51 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+16:17:51 [INFO] [moma debug] plugin-settings success
+17:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+17:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+17:17:49 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+17:17:49 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+17:17:49 [INFO] [moma debug] plugin-settings success
+18:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+18:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+18:17:49 [INFO] [auth-credential] refresh {"url":"https://next.ke.com/ob/api/auth/credential/refresh"}
+18:17:50 [INFO] [auth-credential] refresh success, generation=undefined
+18:17:50 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+18:17:51 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+18:17:51 [INFO] [moma debug] plugin-settings success
+18:44:00 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:44:02 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:44:03 [INFO] [PreviewBundleTrace] {"at":"2026-12-31T10:44:03.346Z","instanceId":"0365133b-e4a3-4af4-a380-76d3dc1cd945","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"scheduled-after-view-ready"}
+18:44:03 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/workbench/tabs"}
+18:44:07 [INFO] [ObsidianTransport] {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models?channel=claude&model=deepseek-v4-pro-ga","status":200,"body":"{\"errno\":0,\"error\":\"success\",\"data\":{\"models\":[{\"model\":\"auto\",\"aliasName\":\"auto\",\"tag\":\"\",\"multiplier\":1,\"description\":\"\",\"promptHint\":\"\",\"icon\":\"\",\"active\":true},{\"model\":\"GLM-5.3-Flash\",\"aliasName\":\"GLM-5.3-Flash\",\"tag\":\"\",\"multiplier\":0.1,\"description\":\"智谱新一代高速多模态模型，适合日常问答和高并发场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_160244_122/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.3\",\"aliasName\":\"GLM-5.3\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"旗舰模型，擅长复杂软件工程与长程 Agent 任务\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190433_032/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.2\",\"aliasName\":\"GLM-5.2-hs\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"一款稳定可靠的通用模型，擅长复杂推理、长文本理解和结构化内容生成，支持工具调用，适合智能问答、知识分析及业务 Agent 场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190700_418/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"deepseek-v4-pro-ga\",\"aliasName\":\"deepseek-v4-pro-ga\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"DeepSeek 专业模型，适合深度推理、代码和复杂分析。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193322_545/deepseek.jpg\",\"active\":false},{\"model\":\"doubao-seed-2.1-pro\",\"aliasName\":\"doubao-seed-2.1-pro\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"综合型多模态模型，擅长复杂指令理解、视觉分析和内容生成，支持工具调用与批量推理，适合多模态应用及业务自动化场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193445_002/Doubao%20%28%E8%B1%86%E5%8C%85%29%20Logo%20-%20Colored%20-%20244x256%20-%20zonalogo.jpg\",\"active\":false},{\"model\":\"qwen3.8-max\",\"aliasName\":\"qwen3.8-max\",\"tag\":\"深度推理\",\"multiplier\":1.33,\"description\":\"适合高质量推理、多模态理解和复杂…(truncated)
+18:44:07 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:44:07 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/workbench/tabs"}
+18:44:09 [INFO] [ObsidianTransport] {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models?channel=claude&model=deepseek-v4-pro-ga","status":200,"body":"{\"errno\":0,\"error\":\"success\",\"data\":{\"models\":[{\"model\":\"auto\",\"aliasName\":\"auto\",\"tag\":\"\",\"multiplier\":1,\"description\":\"\",\"promptHint\":\"\",\"icon\":\"\",\"active\":true},{\"model\":\"GLM-5.3-Flash\",\"aliasName\":\"GLM-5.3-Flash\",\"tag\":\"\",\"multiplier\":0.1,\"description\":\"智谱新一代高速多模态模型，适合日常问答和高并发场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_160244_122/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.3\",\"aliasName\":\"GLM-5.3\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"旗舰模型，擅长复杂软件工程与长程 Agent 任务\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190433_032/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.2\",\"aliasName\":\"GLM-5.2-hs\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"一款稳定可靠的通用模型，擅长复杂推理、长文本理解和结构化内容生成，支持工具调用，适合智能问答、知识分析及业务 Agent 场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190700_418/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"deepseek-v4-pro-ga\",\"aliasName\":\"deepseek-v4-pro-ga\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"DeepSeek 专业模型，适合深度推理、代码和复杂分析。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193322_545/deepseek.jpg\",\"active\":false},{\"model\":\"doubao-seed-2.1-pro\",\"aliasName\":\"doubao-seed-2.1-pro\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"综合型多模态模型，擅长复杂指令理解、视觉分析和内容生成，支持工具调用与批量推理，适合多模态应用及业务自动化场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193445_002/Doubao%20%28%E8%B1%86%E5%8C%85%29%20Logo%20-%20Colored%20-%20244x256%20-%20zonalogo.jpg\",\"active\":false},{\"model\":\"qwen3.8-max\",\"aliasName\":\"qwen3.8-max\",\"tag\":\"深度推理\",\"multiplier\":1.33,\"description\":\"适合高质量推理、多模态理解和复杂…(truncated)
+18:44:09 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:44:10 [INFO] [PreviewBundleTrace] {"at":"2026-12-31T10:44:10.542Z","instanceId":"0365133b-e4a3-4af4-a380-76d3dc1cd945","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"bootstrap-start"}
+18:44:10 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+18:44:10 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+18:44:11 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+18:44:11 [INFO] [moma debug] plugin-settings success
+18:44:11 [INFO] [PreviewBundleTrace] {"at":"2026-12-31T10:44:11.231Z","instanceId":"0365133b-e4a3-4af4-a380-76d3dc1cd945","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"config-received","enabled":true,"configVersion":"0.3.37","configBuildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766"}
+18:46:00 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+18:46:00 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:46:00 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+18:46:00 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+18:46:01 [INFO] [ObsidianTransport] {"method":"GET","url":"https://next.ke.com/ob/api/model/switchable-models?channel=claude","status":200,"body":"{\"errno\":0,\"error\":\"success\",\"data\":{\"models\":[{\"model\":\"auto\",\"aliasName\":\"auto\",\"tag\":\"\",\"multiplier\":1,\"description\":\"\",\"promptHint\":\"\",\"icon\":\"\",\"active\":true},{\"model\":\"GLM-5.3-Flash\",\"aliasName\":\"GLM-5.3-Flash\",\"tag\":\"\",\"multiplier\":0.1,\"description\":\"智谱新一代高速多模态模型，适合日常问答和高并发场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_160244_122/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.3\",\"aliasName\":\"GLM-5.3\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"旗舰模型，擅长复杂软件工程与长程 Agent 任务\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190433_032/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"GLM-5.2\",\"aliasName\":\"GLM-5.2-hs\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"一款稳定可靠的通用模型，擅长复杂推理、长文本理解和结构化内容生成，支持工具调用，适合智能问答、知识分析及业务 Agent 场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_190700_418/%E6%99%BA%E6%99%AE.jpg\",\"active\":false},{\"model\":\"deepseek-v4-pro-ga\",\"aliasName\":\"deepseek-v4-pro-ga\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"DeepSeek 专业模型，适合深度推理、代码和复杂分析。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193322_545/deepseek.jpg\",\"active\":false},{\"model\":\"doubao-seed-2.1-pro\",\"aliasName\":\"doubao-seed-2.1-pro\",\"tag\":\"\",\"multiplier\":1.0,\"description\":\"综合型多模态模型，擅长复杂指令理解、视觉分析和内容生成，支持工具调用与批量推理，适合多模态应用及业务自动化场景。\",\"promptHint\":\"\",\"icon\":\"https://img.ljcdn.com/moma-img/image/uploads/user/20261013_193445_002/Doubao%20%28%E8%B1%86%E5%8C%85%29%20Logo%20-%20Colored%20-%20244x256%20-%20zonalogo.jpg\",\"active\":false},{\"model\":\"qwen3.8-max\",\"aliasName\":\"qwen3.8-max\",\"tag\":\"深度推理\",\"multiplier\":1.33,\"description\":\"适合高质量推理、多模态理解和复杂任务。\",\"promptHint\":\"\"…(truncated)
+18:46:01 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/model/switchable-models"}
+18:46:01 [INFO] [moma debug] plugin-settings success
+18:46:01 [INFO] [moma debug] remote-config-sync audioFileRecognition identical to cache
+18:46:01 [INFO] [moma debug] remote-config-sync fileShare identical to cache
+18:46:01 [INFO] [moma debug] remote-config-sync quota identical to cache
+18:46:01 [INFO] [moma debug] remote-agent-config applied {"providers":{"claude":["CLAUDE_CODE_AUTO_COMPACT_WINDOW","CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC","CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS"]},"affectedProviderIds":[]}
+18:46:01 [INFO] [moma debug] remote-config-sync payload identical to cache, no live restart needed
+18:46:01 [INFO] [Claudian Sync moma auto-install] skip (startup already handled)
+18:46:01 [INFO] [Claudian Sync moma-provision] skip (startup already handled) {"version":"0.3.37"}
+18:46:01 [INFO] [PreviewBundleTrace] {"at":"2026-12-31T10:46:01.339Z","instanceId":"0365133b-e4a3-4af4-a380-76d3dc1cd945","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"cache-verified"}
+18:46:01 [INFO] [PreviewBundleTrace] {"at":"2026-12-31T10:46:01.339Z","instanceId":"0365133b-e4a3-4af4-a380-76d3dc1cd945","pluginVersion":"0.3.37","buildId":"0.3.37+production+0cf310de-d488-41af-9948-45591a23c766","event":"bundle-ready"}
+18:46:29 [moma debug] buildTurnSubmission {
+  "contentLength": 54,
+  "turnRequest": {
+    "textLength": 54,
+    "hasSkillInvocation": false,
+    "hasSkillPromptPrefix": false,
+    "hasEditorSelection": false,
+    "hasBrowserSelection": false,
+    "hasCanvasSelection": false
+  }
+}
+18:46:29 [moma debug] ColdStartQuery 开始，输入长度: 120
+18:46:29 [INFO] [auth-credential] ensureForQuery {"now":1798713989626,"at":"…lAdc6Q","rt":"…jhxkqg","accessExpiresAt":1798719470140,"refreshExpiresAt":1798798670140,"atDiffSec":5481,"rtDiffSec":84681,"sinceLastSavedSec":1720}
+18:46:29 [INFO] [auth-credential] ensureForQuery decision {"accessNearExpiry":false,"refreshExpired":false}
+18:46:29 [INFO] [auth-credential] ensureForQuery at still valid, returning cached
+18:46:29 [moma debug] ColdStartQuery model: claude-haiku-4-5 | loadUserSettings: true
+18:46:29 [moma debug] ColdStartQuery momaFlagSettings 已注入
+18:46:29 [INFO] [moma debug] 启动 Claude CLI 子进程 {"originalCommand":"/opt/homebrew/bin/claude","originalArgs":["--output-format","stream-json","--verbose","--input-format","stream-json","--thinking","disabled","--model","claude-haiku-4-5","--tools","","--setting-sources=user,project","--permission-mode","bypassPermissions","--allow-dangerously-skip-permissions","--no-session-persistence","--settings","{\"env\":{\"ANTHROPIC_BASE_URL\":\"https://next.ke.com/ob/api\",\"ANTHROPIC_API_KEY\":\"[redacted]\",\"ANTHROPIC_AUTH_TOKEN\":\"[redacted]\",\"ANTHROPIC_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_HAIKU_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_SONNET_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_OPUS_MODEL\":\"auto\",\"ANTHROPIC_CUSTOM_HEADERS\":\"[redacted]\",\"CLAUDE_CODE_AUTO_COMPACT_WINDOW\":\"800000\",\"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\":\"1\",\"CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS\":\"1\"}}"],"resolvedCommand":"/opt/homebrew/bin/claude","resolvedArgs":["--output-format","stream-json","--verbose","--input-format","stream-json","--thinking","disabled","--model","claude-haiku-4-5","--tools","","--setting-sources=user,project","--permission-mode","bypassPermissions","--allow-dangerously-skip-permissions","--no-session-persistence","--settings","{\"env\":{\"ANTHROPIC_BASE_URL\":\"https://next.ke.com/ob/api\",\"ANTHROPIC_API_KEY\":\"[redacted]\",\"ANTHROPIC_AUTH_TOKEN\":\"[redacted]\",\"ANTHROPIC_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_HAIKU_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_SONNET_MODEL\":\"auto\",\"ANTHROPIC_DEFAULT_OPUS_MODEL\":\"auto\",\"ANTHROPIC_CUSTOM_HEADERS\":\"[redacted]\",\"CLAUDE_CODE_AUTO_COMPACT_WINDOW\":\"800000\",\"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\":\"1\",\"CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS\":\"1\"}}"],"cwd":"/Users/mirror/wiki","platform":"darwin","path":{"key":"PATH","length":381,"preview":["/opt/homebrew/bin","/Users/mirror/.local/bin","/Users/mirror/.npm-global/bin","/Users/mirror/.npm-packages/bin","/Users/mirror/.bun/bin"]},"windowsVerbatimArguments":false,"stderr":"pipe","ANTHROPIC_BASE_URL":…(truncated)
+18:46:29 [INFO] [moma debug] 子进程已启动 PID {"command":"/opt/homebrew/bin/claude","pid":1218,"resume":"(none)"}
+18:46:29 【发送给 Provider SDK 的 Prompt】
+@80.日报周报/周报/周报-20261228-20270103.md 按照我们之前的习惯，改写下这周的周报
+18:46:29 [INFO] [auth-credential] ensureForQuery {"now":1798713989703,"at":"…lAdc6Q","rt":"…jhxkqg","accessExpiresAt":1798719470140,"refreshExpiresAt":1798798670140,"atDiffSec":5480,"rtDiffSec":84680,"sinceLastSavedSec":1720}
+18:46:29 [INFO] [auth-credential] ensureForQuery decision {"accessNearExpiry":false,"refreshExpired":false}
+18:46:29 [INFO] [auth-credential] ensureForQuery at still valid, returning cached
+18:46:29 [INFO] [claude-runtime] requireMomaAT obtained {"obtained":"…lAdc6Q","claudeCodeVersion":"2.1.206"}
+18:46:29 [INFO] [claude-runtime] requireMomaAT after push {"settingsAt":"…lAdc6Q","claudeCodeVersion":"2.1.206"}
+18:46:29 [INFO] [moma debug] 启动 Claude CLI 子进程 {"originalCommand":"/opt/homebrew/bin/claude","originalArgs":["--output-format","stream-json","--verbose","--input-format","stream-json","--model","deepseek-v4-pro-ga","--permission-prompt-tool","stdio","--disallowedTools","WebSearch,Task(statusline-setup)","--setting-sources=user,project","--permission-mode","bypassPermissions","--allow-dangerously-skip-permissions","--include-partial-messages","--settings","{\"env\":{\"ANTHROPIC_BASE_URL\":\"https://next.ke.com/ob/api\",\"ANTHROPIC_API_KEY\":\"[redacted]\",\"ANTHROPIC_AUTH_TOKEN\":\"[redacted]\",\"ANTHROPIC_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_HAIKU_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_SONNET_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_OPUS_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_CUSTOM_HEADERS\":\"[redacted]\",\"CLAUDE_CODE_AUTO_COMPACT_WINDOW\":\"800000\",\"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\":\"1\",\"CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS\":\"1\",\"ANTHROPIC_CUSTOM_MODEL_OPTION\":\"deepseek-v4-pro-ga\",\"CLAUDE_CODE_GATEWAY_HINT_HEADERS\":\"[redacted]\"}}"],"resolvedCommand":"/opt/homebrew/bin/claude","resolvedArgs":["--output-format","stream-json","--verbose","--input-format","stream-json","--model","deepseek-v4-pro-ga","--permission-prompt-tool","stdio","--disallowedTools","WebSearch,Task(statusline-setup)","--setting-sources=user,project","--permission-mode","bypassPermissions","--allow-dangerously-skip-permissions","--include-partial-messages","--settings","{\"env\":{\"ANTHROPIC_BASE_URL\":\"https://next.ke.com/ob/api\",\"ANTHROPIC_API_KEY\":\"[redacted]\",\"ANTHROPIC_AUTH_TOKEN\":\"[redacted]\",\"ANTHROPIC_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_HAIKU_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_SONNET_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_DEFAULT_OPUS_MODEL\":\"deepseek-v4-pro-ga\",\"ANTHROPIC_CUSTOM_HEADERS\":\"[redacted]\",\"CLAUDE_CODE_AUTO_COMPACT_WINDOW\":\"800000\",\"CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC\":\"1\",\"CLAUDE_CODE_DISABL…(truncated)
+18:46:29 [INFO] [moma debug] 子进程已启动 PID {"command":"/opt/homebrew/bin/claude","pid":1219,"resume":"(none)"}
+18:46:29 [INFO] [claude-runtime] ensureSendPathAuth {"hostAuthSelfHealEnabled":true,"hasConfig":true,"claudeCodeVersion":"2.1.206"}
+18:46:29 [INFO] [claude-model-switch] {"phase":"skipped","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":null,"backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"diagnosticId":"switch-mybfv903-1","previousModel":"deepseek-v4-pro-ga","targetModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"thinkingBudget":"off","effortLevel":"low","observationScope":"sdk_control","reason":"same_model"}
+18:46:30 [INFO] [moma debug] Claude stderr {"pid":1218,"text":"Ignoring 53 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects[\"/Users/mirror/wiki\"].hasTrustDialogAccepted: true in /Users/mirror/.claude.json.\n"}
+18:46:30 [INFO] [moma debug] Claude stderr {"pid":1219,"text":"Ignoring 53 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects[\"/Users/mirror/wiki\"].hasTrustDialogAccepted: true in /Users/mirror/.claude.json.\n"}
+18:46:31 [INFO] [claude-model-switch] {"phase":"query_route","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":null,"backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"route":"persistent","targetModel":"deepseek-v4-pro-ga","configModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"observationScope":"sdk_control"}
+18:46:33 [INFO] [moma debug] 子进程已退出 {"command":"/opt/homebrew/bin/claude","code":0,"signal":null}
+18:46:39 [INFO] [moma debug] 子进程仍在运行 {"command":"/opt/homebrew/bin/claude","pid":1219,"killed":false,"exitCode":null,"stdinWritableEnded":false,"stdinDestroyed":false,"stdoutDestroyed":false,"stderrDestroyed":false}
+18:51:59 [moma debug] buildTurnSubmission {
+  "contentLength": 35,
+  "turnRequest": {
+    "textLength": 35,
+    "hasSkillInvocation": false,
+    "hasSkillPromptPrefix": false,
+    "hasEditorSelection": false,
+    "hasBrowserSelection": false,
+    "hasCanvasSelection": false
+  }
+}
+18:51:59 【发送给 Provider SDK 的 Prompt】
+把我们写周报的习惯也记录下来，方便下次其他ai也能按照我们风格方式的写
+18:51:59 [INFO] [claude-runtime] ensureSendPathAuth {"hostAuthSelfHealEnabled":true,"hasConfig":true,"claudeCodeVersion":"2.1.206"}
+18:51:59 [INFO] [claude-model-switch] {"phase":"skipped","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"diagnosticId":"switch-mybg2bs5-2","previousModel":"deepseek-v4-pro-ga","targetModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"thinkingBudget":"off","effortLevel":"low","observationScope":"sdk_control","reason":"same_model"}
+18:51:59 [INFO] [claude-model-switch] {"phase":"query_route","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"route":"persistent","targetModel":"deepseek-v4-pro-ga","configModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"observationScope":"sdk_control"}
+18:57:02 [moma debug] buildTurnSubmission {
+  "contentLength": 35,
+  "turnRequest": {
+    "textLength": 35,
+    "hasSkillInvocation": false,
+    "hasSkillPromptPrefix": false,
+    "hasEditorSelection": false,
+    "hasBrowserSelection": false,
+    "hasCanvasSelection": false
+  }
+}
+18:57:02 【发送给 Provider SDK 的 Prompt】
+调成「取消和生成任务抢同一把锁，带取消和建单的一侧抢锁失败被静默丢弃」
+18:57:02 [INFO] [claude-runtime] ensureSendPathAuth {"hostAuthSelfHealEnabled":true,"hasConfig":true,"claudeCodeVersion":"2.1.206"}
+18:57:02 [INFO] [claude-model-switch] {"phase":"skipped","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"diagnosticId":"switch-mybg8t2k-3","previousModel":"deepseek-v4-pro-ga","targetModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"thinkingBudget":"off","effortLevel":"low","observationScope":"sdk_control","reason":"same_model"}
+18:57:02 [INFO] [claude-model-switch] {"phase":"query_route","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"route":"persistent","targetModel":"deepseek-v4-pro-ga","configModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"observationScope":"sdk_control"}
+19:17:45 [INFO] [plan-local daemon] moma CLI unavailable, skipping daemon start {"error":"Error: moma CLI not found"}
+19:17:49 [INFO] [moma debug] plugin-settings request {"path":"/plugin/settings"}
+19:17:49 [INFO] [MomaHttpClient] → {"method":"GET","url":"https://next.ke.com/ob/api/plugin/settings"}
+19:17:49 [INFO] [MomaHttpClient] ← {"method":"GET","status":200,"url":"https://next.ke.com/ob/api/plugin/settings"}
+19:17:49 [INFO] [moma debug] plugin-settings success
+19:34:39 [moma debug] buildTurnSubmission {
+  "contentLength": 12,
+  "turnRequest": {
+    "textLength": 12,
+    "hasSkillInvocation": false,
+    "hasSkillPromptPrefix": false,
+    "hasEditorSelection": false,
+    "hasBrowserSelection": false,
+    "hasCanvasSelection": false
+  }
+}
+19:34:39 【发送给 Provider SDK 的 Prompt】
+可以根据工作日志重写下吗
+19:34:39 [INFO] [claude-runtime] ensureSendPathAuth {"hostAuthSelfHealEnabled":true,"hasConfig":true,"claudeCodeVersion":"2.1.206"}
+19:34:39 [INFO] [claude-model-switch] {"phase":"skipped","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"diagnosticId":"switch-mybhl743-4","previousModel":"deepseek-v4-pro-ga","targetModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"thinkingBudget":"off","effortLevel":"low","observationScope":"sdk_control","reason":"same_model"}
+19:34:39 [INFO] [claude-model-switch] {"phase":"query_route","pid":1219,"cliVersion":"2.1.206","pluginVersion":"0.3.37","sessionId":"28061500-647c-4c90-bc5a-aba86ca2eb17","backendUrl":"https://next.ke.com/ob/api","environmentModel":null,"route":"persistent","targetModel":"deepseek-v4-pro-ga","configModel":"deepseek-v4-pro-ga","explicitModelSelection":true,"observationScope":"sdk_control"}

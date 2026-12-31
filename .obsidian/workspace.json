@@ -117,7 +117,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "15.工作/技术方案/scm-workbench-北京独立日历-接口功能符合性测试报告.md",
+                "file": "80.日报周报/周报/周报-20261228-20270103.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -125,7 +125,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "scm-workbench-北京独立日历-接口功能符合性测试报告"
+              "title": "周报-20261228-20270103"
             }
           }
         ],
@@ -164,7 +164,7 @@
                 "sortOrder": "alphabetical",
                 "autoReveal": true,
                 "showSearch": true,
-                "searchQuery": ""
+                "searchQuery": "周报"
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -189,26 +189,10 @@
           }
         ],
         "currentTab": 1
-      },
-      {
-        "id": "419075d8107aa522",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "b23c8d77b3ca8f3d",
-            "type": "leaf",
-            "state": {
-              "type": "moma-workbench",
-              "state": {},
-              "icon": "moma-logo",
-              "title": "工作台"
-            }
-          }
-        ]
       }
     ],
     "direction": "horizontal",
-    "width": 379.34765625
+    "width": 252.984375
   },
   "right": {
     "id": "9ea8a1c419913df5",
@@ -348,12 +332,11 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 792.45703125,
-    "collapsed": true
+    "width": 622.62890625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -371,8 +354,19 @@
       "moma:Open Moma": false
     }
   },
-  "active": "91ee05248e14680d",
+  "active": "0238af7ca141f638",
   "lastOpenFiles": [
+    "80.日报周报/周报/周报-20261221-20261227.md",
+    "80.日报周报/周报/周报-20261228-20270103.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-排程考核口径测试报告.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-模板2137规则回滚.sql",
+    "15.工作/技术方案/scm-workbench-北京独立日历-接口功能符合性测试报告.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-测试数据覆盖矩阵.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-端到端口径判定脚本.py",
+    "15.工作/技术方案/scm-workbench-北京独立日历-改动实施表.md",
+    "15.工作/技术方案/scm-workbench-送达失败重启激活时间重算与考核联动-技术方案.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-技术方案.md",
+    "15.工作/技术方案/scm-workbench-北京独立日历-测试数据准备清单.md",
     "15.工作/技术方案/scm-workbench-北京独立日历-排程测试样本筛选.md",
     "00.需求/北京日历/北京日历-需求总览.md",
     "00.需求/roomie/对账功能/群消息回复对账.md",
@@ -390,15 +384,6 @@
     "13.考核/后门刷数接口分析/13.TimeExtractor族.md",
     "13.考核/后门刷数接口分析/12.EvalScheduleOrderService-getScheduleTimeTrack.md",
     "13.考核/后门刷数接口分析/11.ConstructionScheduleRpcService.md",
-    "13.考核/后门刷数接口分析/10.EdarStarlordRpc.md",
-    "13.考核/后门刷数接口分析/09.IndicatorScheduleDAGService-getDataNodeList.md",
-    "13.考核/后门刷数接口分析/08.IndicatorScheduleDAGService-getFigureNodeList.md",
-    "13.考核/后门刷数接口分析/07.EvalScheduleOrderService-calculateScheduleIndicatorByEvents.md",
-    "13.考核/后门刷数接口分析/06.IndicatorScheduleDAGService-rebuild.md",
-    "13.考核/后门刷数接口分析/05.IndicatorScheduleDAGService-getScheduleDAG.md",
-    "13.考核/后门刷数接口分析/04.IndicatorScheduleDAGService-getBaseEventsBySchedule.md",
-    "13.考核/后门刷数接口分析/02.IndicatorScheduleDAGService-isScheduleProject.md",
-    "13.考核/后门刷数接口分析/03.IndicatorScheduleDAGService-checkBasicDiff.md",
     "13.考核/后门刷数接口分析",
     "13.考核",
     "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/api_fetch.py",
@@ -407,8 +392,6 @@
     "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/recheck_live.py",
     "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/fuzzy.py",
     "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/extract_events.py",
-    "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/download_kdocs.sh",
-    "15.工作/技术方案/衣柜橱木台账对账SOP/scripts/compare.py",
     "_archive/20261230/未命名.canvas",
     "fig/qr_login.png",
     "fig/kdocs登录二维码.png",

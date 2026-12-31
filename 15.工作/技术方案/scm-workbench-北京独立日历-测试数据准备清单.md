@@ -123,3 +123,59 @@ curl "http://scm-workbench.pandi.ttb.test.ke.com/api/init/holiday/figureFactDays
 3. **北京样本 `gbCode=110000` 的最终确认**以接口运行时日志 `cityCode` 为准（本库 `super_order` 一项目多订单混杂，仅作交叉参考）。
 
 部署完成并放开排程开关后，即可用第 5 节命令跑完 E01–E07；当前北京口径正确性由 28/28 通过的单元测试保障。
+
+---
+
+## 7. 2026-12-31 补载体实测（样本 826102017000003651）
+
+### 7.1 原缺口
+- 该样本 `indicator_order` 0 条；`fulfillment_task` 31 条全是 task_type 27/29（无 task_type=6 下单服务任务）；`schedule_project` 白名单无它 → `refreshEvalScheduleProjectOrder` 进不去计算（返回 2000 但 0 落库）。
+
+### 7.2 已写入的测试数据（scm_workbench，可回滚）
+
+| 表 | 条数 | id | 说明 |
+|---|---|---|---|
+| `schedule_project` | 1（+2 备选） | 5162（651）、5163（428）、5164（2379） | 走 `isScheduleProject` 白名单路径打开排程开关 |
+| `indicator_order` | 4 | 78551~78554 | order_no `0120261031180000001~004`；覆盖模板 2351 的 3 个品类：地板（dt0 仓库 360123010001、dt1 代销直送 5001603）、集成吊顶（dt1 5001809）、定制柜-套外（dt1 500007） |
+| `fulfillment_task` | 4 | 342230~342233 | task_type=6 下单服务任务（order_no `FT2026102018000001~004`），对齐上面 4 组品类+delivery，供 `initOrderNode` 的 `existsMap` 匹配 |
+
+### 7.3 重算结果（`POST /api/refresh/eval/schedule/projectOrder` → 2000）
+
+- `indicator_order` 78551（地板/仓库配送 360123010001）`base_eval_result` 写入 **通知送货**：`expectStartTime/expectCompTime = 2026-10-30 23:59:59`，`matchStartNode=70004`（开工交底），`interval=0`，`endNode=013009002000_3030`，`realFlag=1`。
+- 其余 3 条 indicator_order 暂无结果；`indicator_task_dispatch_node` 仍 0 条（样本在 starlord 仅有 task_type=4 下单任务，缺用工任务载体）。
+- 未出结果原因（按引用代码）：
+  - 从 00004 之后，集成吊顶的 通知复尺 需要 dispatch（复尺 taskType=3）载体，而 starlord `task_dispatch` 只有 task_type=4（ORDER 下单 14 条），`DISPATCH_NODE_TASK_TYPES`（1/10/3/11/9/6）无命中；
+  - 「送达」需要上一节点（通知送货）的时间轨迹（OMS/OFC 事件），pandi 环境该样本无此轨迹数据；
+  - 后续若要补更多节点：往 starlord 库（m10666 …/starlord）造 task_dispatch(task_type∈{3,6,9,10,11,1})+task_dispatch_node，或补 OMS/OFC 事件时间。
+
+### 7.4 回滚 SQL
+
+```sql
+DELETE FROM scm_workbench.schedule_project WHERE id IN (5162,5163,5164);
+DELETE FROM scm_workbench.indicator_order WHERE id IN (78551,78552,78553,78554);
+DELETE FROM scm_workbench.fulfillment_task WHERE id IN (342230,342231,342232,342233);
+```
+
+---
+
+## 8. 候选样本全量搜索（2026-12-31）
+
+按《测试数据覆盖矩阵》§5 的缺口，对测试库做了全量双条件（模板规则 + 载体数据）扫描，结论与候选清单见 `scm-workbench-北京独立日历-测试数据覆盖矩阵.md` §7。要点：
+
+- 北京候选 4497 → 有交付流程 2282 → **模板有考核规则只剩 614（19 个模板）** → 有排程数据 345；其余 1668 个模板 rule=0，重算空转。
+- 无需造数可直接用的样本：`826082814000002413`（下单/接单/备货/送达）、`826061214000004023` / `826092416000004968`（通知复尺/复尺/报价变更/下单）、`826030910000000428`（mode7，通知送货/送达/签收）、`826030315000004904`（模板 2137：复尺/通知复尺/测量/通知测量 + 唯一自然日规则）。
+- **入仓、预埋件安装、设计类、业主验收、gbCode 缺失边界：0 个天然样本 → 需造数**（位置见覆盖矩阵 §7.5）。
+- 修正：§5.1 建议的 2379/4077 模板快照为 1568（仅洗碗机 3 节点），双条件命中 0 类，不能补货单类覆盖。
+
+---
+
+## 9. 2026-12-31 实测造数汇总（样本 826030315000004904，模板 2137）
+
+- 白名单 `schedule_project` id 5167；`indicator_order` 7 条（78561~78567：010 dt0/dt1、002000 dt0/dt1、003000 dt2/dt3、005000 dt2）；starlord 5 条用工任务（10250293171~175，21 节点）→ 重算产出 `indicator_order` 结果 7 条 + `indicator_task_dispatch_node` 16 条（13101~13116）。
+- 实测覆盖：修改类型 13/14（缺 报价变更）、未修改类 8/10（缺 通知设计、业主验收 无基础事件定义）。逐条数据见《测试数据覆盖矩阵》§9.5/§9.6 与《接口功能符合性测试报告》§4。
+- 回滚 SQL 见覆盖矩阵 §9.5/§9.6 与报告 §4.4/§4.6。
+
+## 10. 非北京（圣都口径）对照样本（2026-12-31）
+
+- 项目 `826012214000003053`（重庆 / `V201800236` / gb 310000 / 模板 2137 / `00004=2026-05-29`），白名单 id 5169，货单 78568~78570；重算后 `通知送货/送达/接单/入仓/签收/复尺` 全部 2026-06-01（圣都口径），与北京项目 04904 的 2026-05-30 形成对照。
+- 详见 `scm-workbench-北京独立日历-排程考核口径测试报告.md`。

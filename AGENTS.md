@@ -11,6 +11,7 @@
 - 同一天多件事就多条；同类同一话题的条目可以合并成一条
 - 周报/述职取素材：`python3 80.日报周报/tools/append_worklog.py range --from YYYY-MM-DD --to YYYY-MM-DD`（含端点、按日期升序）
 - 详见 skill `work-log`
+- 写周报遵循 `.agents/skills/work-log/SKILL.md` 的「周报写作要求」：只写本周结果和关键数据，不堆过程；重点写具体收获、反思痛点和改法。
 
 ## Vault 约定
 

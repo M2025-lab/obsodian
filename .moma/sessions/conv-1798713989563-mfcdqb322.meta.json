@@ -1,0 +1,26 @@
+{
+  "id": "conv-1798713989563-mfcdqb322",
+  "providerId": "claude",
+  "title": "改写考核材料排查周报",
+  "titleGenerationStatus": "success",
+  "createdAt": 1798713989563,
+  "updatedAt": 1798717085377,
+  "lastResponseAt": 1798717085377,
+  "sessionId": "28061500-647c-4c90-bc5a-aba86ca2eb17",
+  "selectedModelId": "deepseek-v4-pro-ga",
+  "lastEffectiveModel": "deepseek-v4-pro-ga",
+  "providerState": {
+    "providerSessionId": "28061500-647c-4c90-bc5a-aba86ca2eb17"
+  },
+  "usage": {
+    "model": "deepseek-v4-pro-ga",
+    "inputTokens": 759,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 96512,
+    "outputTokens": 421,
+    "contextWindow": 200000,
+    "contextTokens": 97271,
+    "percentage": 49,
+    "contextWindowIsAuthoritative": true
+  }
+}
